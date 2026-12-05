@@ -2,6 +2,7 @@ import os
 import sys
 import argparse
 import datetime
+from zoneinfo import ZoneInfo
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
@@ -174,9 +175,16 @@ def main():
     
     args = parser.parse_args()
     
-    # Target 5:00 PM Pacific Time on the show date
-    # Format ISO 8601 offset representation: 'YYYY-MM-DDT17:00:00-07:00' (or -08:00 depending on DST)
-    start_time_iso = f"{args.date}T17:00:00-07:00"
+    # Target 5:00 PM Pacific Time on the show date (automatically handles PST/PDT)
+    try:
+        show_date = datetime.date.fromisoformat(args.date)
+    except ValueError:
+        parser.error(f"Invalid --date '{args.date}'. Expected YYYY-MM-DD format.")
+
+    pacific_tz = ZoneInfo("America/Los_Angeles")
+    start_time_iso = datetime.datetime.combine(
+        show_date, datetime.time(17, 0), tzinfo=pacific_tz
+    ).isoformat()
     
     title = f"Bill Walker's Friday Jazz Happy Hour # {args.show}"
     
