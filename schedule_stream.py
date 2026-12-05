@@ -231,11 +231,19 @@ def main():
         add_video_to_playlist(youtube, playlist_id, broadcast_id)
     
     watch_url = f"https://youtu.be/{broadcast_id}"
-    print("\n" + "="*40)
+    studio_url = f"https://studio.youtube.com/video/{broadcast_id}/livestreaming"
+    print("\n" + "="*60)
     print(" STREAM SUCCESSFULLY SCHEDULED!")
-    print("="*40)
-    print(f"Watch URL: {watch_url}")
-    print("="*40)
+    print("="*60)
+    print(f"Watch URL:  {watch_url}")
+    print(f"Studio URL: {studio_url}")
+    print("="*60)
+    print("\n" + "!"*60)
+    print(" REMINDER: TURN OFF LIVE CHAT LEADERBOARD MANUALLY")
+    print(" The YouTube API cannot disable the leaderboard.")
+    print(" Open Studio -> Edit -> Customization -> uncheck Leaderboard:")
+    print(f" {studio_url}")
+    print("!"*60)
 
 if __name__ == "__main__":
     main()
