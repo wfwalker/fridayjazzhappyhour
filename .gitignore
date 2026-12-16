@@ -8,4 +8,6 @@ website/.jekyll-cache/
 website/_site/
 client_secrets.json
 token.json
+sheets_token.json
+sheets_config.json
 mailchimp_secrets.json

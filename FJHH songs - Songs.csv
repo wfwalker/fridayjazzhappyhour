@@ -20,7 +20,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/3/2020,3,6,808,https://youtu.be/s0MwmoMYKj8?t=808,15,Softly as in a Morning Sunrise,7/24/2026,,122,Hammerstein,electrotango,,4,,,TRUE
 4/3/2020,3,7,1770,https://youtu.be/s0MwmoMYKj8?t=1770,16,Cold Duck Time,5/8/2026,,137,Eddie Harris,organ funk,,4,,,TRUE
 4/10/2020,4,1,1232,https://youtu.be/a4UEJSQN9Zw?t=1232,3,Were You There,4/18/2025,,,Spiritual,,,,,,#N/A
-4/10/2020,4,2,2029,https://youtu.be/a4UEJSQN9Zw?t=2029,13,A Foggy Day (in London town),5/15/2026,1937,116,George Gerswin,ballad,,,,,TRUE
+4/10/2020,4,2,2029,https://youtu.be/a4UEJSQN9Zw?t=2029,14,A Foggy Day (in London town),12/4/2026,1937,116,George Gerswin,ballad,,,,,TRUE
 4/10/2020,4,3,814,https://youtu.be/a4UEJSQN9Zw?t=814,15,Beautiful Love,11/13/2026,1931,70,Wayne King,,,,,,TRUE
 4/10/2020,4,4,70,https://youtu.be/a4UEJSQN9Zw?t=70,9,It Don’t Mean a Thing (If It Ain't Got That Swing),7/10/2026,1931,70,Duke Ellington,swing,,,,nice bass,TRUE
 4/10/2020,4,5,426,https://youtu.be/a4UEJSQN9Zw?t=426,17,"Camilla (the Old, Old story)",3/20/2026,1986,80,Art of Noise,pop,,,,,TRUE
@@ -32,9 +32,9 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/17/2020,5,5,1085,https://youtu.be/mlWuikMRDGo?t=1085,11,Close your Eyes,8/21/2026,1933,126,Berenice Petkere,pop,,,,needs fills! accordion?,TRUE
 4/17/2020,5,6,2202,https://youtu.be/mlWuikMRDGo?t=2202,14,Watermelon Man,11/13/2026,1962,,Herbie Hancock,latin,,4,1,REDO add fills!,TRUE
 4/24/2020,6,1,715,https://youtu.be/9EwAG0vUho8?t=715,18,Afro Blue,3/6/2026,1959,100,Mongo Santamaria,,,,,,TRUE
-4/24/2020,6,2,2345,https://youtu.be/9EwAG0vUho8?t=2345,8,Sing Sing Sing,2/14/2025,1936,108,Louis Prima,swing techno,5,4,,,TRUE
+4/24/2020,6,2,2345,https://youtu.be/9EwAG0vUho8?t=2345,9,Sing Sing Sing,12/11/2026,1936,108,Louis Prima,swing techno,5,4,,,TRUE
 4/24/2020,6,3,3020,https://youtu.be/9EwAG0vUho8?t=3020,4,Here comes the Flood,4/19/2024,1977,106,Peter Gabriel,pop,,,,,TRUE
-4/24/2020,6,4,375,https://youtu.be/9EwAG0vUho8?t=375,14,Corcovado,5/1/2026,1960,112,Jobim,bossa,,,,,TRUE
+4/24/2020,6,4,375,https://youtu.be/9EwAG0vUho8?t=375,15,Corcovado,12/4/2026,1960,112,Jobim,bossa,,,,,TRUE
 4/24/2020,6,5,2648,https://youtu.be/9EwAG0vUho8?t=2648,3,Surrey with the Fringe on Top,10/30/2020,1943,97,Hammerstein,swing,,,,,#N/A
 4/24/2020,6,6,1153,https://youtu.be/9EwAG0vUho8?t=1153,8,When I fall in love,3/20/2026,1952,,Victor Young,ballad,,,,,TRUE
 4/24/2020,6,7,1646,https://youtu.be/9EwAG0vUho8?t=1646,15,Black Orpheus (Manha de Carnaval),7/17/2026,1959,93,Luiz Bonfa,bossa,,,,synth bass,TRUE
@@ -171,7 +171,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/21/2020,23,6,2160,https://youtu.be/m7JFcEdod0E?t=2160,5,Where or When,5/8/2026,,106,,,,,,,#N/A
 8/21/2020,23,7,2610,https://youtu.be/m7JFcEdod0E?t=2610,16,Cold Duck Time,5/8/2026,,135,,,,,,,TRUE
 8/28/2020,24,1,300,https://youtu.be/oLyXU2T1ZuA?t=300,2,We Shall Overcome,1/8/2021,,,,,,,,,#N/A
-8/28/2020,24,2,603,https://youtu.be/oLyXU2T1ZuA?t=603,14,Moanin,3/6/2026,,120,,,,,,,TRUE
+8/28/2020,24,2,603,https://youtu.be/oLyXU2T1ZuA?t=603,15,Moanin,12/11/2026,,120,,,,,,,TRUE
 8/28/2020,24,3,1045,https://youtu.be/oLyXU2T1ZuA?t=1045,16,Fotografia,9/25/2026,,90,,,,,,,TRUE
 8/28/2020,24,4,1550,https://youtu.be/oLyXU2T1ZuA?t=1550,1,I Love You,8/28/2020,,155,,,,,,,#N/A
 8/28/2020,24,5,1890,https://youtu.be/oLyXU2T1ZuA?t=1890,10,I Mean You,10/2/2026,,60,,,,,,,TRUE
@@ -222,7 +222,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/2/2020,29,9,3185,https://youtu.be/5H3aJ1p02Qo?t=3185,12,A Child is Born,11/27/2026,,,,ballad,,,,,TRUE
 10/9/2020,30,1,294,https://youtu.be/BOcDB0UTT54?t=294,11,New Day LoFi,8/21/2026,,72,Bill Walker,,,3,1,"breath flute,rhodes,bassloop, lofi drum",TRUE
 10/9/2020,30,2,628,https://youtu.be/BOcDB0UTT54?t=628,1,Blues in F,10/9/2020,,,,,,,,,#N/A
-10/9/2020,30,3,870,https://youtu.be/BOcDB0UTT54?t=870,14,Corcovado,5/1/2026,,117,,,,4,1,HOF; transition in/out of guitar solo wonky,TRUE
+10/9/2020,30,3,870,https://youtu.be/BOcDB0UTT54?t=870,15,Corcovado,12/4/2026,,117,,,,4,1,HOF; transition in/out of guitar solo wonky,TRUE
 10/9/2020,30,4,1445,https://youtu.be/BOcDB0UTT54?t=1445,1,Rando Bass,10/9/2020,,112,,,,3,1,why didn't midi overdub work?,#N/A
 10/9/2020,30,5,1765,https://youtu.be/BOcDB0UTT54?t=1765,7,Goodbye Pork Pie Hat,5/22/2026,,,,,,4,1,HOF,TRUE
 10/9/2020,30,6,2177,https://youtu.be/BOcDB0UTT54?t=2177,16,Montara,10/3/2025,,80,,,,3,1,HOF practice the head!,TRUE
@@ -242,7 +242,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/23/2020,32,6,2487,https://youtu.be/fk8JSTyNEfM?t=2487,5,People Get Ready,11/20/2026,,70,,pop,,,,,TRUE
 10/23/2020,32,7,2863,https://youtu.be/fk8JSTyNEfM?t=2863,14,Watermelon Man,11/13/2026,,181,,latin,,,,,TRUE
 10/23/2020,32,8,3318,https://youtu.be/fk8JSTyNEfM?t=3318,3,My Foolish Heart,7/30/2021,,,,ballad,,,,,#N/A
-10/30/2020,33,1,250,https://youtu.be/kRuS4bBAE_s?t=250,13,A Foggy Day (in London town),5/15/2026,,130,,bossa,,4,1,melodica!,TRUE
+10/30/2020,33,1,250,https://youtu.be/kRuS4bBAE_s?t=250,14,A Foggy Day (in London town),12/4/2026,,130,,bossa,,4,1,melodica!,TRUE
 10/30/2020,33,2,712,https://youtu.be/kRuS4bBAE_s?t=712,17,Autumn Leaves,8/28/2026,,195,,swing,,,,,TRUE
 10/30/2020,33,3,1064,https://youtu.be/kRuS4bBAE_s?t=1064,1,Bladerunner Midnight,10/30/2020,,,,,,,,,#N/A
 10/30/2020,33,4,1504,https://youtu.be/kRuS4bBAE_s?t=1504,10,Goodbye Look,2/20/2026,,206,,pop,,4,1,,TRUE
@@ -257,7 +257,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/6/2020,34,4,1223,https://youtu.be/EKJT69DCOnA?t=1223,14,O Cantador (Like a Lover),7/31/2026,,112,,,,4,1,,TRUE
 11/6/2020,34,5,1694,https://youtu.be/EKJT69DCOnA?t=1694,17,Stolen Moments,9/18/2026,,107,,,,,,,TRUE
 11/6/2020,34,6,2064,https://youtu.be/EKJT69DCOnA?t=2064,13,La Fiesta,8/7/2026,,217,,,,3,1,way better than first time; add BOMP ending,TRUE
-11/6/2020,34,7,2493,https://youtu.be/EKJT69DCOnA?t=2493,14,Moanin,3/6/2026,,130,,,,4,,"cutoff drums by mistake, otherwise good",TRUE
+11/6/2020,34,7,2493,https://youtu.be/EKJT69DCOnA?t=2493,15,Moanin,12/11/2026,,130,,,,4,,"cutoff drums by mistake, otherwise good",TRUE
 11/6/2020,34,8,2880,https://youtu.be/EKJT69DCOnA?t=2880,18,Maiden Voyage,10/9/2026,,140,,,,4,1,HOF,TRUE
 11/6/2020,34,9,3305,https://youtu.be/EKJT69DCOnA?t=3305,14,Emily,9/11/2026,,,,,,,,,TRUE
 11/13/2020,35,1,132,https://youtu.be/-1SJwJrjwd0?t=132,13,St. Thomas,10/16/2026,,95,,,,,,,TRUE
@@ -285,7 +285,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/27/2020,37,8,3284,https://youtu.be/8W4XQTLdajk?t=3284,1,Kiss Him Goodbye,11/27/2020,,126,,,,,,,#N/A
 11/27/2020,37,9,3620,https://youtu.be/8W4XQTLdajk?t=3620,2,Second Time Around,11/27/2020,,,,,,,,,#N/A
 12/4/2020,38,1,217,https://youtu.be/8ALGHR-ErS0?t=217,13,Stars Fell on Alabama,9/4/2026,,105,,,,,,,TRUE
-12/4/2020,38,2,590,https://youtu.be/8ALGHR-ErS0?t=590,7,White Christmas,12/6/2024,,65,,,,,,,TRUE
+12/4/2020,38,2,590,https://youtu.be/8ALGHR-ErS0?t=590,8,White Christmas,12/4/2026,,65,,,,,,,TRUE
 12/4/2020,38,3,1055,https://youtu.be/8ALGHR-ErS0?t=1055,12,Well You Needn’t,3/6/2026,,90,,,,,,,TRUE
 12/4/2020,38,4,1475,https://youtu.be/8ALGHR-ErS0?t=1475,11,These Foolish Things Remind me of You,6/26/2026,,70,,,,4,1,HOF,TRUE
 12/4/2020,38,5,1960,https://youtu.be/8ALGHR-ErS0?t=1960,1,Little Birdie,12/4/2020,,90,,,,,,,#N/A
@@ -306,23 +306,23 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/11/2020,39,5,1954,https://youtu.be/hfljJ87kgbs?t=1954,15,Sunny,4/24/2026,,106,,,,,,,TRUE
 12/11/2020,39,6,2390,https://youtu.be/hfljJ87kgbs?t=2390,9,Have yourself a Merry little Christmas,12/12/2025,,91,,,,,,,TRUE
 12/11/2020,39,7,2755,https://youtu.be/hfljJ87kgbs?t=2755,14,Night and Day,6/12/2026,,95,,,,4,1,scratching!,TRUE
-12/11/2020,39,8,3283,https://youtu.be/hfljJ87kgbs?t=3283,7,The Holly and the Ivy,12/12/2025,,112,,,,,,,TRUE
-12/18/2020,40,1,220,https://youtu.be/yhWB3cwCzOI?t=220,8,Christmastime is here,12/5/2025,,80,,,,,,,TRUE
+12/11/2020,39,8,3283,https://youtu.be/hfljJ87kgbs?t=3283,8,The Holly and the Ivy,12/4/2026,,112,,,,,,,TRUE
+12/18/2020,40,1,220,https://youtu.be/yhWB3cwCzOI?t=220,9,Christmastime is here,12/11/2026,,80,,,,,,,TRUE
 12/18/2020,40,2,580,https://youtu.be/yhWB3cwCzOI?t=580,5,With or Without you,4/5/2024,,90,,,,,,,TRUE
-12/18/2020,40,3,880,https://youtu.be/yhWB3cwCzOI?t=880,8,Christmas is Coming,12/19/2025,,144,,,,,,,TRUE
-12/18/2020,40,4,1280,https://youtu.be/yhWB3cwCzOI?t=1280,2,Let It Snow,12/26/2025,,130,,,,,,,#N/A
+12/18/2020,40,3,880,https://youtu.be/yhWB3cwCzOI?t=880,9,Christmas is Coming,12/4/2026,,144,,,,,,,TRUE
+12/18/2020,40,4,1280,https://youtu.be/yhWB3cwCzOI?t=1280,3,Let It Snow,12/11/2026,,130,,,,,,,#N/A
 12/18/2020,40,5,1787,https://youtu.be/yhWB3cwCzOI?t=1787,1,"O Come, O Come Emmanuel",12/18/2020,,130,,,,,,,#N/A
 12/18/2020,40,6,2178,https://youtu.be/yhWB3cwCzOI?t=2178,2,Our love is here to stay,12/18/2020,,,,,,,,,#N/A
 12/18/2020,40,7,2510,https://youtu.be/yhWB3cwCzOI?t=2510,9,It Don’t Mean a Thing (If It Ain't Got That Swing),7/10/2026,,92,,,,,,,TRUE
 12/18/2020,40,8,3095,https://youtu.be/yhWB3cwCzOI?t=3095,3,Some Children See Him,12/19/2025,,,,,,,,,#N/A
 12/25/2020,41,1,260,https://youtu.be/G-HJYWxotdo?t=260,9,Have yourself a Merry little Christmas,12/12/2025,,91,,,,,,,TRUE
-12/25/2020,41,2,597,https://youtu.be/G-HJYWxotdo?t=597,7,White Christmas,12/6/2024,,65,,,,,,,TRUE
-12/25/2020,41,3,1069,https://youtu.be/G-HJYWxotdo?t=1069,8,Christmastime is here,12/5/2025,,80,,,,,,,TRUE
-12/25/2020,41,4,1592,https://youtu.be/G-HJYWxotdo?t=1592,7,The Holly and the Ivy,12/12/2025,,119,,,,,,,TRUE
+12/25/2020,41,2,597,https://youtu.be/G-HJYWxotdo?t=597,8,White Christmas,12/4/2026,,65,,,,,,,TRUE
+12/25/2020,41,3,1069,https://youtu.be/G-HJYWxotdo?t=1069,9,Christmastime is here,12/11/2026,,80,,,,,,,TRUE
+12/25/2020,41,4,1592,https://youtu.be/G-HJYWxotdo?t=1592,8,The Holly and the Ivy,12/4/2026,,119,,,,,,,TRUE
 12/25/2020,41,5,1950,https://youtu.be/G-HJYWxotdo?t=1950,9,O Christmas Tree,12/5/2025,,110,,,,,,,TRUE
 12/25/2020,41,6,2267,https://youtu.be/G-HJYWxotdo?t=2267,4,God Rest Ye Merry Gentlemen,12/22/2023,,200,,,,,,,TRUE
 12/25/2020,41,7,2677,https://youtu.be/G-HJYWxotdo?t=2677,5,I'll be home for Christmas,12/20/2024,,,,,,,,,TRUE
-12/25/2020,41,8,3030,https://youtu.be/G-HJYWxotdo?t=3030,8,Christmas is Coming,12/19/2025,,150,,,,,,,TRUE
+12/25/2020,41,8,3030,https://youtu.be/G-HJYWxotdo?t=3030,9,Christmas is Coming,12/4/2026,,150,,,,,,,TRUE
 12/25/2020,41,9,3345,https://youtu.be/G-HJYWxotdo?t=3345,5,Go Tell it on the Mountain,12/26/2025,,135,,,,,,,TRUE
 12/25/2020,41,10,3735,https://youtu.be/G-HJYWxotdo?t=3735,3,O Holy Night,12/9/2022,,,,,,,,,#N/A
 1/1/2021,42,1,305,https://youtu.be/i7H03-9N1As?t=305,2,Starshine (Fretless Improvisation),1/1/2021,,138,,,,,,organ is good,#N/A
@@ -415,7 +415,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/12/2021,52,7,3047,https://youtu.be/lrD9RxOWutM?t=3047,12,So Danco Samba,7/3/2026,,190,,,,,,,TRUE
 3/12/2021,52,8,3445,https://youtu.be/lrD9RxOWutM?t=3445,10,Over the Rainbow,8/7/2026,,,,,,,,,TRUE
 3/19/2021,53,1,205,https://youtu.be/ZgfrgSTJNSo?t=205,17,Look to the Sky,8/28/2026,,138,,,,4,,,TRUE
-3/19/2021,53,2,690,https://youtu.be/ZgfrgSTJNSo?t=690,14,Moanin,3/6/2026,,125,,,,4,,,TRUE
+3/19/2021,53,2,690,https://youtu.be/ZgfrgSTJNSo?t=690,15,Moanin,12/11/2026,,125,,,,4,,,TRUE
 3/19/2021,53,3,1175,https://youtu.be/ZgfrgSTJNSo?t=1175,9,Canto de Osshana,5/29/2026,,184,,,,3,1,build up energy better during solo; more contrast with bridge,TRUE
 3/19/2021,53,4,1742,https://youtu.be/ZgfrgSTJNSo?t=1742,16,Alice in Wonderland,11/27/2026,,160,,,,4,1,,TRUE
 3/19/2021,53,5,2172,https://youtu.be/ZgfrgSTJNSo?t=2172,18,Maiden Voyage,10/9/2026,,148,,,,4,,,TRUE
@@ -443,7 +443,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/9/2021,56,3,1292,https://youtu.be/RVecTJg5GEs?t=1292,9,Eu Quero E Sossego,5/8/2026,,,,Accordion,,,,,TRUE
 4/9/2021,56,4,1670,https://youtu.be/RVecTJg5GEs?t=1670,1,My Lord what a Morning,4/9/2021,,,,Swing,,,,,#N/A
 4/9/2021,56,5,1938,https://youtu.be/RVecTJg5GEs?t=1938,8,Seven Steps to Heaven,11/7/2025,,,,,,3,1,REDO,TRUE
-4/9/2021,56,6,2282,https://youtu.be/RVecTJg5GEs?t=2282,13,A Foggy Day (in London town),5/15/2026,,,,,,4,1,HOF,TRUE
+4/9/2021,56,6,2282,https://youtu.be/RVecTJg5GEs?t=2282,14,A Foggy Day (in London town),12/4/2026,,,,,,4,1,HOF,TRUE
 4/9/2021,56,7,2838,https://youtu.be/RVecTJg5GEs?t=2838,16,"Mercy, Mercy, Mercy",9/25/2026,,,,,,4,1,practice!,TRUE
 4/9/2021,56,8,3351,https://youtu.be/RVecTJg5GEs?t=3351,13,Inch Worm,8/14/2026,,,,,,4,1,HOF,TRUE
 4/16/2021,57,1,322,https://youtu.be/l0R4TcCeMAY?t=322,9,Minor Swing,5/29/2026,,,,Accordion,,4,1,HOF,TRUE
@@ -485,7 +485,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 5/14/2021,61,6,2397,https://youtu.be/Bi8XaJ4O-0I?t=2397,17,Impressions,7/17/2026,,,,,,,,,TRUE
 5/14/2021,61,7,2834,https://youtu.be/Bi8XaJ4O-0I?t=2834,13,Sugar,7/17/2026,,,,,,,,,TRUE
 5/14/2021,61,8,3255,https://youtu.be/Bi8XaJ4O-0I?t=3255,17,"Camilla (the Old, Old story)",3/20/2026,,,,Pop,,,,,TRUE
-5/21/2021,62,1,281,https://youtu.be/tB5vd6dRUS4?t=281,14,Corcovado,5/1/2026,,,,Bossa,,3,1,melody too repetitive on Vibes,TRUE
+5/21/2021,62,1,281,https://youtu.be/tB5vd6dRUS4?t=281,15,Corcovado,12/4/2026,,,,Bossa,,3,1,melody too repetitive on Vibes,TRUE
 5/21/2021,62,2,736,https://youtu.be/tB5vd6dRUS4?t=736,5,Baby Elephant Walk,10/17/2025,,,,Pop,,3,1,alter ego voices good; needs drum fills,TRUE
 5/21/2021,62,3,1275,https://youtu.be/tB5vd6dRUS4?t=1275,1,O Nosso Amor,5/21/2021,,,,Bossa,,3,1,too repetitive,#N/A
 5/21/2021,62,4,1680,https://youtu.be/tB5vd6dRUS4?t=1680,2,Emotional Weather Report,5/21/2021,,,,Pop,,3,1,what is your voice? trying to sound black?,#N/A
@@ -531,7 +531,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 6/25/2021,67,3,1270,https://youtu.be/BVJuigptxSA?t=1270,8,Seven Steps to Heaven,11/7/2025,,,,Reggae,,,,,TRUE
 6/25/2021,67,4,1648,https://youtu.be/BVJuigptxSA?t=1648,11,Jean Pierre in Egypt,7/4/2025,,,,Funk,,,,,TRUE
 6/25/2021,67,5,2087,https://youtu.be/BVJuigptxSA?t=2087,17,Look to the Sky,8/28/2026,,,,Bossa,,,,,TRUE
-6/25/2021,67,6,2480,https://youtu.be/BVJuigptxSA?t=2480,13,A Foggy Day (in London town),5/15/2026,,,,Swing,,,,,TRUE
+6/25/2021,67,6,2480,https://youtu.be/BVJuigptxSA?t=2480,14,A Foggy Day (in London town),12/4/2026,,,,Swing,,,,,TRUE
 6/25/2021,67,7,2845,https://youtu.be/BVJuigptxSA?t=2845,15,Night in Tunisia,6/26/2026,,,,Latin,,,,,TRUE
 6/25/2021,67,8,3661,https://youtu.be/BVJuigptxSA?t=3661,13,Inch Worm,8/14/2026,,,,Ballad,,,,,TRUE
 7/2/2021,68,1,141,https://youtu.be/eJgSZO-IkTg?t=141,19,Little Sunflower,10/2/2026,,,,Techno,,,,,TRUE
@@ -575,19 +575,19 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/6/2021,73,1,189,https://youtu.be/WOvFSmKeHH4?t=189,16,My Funny Valentine,10/2/2026,,,,,,4,,nice muted trumpet,TRUE
 8/6/2021,73,2,567,https://youtu.be/WOvFSmKeHH4?t=567,12,Well You Needn’t,3/6/2026,,,,,,4,,,TRUE
 8/6/2021,73,3,990,https://youtu.be/WOvFSmKeHH4?t=990,7,Begin the Beguine,10/16/2026,,,,,,3,,not sure about horn; try piano instead? need landmarks,TRUE
-8/6/2021,73,4,1495,https://youtu.be/WOvFSmKeHH4?t=1495,14,Moanin,3/6/2026,,,,,,4,,bass solo good idea,TRUE
+8/6/2021,73,4,1495,https://youtu.be/WOvFSmKeHH4?t=1495,15,Moanin,12/11/2026,,,,,,4,,bass solo good idea,TRUE
 8/6/2021,73,5,1858,https://youtu.be/WOvFSmKeHH4?t=1858,18,Afro Blue,3/6/2026,,,,,,4,,good mix!,TRUE
 8/6/2021,73,6,2325,https://youtu.be/WOvFSmKeHH4?t=2325,8,Burbling,3/6/2026,,,,,,4,,"better than expected, nice intro",TRUE
 8/6/2021,73,7,2775,https://youtu.be/WOvFSmKeHH4?t=2775,2,Piano Improv,3/6/2026,,,,,,4,,happy accident with spacey pad + piano,#N/A
 8/6/2021,73,8,3144,https://youtu.be/WOvFSmKeHH4?t=3144,13,Manteca,10/30/2026,,,,,,4,,melodica good,TRUE
 8/6/2021,73,9,3560,https://youtu.be/WOvFSmKeHH4?t=3560,15,How Deep is the Ocean,11/27/2026,,,,,,,,,TRUE
-8/13/2021,74,1,192,https://youtu.be/jOeFADhEs7c?t=192,14,Corcovado,5/1/2026,,,,,,,,hmm,TRUE
+8/13/2021,74,1,192,https://youtu.be/jOeFADhEs7c?t=192,15,Corcovado,12/4/2026,,,,,,,,hmm,TRUE
 8/13/2021,74,2,644,https://youtu.be/jOeFADhEs7c?t=644,16,Alice in Wonderland,11/27/2026,,,,,,4,,,TRUE
 8/13/2021,74,3,1168,https://youtu.be/jOeFADhEs7c?t=1168,13,Axel F,10/30/2026,,,,,,4,,,TRUE
 8/13/2021,74,4,1510,https://youtu.be/jOeFADhEs7c?t=1510,8,My Favorite Things,6/12/2026,,,,,,4,,,TRUE
 8/13/2021,74,5,1955,https://youtu.be/jOeFADhEs7c?t=1955,14,Pocket Calculator,11/27/2026,,,,,,4,,,TRUE
 8/13/2021,74,6,2454,https://youtu.be/jOeFADhEs7c?t=2454,9,Minor Swing,5/29/2026,,,,,,4,,"fix last solo chorus (too short), do head 2X on the way out",TRUE
-8/13/2021,74,7,2755,https://youtu.be/jOeFADhEs7c?t=2755,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+8/13/2021,74,7,2755,https://youtu.be/jOeFADhEs7c?t=2755,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 8/13/2021,74,8,3210,https://youtu.be/jOeFADhEs7c?t=3210,3,"Hullo, Bolinas",8/13/2021,,,,,,,,,#N/A
 8/20/2021,75,1,202,https://youtu.be/wIeo7pq_84U?t=202,16,Fotografia,9/25/2026,,,,,,,,,TRUE
 8/20/2021,75,2,600,https://youtu.be/wIeo7pq_84U?t=600,18,Maiden Voyage,10/9/2026,,,,,,4,,trumpet nice; put back different comping?,TRUE
@@ -642,7 +642,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/1/2021,81,2,675,https://youtu.be/xQLCSsoW8d8?t=675,17,Nardis,3/20/2026,,,,,,3,1,"mel too loud, clams",TRUE
 10/1/2021,81,3,1201,https://youtu.be/xQLCSsoW8d8?t=1201,13,How High the Moon,7/24/2026,,,,,,,,,TRUE
 10/1/2021,81,4,1562,https://youtu.be/xQLCSsoW8d8?t=1562,19,Samba de Orfeu,9/25/2026,,,,,,4,,nice energy,TRUE
-10/1/2021,81,5,1953,https://youtu.be/xQLCSsoW8d8?t=1953,14,Moanin,3/6/2026,,,,,,3,,buildup loop is LAME; try singing; fills before transitions,TRUE
+10/1/2021,81,5,1953,https://youtu.be/xQLCSsoW8d8?t=1953,15,Moanin,12/11/2026,,,,,,3,,buildup loop is LAME; try singing; fills before transitions,TRUE
 10/1/2021,81,6,2408,https://youtu.be/xQLCSsoW8d8?t=2408,7,Simplismente,9/20/2024,,,,,,4,,"nice tracks, needs practice",TRUE
 10/1/2021,81,7,2825,https://youtu.be/xQLCSsoW8d8?t=2825,18,Chameleon,8/28/2026,,,,,4,4,,chill; clav rocks,TRUE
 10/1/2021,81,8,3285,https://youtu.be/xQLCSsoW8d8?t=3285,1,Closer Improv Oct 1,10/1/2021,,,,,,,,,#N/A
@@ -667,7 +667,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/22/2021,84,3,918,https://youtu.be/reLwPwmrFZk?t=918,17,There will never be another you,9/18/2026,,,,,,,,,TRUE
 10/22/2021,84,4,1292,https://youtu.be/reLwPwmrFZk?t=1292,14,Cissy Strut,6/5/2026,,,,,,,,,TRUE
 10/22/2021,84,5,1740,https://youtu.be/reLwPwmrFZk?t=1740,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
-10/22/2021,84,6,2214,https://youtu.be/reLwPwmrFZk?t=2214,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+10/22/2021,84,6,2214,https://youtu.be/reLwPwmrFZk?t=2214,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 10/22/2021,84,7,2620,https://youtu.be/reLwPwmrFZk?t=2620,17,Impressions,7/17/2026,,,,,,,,,TRUE
 10/22/2021,84,8,3063,https://youtu.be/reLwPwmrFZk?t=3063,1,Closer Improv Oct 22,10/22/2021,,,,,,,,,#N/A
 10/29/2021,85,1,244,https://youtu.be/fl775dpKhP0?t=244,16,If I were a bell,9/25/2026,,,,,,3,1,sloppy,TRUE
@@ -706,14 +706,14 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/26/2021,89,7,2372,https://youtu.be/gojpuqP3s6A?t=2372,18,Maiden Voyage,10/9/2026,,,,,,,,,TRUE
 11/26/2021,89,8,2793,https://youtu.be/gojpuqP3s6A?t=2793,1,Closer Nov 19,11/26/2021,,,,,,,,,#N/A
 12/3/2021,90,1,170,https://youtu.be/cwkUkcDyfaw?t=170,14,O Cantador (Like a Lover),7/31/2026,,,,,,,,,TRUE
-12/3/2021,90,2,693,https://youtu.be/cwkUkcDyfaw?t=693,8,Christmastime is Here,12/5/2025,,,,,,4,1,BASS FAIL,TRUE
+12/3/2021,90,2,693,https://youtu.be/cwkUkcDyfaw?t=693,9,Christmastime is Here,12/11/2026,,,,,,4,1,BASS FAIL,TRUE
 12/3/2021,90,3,1180,https://youtu.be/cwkUkcDyfaw?t=1180,14,Road Song,11/13/2026,,,,,,4,1,,TRUE
 12/3/2021,90,4,1485,https://youtu.be/cwkUkcDyfaw?t=1485,8,Burbling,3/6/2026,,,,,4,4,1,,TRUE
 12/3/2021,90,5,1835,https://youtu.be/cwkUkcDyfaw?t=1835,17,Stolen Moments,9/18/2026,,,,,,4,1,,TRUE
-12/3/2021,90,6,2288,https://youtu.be/cwkUkcDyfaw?t=2288,7,The Holly and the Ivy,12/12/2025,,,,,,3,1,bah. why fall behind?,TRUE
+12/3/2021,90,6,2288,https://youtu.be/cwkUkcDyfaw?t=2288,8,The Holly and the Ivy,12/4/2026,,,,,,3,1,bah. why fall behind?,TRUE
 12/3/2021,90,7,2692,https://youtu.be/cwkUkcDyfaw?t=2692,13,Septimus Prime,4/17/2026,,,,,,,,,TRUE
 12/3/2021,90,8,3070,https://youtu.be/cwkUkcDyfaw?t=3070,1,Alphabet Improv 2,12/3/2021,,,,,,,,,#N/A
-12/10/2021,91,1,34,https://youtu.be/vr3lHzT6u9s?t=34,7,White Christmas,12/6/2024,,,,,,4,,smoove,TRUE
+12/10/2021,91,1,34,https://youtu.be/vr3lHzT6u9s?t=34,8,White Christmas,12/4/2026,,,,,,4,,smoove,TRUE
 12/10/2021,91,2,375,https://youtu.be/vr3lHzT6u9s?t=375,17,Impressions,7/17/2026,,,,,,4,1,bumpin',TRUE
 12/10/2021,91,3,765,https://youtu.be/vr3lHzT6u9s?t=765,15,Angel Eyes,8/21/2026,,,,,,4,1,tasty,TRUE
 12/10/2021,91,4,1250,https://youtu.be/vr3lHzT6u9s?t=1250,11,Blades,5/22/2026,,,,,,,,,TRUE
@@ -724,7 +724,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/17/2021,92,1,200,https://youtu.be/-MgcGR7PIMg?t=200,9,Have yourself a Merry little Christmas,12/12/2025,,,,,,4,1,swingin',TRUE
 12/17/2021,92,2,594,https://youtu.be/-MgcGR7PIMg?t=594,17,Look to the Sky,8/28/2026,,,,,,,,,TRUE
 12/17/2021,92,3,944,https://youtu.be/-MgcGR7PIMg?t=944,9,It Don’t Mean a Thing (If It Ain't Got That Swing),7/10/2026,,,,,,,,,TRUE
-12/17/2021,92,4,1308,https://youtu.be/-MgcGR7PIMg?t=1308,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
+12/17/2021,92,4,1308,https://youtu.be/-MgcGR7PIMg?t=1308,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
 12/17/2021,92,5,1762,https://youtu.be/-MgcGR7PIMg?t=1762,18,Afro Blue,3/6/2026,,,,,,3,1,bass solo fail,TRUE
 12/17/2021,92,6,2185,https://youtu.be/-MgcGR7PIMg?t=2185,19,Caravan,9/25/2026,,,,,,4,1,sloppy but interesting,TRUE
 12/17/2021,92,7,2575,https://youtu.be/-MgcGR7PIMg?t=2575,18,Chameleon,8/28/2026,,,,,,4,1,o come o come sort of,TRUE
@@ -732,23 +732,23 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/24/2021,93,1,288,https://youtu.be/oIJ5iubhwRg?t=288,5,Go Tell it on the Mountain,12/26/2025,,,,,,4,1,,TRUE
 12/24/2021,93,2,600,https://youtu.be/oIJ5iubhwRg?t=600,9,Have yourself a Merry Little Christmas,12/12/2025,,,,,,,,,TRUE
 12/24/2021,93,3,1140,https://youtu.be/oIJ5iubhwRg?t=1140,9,O Christmas Tree,12/5/2025,,,,,,,,,TRUE
-12/24/2021,93,4,1530,https://youtu.be/oIJ5iubhwRg?t=1530,5,O Come O Come Emmanuel,12/19/2025,,,,,,,,,TRUE
-12/24/2021,93,5,1880,https://youtu.be/oIJ5iubhwRg?t=1880,7,White Christmas,12/6/2024,,,,,,,,,TRUE
+12/24/2021,93,4,1530,https://youtu.be/oIJ5iubhwRg?t=1530,6,O Come O Come Emmanuel,12/11/2026,,,,,,,,,TRUE
+12/24/2021,93,5,1880,https://youtu.be/oIJ5iubhwRg?t=1880,8,White Christmas,12/4/2026,,,,,,,,,TRUE
 12/24/2021,93,6,2234,https://youtu.be/oIJ5iubhwRg?t=2234,4,God Rest Ye Merry Gentlemen,12/22/2023,,,,,,,,,TRUE
 12/24/2021,93,7,2610,https://youtu.be/oIJ5iubhwRg?t=2610,5,I'll be home for Christmas,12/20/2024,,,,,,,,,TRUE
-12/24/2021,93,8,2973,https://youtu.be/oIJ5iubhwRg?t=2973,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
+12/24/2021,93,8,2973,https://youtu.be/oIJ5iubhwRg?t=2973,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
 12/24/2021,93,9,3240,https://youtu.be/oIJ5iubhwRg?t=3240,3,O Holy Night,12/9/2022,,,,,,,,,
 12/31/2021,94,1,105,https://youtu.be/Rcivz__GFo4?t=105,12,Also Sprach Zarathustra,5/22/2026,,,,,,4,1,horn fills during solo?,TRUE
 12/31/2021,94,2,434,https://youtu.be/Rcivz__GFo4?t=434,18,Maiden Voyage,10/9/2026,,,,,,4,1,"fun fills, try new lead?",TRUE
 12/31/2021,94,3,850,https://youtu.be/Rcivz__GFo4?t=850,6,TSOP,11/6/2026,,,,,,4,1,"fix horns, PRACTICE, piano too hot in mix",TRUE
 12/31/2021,94,4,1197,https://youtu.be/Rcivz__GFo4?t=1197,14,Pick up the Pieces,9/18/2026,,,,,,4,1,organ too hot. PRACTICE!,TRUE
-12/31/2021,94,5,1424,https://youtu.be/Rcivz__GFo4?t=1424,8,Sing Sing Sing,2/14/2025,,,,,,4,1,messy but fun. practice! organ too hot,TRUE
+12/31/2021,94,5,1424,https://youtu.be/Rcivz__GFo4?t=1424,9,Sing Sing Sing,12/11/2026,,,,,,4,1,messy but fun. practice! organ too hot,TRUE
 12/31/2021,94,6,1830,https://youtu.be/Rcivz__GFo4?t=1830,16,"Mercy, Mercy, Mercy",9/25/2026,,,,,,5,1,need PREP scene; CAN DO BASS SOLO? oy,TRUE
 12/31/2021,94,7,2334,https://youtu.be/Rcivz__GFo4?t=2334,11,Jean Pierre in Egypt,7/4/2025,,,,,,3,1,oy so sad start,TRUE
 12/31/2021,94,8,2650,https://youtu.be/Rcivz__GFo4?t=2650,13,Manteca,10/30/2026,,,,,,4,1,back to melodica?,TRUE
 12/31/2021,94,9,3017,https://youtu.be/Rcivz__GFo4?t=3017,4,What are you doing New Year's Eve?,12/27/2024,,,,,,,,,#N/A
 1/7/2022,95,1,238,https://youtu.be/lnzNHv36_sI?t=238,11,New Day LoFi,8/21/2026,,,,,,3,1,needs bridge (added later),TRUE
-1/7/2022,95,2,508,https://youtu.be/lnzNHv36_sI?t=508,14,Moanin,3/6/2026,,,,,,3,1,"organ too hot, dry, nice bass solo",TRUE
+1/7/2022,95,2,508,https://youtu.be/lnzNHv36_sI?t=508,15,Moanin,12/11/2026,,,,,,3,1,"organ too hot, dry, nice bass solo",TRUE
 1/7/2022,95,3,912,https://youtu.be/lnzNHv36_sI?t=912,12,God Bless the Child,10/16/2026,,,,,,3,1,practice and RELAX,TRUE
 1/7/2022,95,4,1589,https://youtu.be/lnzNHv36_sI?t=1589,17,Eleven Twelve,9/18/2026,,,,,,,,,TRUE
 1/7/2022,95,5,1930,https://youtu.be/lnzNHv36_sI?t=1930,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
@@ -771,7 +771,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/21/2022,97,6,2350,https://youtu.be/vFJFp1oRZE8?t=2350,7,Time after Time,7/31/2026,,,,,,4,1,ok but practice more; tone too thin?,TRUE
 1/21/2022,97,7,2894,https://youtu.be/vFJFp1oRZE8?t=2894,13,La Fiesta,8/7/2026,,,,,,4,1,fun. bring drums up slightly; gtr?,TRUE
 1/21/2022,97,8,3497,https://youtu.be/vFJFp1oRZE8?t=3497,1,Variations on Dinosaur Night,1/21/2022,,,,,,5,1,surprisingly good,#N/A
-1/28/2022,98,1,65,https://youtu.be/zEpV0UCl2es?t=65,14,Corcovado,5/1/2026,,,,,,4,1,,TRUE
+1/28/2022,98,1,65,https://youtu.be/zEpV0UCl2es?t=65,15,Corcovado,12/4/2026,,,,,,4,1,,TRUE
 1/28/2022,98,2,430,https://youtu.be/zEpV0UCl2es?t=430,17,Impressions,7/17/2026,,,,,,,,,TRUE
 1/28/2022,98,3,775,https://youtu.be/zEpV0UCl2es?t=775,14,Memories of Tomorrow,11/20/2026,,,,,,,,,TRUE
 1/28/2022,98,4,1142,https://youtu.be/zEpV0UCl2es?t=1142,17,Nardis,3/20/2026,,,,,,,,,TRUE
@@ -846,7 +846,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/25/2022,106,7,2548,https://youtu.be/-yO13Zr2O50?t=2548,1,Closer March 25,3/25/2022,,,,,,,,,#N/A
 4/1/2022,107,1,229,https://youtu.be/XB_QekGAhUU?t=229,15,Desde,6/26/2026,,,,,,,,,TRUE
 4/1/2022,107,2,697,https://youtu.be/XB_QekGAhUU?t=697,17,Autumn Leaves,8/28/2026,,,,,,,,,TRUE
-4/1/2022,107,3,1137,https://youtu.be/XB_QekGAhUU?t=1137,14,Moanin,3/6/2026,,,,,,,,,TRUE
+4/1/2022,107,3,1137,https://youtu.be/XB_QekGAhUU?t=1137,15,Moanin,12/11/2026,,,,,,,,,TRUE
 4/1/2022,107,4,1565,https://youtu.be/XB_QekGAhUU?t=1565,17,Nardis,3/20/2026,,,,,,,,,TRUE
 4/1/2022,107,5,1967,https://youtu.be/XB_QekGAhUU?t=1967,17,There will never be another you,9/18/2026,,,,,,,,,TRUE
 4/1/2022,107,6,2280,https://youtu.be/XB_QekGAhUU?t=2280,16,Swim Shebang,8/28/2026,,,,,,,,,TRUE
@@ -861,7 +861,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/8/2022,108,7,3202,https://youtu.be/47KbvV1znH8?t=3202,12,Them Funky Changes,7/31/2026,,,,,,,,,TRUE
 4/8/2022,108,8,3620,https://youtu.be/47KbvV1znH8?t=3620,1,Closer April 8,4/8/2022,,,,,,,,,#N/A
 4/15/2022,109,1,82,https://youtu.be/ie-BmPj4-rQ?t=82,15,Angel Eyes,8/21/2026,,,,,,,,,TRUE
-4/15/2022,109,2,617,https://youtu.be/ie-BmPj4-rQ?t=617,14,Corcovado,5/1/2026,,,,,,4,,,TRUE
+4/15/2022,109,2,617,https://youtu.be/ie-BmPj4-rQ?t=617,15,Corcovado,12/4/2026,,,,,,4,,,TRUE
 4/15/2022,109,3,1006,https://youtu.be/ie-BmPj4-rQ?t=1006,14,Very Early,7/31/2026,,,,,,4,,,TRUE
 4/15/2022,109,4,1470,https://youtu.be/ie-BmPj4-rQ?t=1470,13,Axel F,10/30/2026,,,,,,,,,TRUE
 4/15/2022,109,5,1792,https://youtu.be/ie-BmPj4-rQ?t=1792,17,"Camilla (the Old, Old story)",3/20/2026,,,,,,5,1,sounds good in google headphones,TRUE
@@ -1010,8 +1010,8 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/19/2022,127,7,2754,https://youtu.be/VXmjfiJz2ZM?t=2754,6,Umbrella,8/29/2025,,,,,,5,1,try Rock Drummer? bring up organ? horns?,TRUE
 8/19/2022,127,8,3175,https://youtu.be/VXmjfiJz2ZM?t=3175,2,Closer Aug 19,4/4/2025,,,,,,,,,#N/A
 8/26/2022,128,1,85,https://youtu.be/O9QM80LF2bA?t=85,13,Footprints,4/24/2026,,,,,,4,1,e pno too hot,TRUE
-8/26/2022,128,2,450,https://youtu.be/O9QM80LF2bA?t=450,14,Moanin,3/6/2026,,,,,,4,,solo ended but then kept going,TRUE
-8/26/2022,128,3,876,https://youtu.be/O9QM80LF2bA?t=876,14,Corcovado,5/1/2026,,,,,,4,1,"nice piano solo; organ seems too dry, fix random drum end",TRUE
+8/26/2022,128,2,450,https://youtu.be/O9QM80LF2bA?t=450,15,Moanin,12/11/2026,,,,,,4,,solo ended but then kept going,TRUE
+8/26/2022,128,3,876,https://youtu.be/O9QM80LF2bA?t=876,15,Corcovado,12/4/2026,,,,,,4,1,"nice piano solo; organ seems too dry, fix random drum end",TRUE
 8/26/2022,128,4,1322,https://youtu.be/O9QM80LF2bA?t=1322,19,Samba de Orfeu,9/25/2026,,,,,,4,1,,TRUE
 8/26/2022,128,5,1658,https://youtu.be/O9QM80LF2bA?t=1658,17,Naima,8/14/2026,,,,,,4,1,,TRUE
 8/26/2022,128,6,2075,https://youtu.be/O9QM80LF2bA?t=2075,16,Samba e Amor,9/25/2026,,,,,,4,1,try melodica,TRUE
@@ -1101,12 +1101,12 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/2/2022,139,1,158,https://youtube.com/live/ezlBzx7DvTU?t=158,15,Beautiful Love,11/13/2026,,,,,,5,yes,,TRUE
 12/2/2022,139,2,490,https://youtube.com/live/ezlBzx7DvTU?t=490,15,Desde,6/26/2026,,,,,,,,,TRUE
 12/2/2022,139,3,950,https://youtube.com/live/ezlBzx7DvTU?t=950,12,Saga of Harrison Crabfeathers,11/13/2026,,,,,,5,yes,,TRUE
-12/2/2022,139,4,1321,https://youtube.com/live/ezlBzx7DvTU?t=1321,8,Christmastime is Here,12/5/2025,,,,,,5,yes,,TRUE
+12/2/2022,139,4,1321,https://youtube.com/live/ezlBzx7DvTU?t=1321,9,Christmastime is Here,12/11/2026,,,,,,5,yes,,TRUE
 12/2/2022,139,5,1880,https://youtube.com/live/ezlBzx7DvTU?t=1880,17,Nardis,3/20/2026,,,,,,5,yes,Done,TRUE
 12/2/2022,139,6,2305,https://youtube.com/live/ezlBzx7DvTU?t=2305,17,Stolen Moments,9/18/2026,,,,,,,,,TRUE
 12/2/2022,139,7,2720,https://youtube.com/live/ezlBzx7DvTU?t=2720,15,Alberta,5/1/2026,,,,,,,,,TRUE
 12/2/2022,139,8,3088,https://youtube.com/live/ezlBzx7DvTU?t=3088,1,Snow Petrels Closer,12/2/2022,,,,,,,,,#N/A
-12/9/2022,140,1,151,https://youtube.com/live/2vM_dR9jpjk?t=151,7,The Holly and the Ivy,12/12/2025,,,,,,,,,TRUE
+12/9/2022,140,1,151,https://youtube.com/live/2vM_dR9jpjk?t=151,8,The Holly and the Ivy,12/4/2026,,,,,,,,,TRUE
 12/9/2022,140,2,546,https://youtube.com/live/2vM_dR9jpjk?t=546,11,These Foolish Things Remind me of You,6/26/2026,,,,,,5,yes,,TRUE
 12/9/2022,140,3,947,https://youtube.com/live/2vM_dR9jpjk?t=947,14,Dindi,9/4/2026,,,,,,,,,TRUE
 12/9/2022,140,4,1511,https://youtube.com/live/2vM_dR9jpjk?t=1511,8,Girl Talk,6/5/2026,,,,,,,,,TRUE
@@ -1116,8 +1116,8 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/9/2022,140,8,3420,https://youtube.com/live/2vM_dR9jpjk?t=3420,3,O Holy Night,12/9/2022,,,,,,5,,,#N/A
 12/16/2022,141,1,269,https://youtube.com/live/676nV2NzygY?t=269,14,So Nice,10/23/2026,,,,,,4,,,TRUE
 12/16/2022,141,2,665,https://youtube.com/live/676nV2NzygY?t=665,14,Emily,9/11/2026,,,,,,,,,TRUE
-12/16/2022,141,3,950,https://youtube.com/live/676nV2NzygY?t=950,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
-12/16/2022,141,4,1287,https://youtube.com/live/676nV2NzygY?t=1287,13,A Foggy Day (in London town),5/15/2026,,,,,,5,yes,nice intro -- switch to gnd piano throughout?,TRUE
+12/16/2022,141,3,950,https://youtube.com/live/676nV2NzygY?t=950,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
+12/16/2022,141,4,1287,https://youtube.com/live/676nV2NzygY?t=1287,14,A Foggy Day (in London town),12/4/2026,,,,,,5,yes,nice intro -- switch to gnd piano throughout?,TRUE
 12/16/2022,141,5,1560,https://youtube.com/live/676nV2NzygY?t=1560,12,Frog,9/4/2026,,,,,,,,,TRUE
 12/16/2022,141,6,2124,https://youtube.com/live/676nV2NzygY?t=2124,12,A Child is Born,11/27/2026,,,,,,4,,better perc?,TRUE
 12/16/2022,141,7,2618,https://youtube.com/live/676nV2NzygY?t=2618,8,Beat 70,12/26/2025,,,,,,,,,TRUE
@@ -1128,9 +1128,9 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/23/2022,142,4,1137,https://youtube.com/live/iH6lwOJ7Gb4?t=1137,4,God Rest Ye Merry Gentlemen,12/22/2023,,,,,,,,,TRUE
 12/23/2022,142,5,1578,https://youtube.com/live/iH6lwOJ7Gb4?t=1578,13,Some Other Funk,7/24/2026,,,,,,5,yes,groovy combinations of sounds,TRUE
 12/23/2022,142,6,1985,https://youtube.com/live/iH6lwOJ7Gb4?t=1985,11,De Volta Ao Samba,9/25/2026,,,,,,4,yes,"accordion quiet, piano loud",TRUE
-12/23/2022,142,7,2524,https://youtube.com/live/iH6lwOJ7Gb4?t=2524,5,O Come O Come Emmanuel,12/19/2025,,,,,,5,yes,,TRUE
+12/23/2022,142,7,2524,https://youtube.com/live/iH6lwOJ7Gb4?t=2524,6,O Come O Come Emmanuel,12/11/2026,,,,,,5,yes,,TRUE
 12/23/2022,142,8,3050,https://youtube.com/live/iH6lwOJ7Gb4?t=3050,3,What'll I Do?,9/5/2025,,,,,,5,yes,,TRUE
-12/23/2022,142,9,3428,https://youtube.com/live/iH6lwOJ7Gb4?t=3428,7,White Christmas,12/6/2024,,,,,,,,,TRUE
+12/23/2022,142,9,3428,https://youtube.com/live/iH6lwOJ7Gb4?t=3428,8,White Christmas,12/4/2026,,,,,,,,,TRUE
 12/30/2022,143,1,136,https://youtube.com/live/ayeY3t9WvGA?t=136,10,They Can't Take That Away from Me,10/23/2026,,,,,,4,yes,,TRUE
 12/30/2022,143,2,514,https://youtube.com/live/ayeY3t9WvGA?t=514,13,How Insensitive,6/26/2026,,,,,,4,yes,too many clams on melody!,TRUE
 12/30/2022,143,3,858,https://youtube.com/live/ayeY3t9WvGA?t=858,11,Midnight,7/3/2026,,,,,,,,,TRUE
@@ -1145,7 +1145,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/6/2023,144,3,1024,https://youtube.com/live/AgOf7ObdkGY?t=1024,13,Bye Bye Blackbird,10/23/2026,,,,,,5,yes,nice solo!,TRUE
 1/6/2023,144,4,1446,https://youtube.com/live/AgOf7ObdkGY?t=1446,13,Freedom Jazz Dance,11/6/2026,,,,,,5,yes,,TRUE
 1/6/2023,144,5,1920,https://youtube.com/live/AgOf7ObdkGY?t=1920,17,Naima,8/14/2026,,,,,,,,,TRUE
-1/6/2023,144,6,2460,https://youtube.com/live/AgOf7ObdkGY?t=2460,14,Moanin,3/6/2026,,,,,,,,,TRUE
+1/6/2023,144,6,2460,https://youtube.com/live/AgOf7ObdkGY?t=2460,15,Moanin,12/11/2026,,,,,,,,,TRUE
 1/6/2023,144,7,2879,https://youtube.com/live/AgOf7ObdkGY?t=2879,6,Umbrella,8/29/2025,,,,,,3,yes,"practice, singing not great",TRUE
 1/6/2023,144,8,3207,https://youtube.com/live/AgOf7ObdkGY?t=3207,1,Closer Jan 6,1/6/2023,,,,,,,,,#N/A
 1/13/2023,145,1,126,https://youtube.com/live/twnyETfghJY?t=126,16,Nearness of you,9/4/2026,,,,,,,,,TRUE
@@ -1180,7 +1180,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 2/3/2023,148,6,2140,https://youtube.com/live/kyx5vcS24Tk?t=2140,14,Morning,10/2/2026,,,,,,,,,TRUE
 2/3/2023,148,7,2575,https://youtube.com/live/kyx5vcS24Tk?t=2575,14,Pick up the Pieces,9/18/2026,,,,,,,,,TRUE
 2/3/2023,148,8,3200,https://youtube.com/live/kyx5vcS24Tk?t=3200,1,Closer Feb 3,2/3/2023,,,,,,4,,swingy!,#N/A
-2/10/2023,149,1,248,https://youtube.com/live/9WTFsLMNhHk?t=248,8,Look of Love,7/24/2026,,,,,,4,1,yah good,TRUE
+2/10/2023,149,1,248,https://youtube.com/live/9WTFsLMNhHk?t=248,9,Look of Love,12/11/2026,,,,,,4,1,yah good,TRUE
 2/10/2023,149,2,720,https://youtube.com/live/9WTFsLMNhHk?t=720,14,Emily,9/11/2026,,,,,,4,1,practice man practice,TRUE
 2/10/2023,149,3,1045,https://youtube.com/live/9WTFsLMNhHk?t=1045,9,It Might as Well be Spring,3/13/2026,,,,,,4,1,practice please,TRUE
 2/10/2023,149,4,1450,https://youtube.com/live/9WTFsLMNhHk?t=1450,16,Cold Duck Time,5/8/2026,,,,,,4,1,transitions not great,TRUE
@@ -1218,7 +1218,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/10/2023,153,3,1158,https://youtube.com/live/4WWV1-H7mrQ?t=1158,11,Midnight,7/3/2026,,,,,,,,,TRUE
 3/10/2023,153,4,1533,https://youtube.com/live/4WWV1-H7mrQ?t=1533,12,So Danco Samba,7/3/2026,,,,,,,,,TRUE
 3/10/2023,153,5,1859,https://youtube.com/live/4WWV1-H7mrQ?t=1859,9,Soul Sauce,10/16/2026,,,,,,,,,TRUE
-3/10/2023,153,6,2240,https://youtube.com/live/4WWV1-H7mrQ?t=2240,13,A Foggy Day (in London town),5/15/2026,,,,,,,,,TRUE
+3/10/2023,153,6,2240,https://youtube.com/live/4WWV1-H7mrQ?t=2240,14,A Foggy Day (in London town),12/4/2026,,,,,,,,,TRUE
 3/10/2023,153,7,2662,https://youtube.com/live/4WWV1-H7mrQ?t=2662,1,Interlude March 10,3/10/2023,,,,,,,,,#N/A
 3/10/2023,153,8,3023,https://youtube.com/live/4WWV1-H7mrQ?t=3023,15,The Chicken,11/27/2026,,,,,,,,,TRUE
 3/10/2023,153,9,,,15,How Deep is the Ocean,11/27/2026,,,,,,,,,TRUE
@@ -1307,7 +1307,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 5/26/2023,164,1,268,https://youtu.be/-vNFbFO0LgE?t=268,16,All Blues,7/3/2026,,,,,,,,,TRUE
 5/26/2023,164,2,715,https://youtu.be/-vNFbFO0LgE?t=715,15,Desde,6/26/2026,,,,,,,,,TRUE
 5/26/2023,164,3,968,https://youtu.be/-vNFbFO0LgE?t=968,10,Take Five (King Tubby),1/9/2026,,,,,,,,,TRUE
-5/26/2023,164,4,1533,https://youtu.be/-vNFbFO0LgE?t=1533,14,Moanin,3/6/2026,,,,,,,,,TRUE
+5/26/2023,164,4,1533,https://youtu.be/-vNFbFO0LgE?t=1533,15,Moanin,12/11/2026,,,,,,,,,TRUE
 5/26/2023,164,5,1859,https://youtu.be/-vNFbFO0LgE?t=1859,17,Nardis,3/20/2026,,,,,,,,,TRUE
 5/26/2023,164,6,2240,https://youtu.be/-vNFbFO0LgE?t=2240,16,Cold Duck Time,5/8/2026,,,,,,,,,TRUE
 5/26/2023,164,7,2662,https://youtu.be/-vNFbFO0LgE?t=2662,19,Caravan,9/25/2026,,,,,,,,,TRUE
@@ -1334,7 +1334,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 6/16/2023,167,4,1533,https://youtu.be/mCMfAeOwY0c?t=1533,13,My Romance,9/25/2026,,,,,,,,,TRUE
 6/16/2023,167,5,1859,https://youtu.be/mCMfAeOwY0c?t=1859,14,Cissy Strut,6/5/2026,,,,,,,,,TRUE
 6/16/2023,167,6,2240,https://youtu.be/mCMfAeOwY0c?t=2240,17,Stolen Moments,9/18/2026,,,,,,,,,TRUE
-6/16/2023,167,7,2662,https://youtu.be/mCMfAeOwY0c?t=2662,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+6/16/2023,167,7,2662,https://youtu.be/mCMfAeOwY0c?t=2662,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 6/16/2023,167,8,3023,https://youtu.be/mCMfAeOwY0c?t=3023,7,Here's that Rainy Day,11/13/2026,,,,,,,,,TRUE
 6/23/2023,168,1,268,https://youtu.be/w28RQAWi17U?t=268,10,They Can't Take that away from me,10/23/2026,,,,,,,,,TRUE
 6/23/2023,168,2,715,https://youtu.be/w28RQAWi17U?t=715,13,Caminhos Cruzados,9/18/2026,,,,,,,,,TRUE
@@ -1354,13 +1354,13 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 6/30/2023,169,8,3023,https://youtube.com/live/mIqp0kq__Ck?t=3023,14,Pick up the Pieces,9/18/2026,,,,,,,,,TRUE
 6/30/2023,169,9,,,1,Ode to Missing Sustain Pedal,6/30/2023,,,,,,,,,#N/A
 7/7/2023,170,1,268,https://youtube.com/live/V1eMn0Axslw?t=268,16,My Funny Valentine,10/2/2026,,,,,,,,,TRUE
-7/7/2023,170,2,715,https://youtube.com/live/V1eMn0Axslw?t=715,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+7/7/2023,170,2,715,https://youtube.com/live/V1eMn0Axslw?t=715,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 7/7/2023,170,3,1158,https://youtube.com/live/V1eMn0Axslw?t=1158,11,Close your Eyes,8/21/2026,,,,,,,,,TRUE
 7/7/2023,170,4,1533,https://youtube.com/live/V1eMn0Axslw?t=1533,9,Sister Sadie,10/9/2026,,,,,,,,,TRUE
 7/7/2023,170,5,1859,https://youtube.com/live/V1eMn0Axslw?t=1859,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
 7/7/2023,170,6,2240,https://youtube.com/live/V1eMn0Axslw?t=2240,14,Coming Home,8/14/2026,,,,,,,,,TRUE
 7/7/2023,170,7,2662,https://youtube.com/live/V1eMn0Axslw?t=2662,4,Take me to the River,5/15/2026,,,,,,,,,TRUE
-7/7/2023,170,8,3023,https://youtube.com/live/V1eMn0Axslw?t=3023,8,Look of Love,7/24/2026,,,,,,,,,TRUE
+7/7/2023,170,8,3023,https://youtube.com/live/V1eMn0Axslw?t=3023,9,Look of Love,12/11/2026,,,,,,,,,TRUE
 7/14/2023,171,1,268,https://youtube.com/live/fKV5HywfAsw?t=268,16,Alice in Wonderland,11/27/2026,,,,,,,,,TRUE
 7/14/2023,171,2,715,https://youtube.com/live/fKV5HywfAsw?t=715,8,Chega de Saudade,11/20/2026,,,,,,,,,TRUE
 7/14/2023,171,3,1158,https://youtube.com/live/fKV5HywfAsw?t=1158,3,Fulani Chant (WFW Isolation Remix),7/14/2023,,,,,,,,,TRUE
@@ -1375,7 +1375,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 7/21/2023,172,4,1533,https://youtube.com/live/ElbkjWw665s?t=1533,14,Morning,10/2/2026,,,,,,,,,TRUE
 7/21/2023,172,5,1859,https://youtube.com/live/ElbkjWw665s?t=1859,18,Poinciana,10/30/2026,,,,,,,,,TRUE
 7/21/2023,172,6,2240,https://youtube.com/live/ElbkjWw665s?t=2240,15,What is this thing called love,11/20/2026,,,,,,,,,TRUE
-7/21/2023,172,7,2662,https://youtube.com/live/ElbkjWw665s?t=2662,3,Some other time,7/17/2026,,,,,,,,,TRUE
+7/21/2023,172,7,2662,https://youtube.com/live/ElbkjWw665s?t=2662,4,Some other time,12/4/2026,,,,,,,,,TRUE
 7/21/2023,172,8,3023,https://youtube.com/live/ElbkjWw665s?t=3023,13,Septimus Prime,4/17/2026,,,,,,,,,TRUE
 7/21/2023,172,9,,,4,CQ,11/15/2024,,,,,,,,,TRUE
 7/28/2023,173,1,268,https://youtube.com/live/4JSpJDLIYKI?t=268,15,Angel Eyes,8/21/2026,,,,,,,,,TRUE
@@ -1387,7 +1387,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 7/28/2023,173,7,2662,https://youtube.com/live/4JSpJDLIYKI?t=2662,10,Give me the Night,8/7/2026,,,,,,,,,TRUE
 7/28/2023,173,8,3023,https://youtube.com/live/4JSpJDLIYKI?t=3023,13,Inch Worm,8/14/2026,,,,,,,,,TRUE
 8/4/2023,174,1,268,https://youtube.com/live/aCkWiRbNVbM?t=268,16,Samba e Amor,9/25/2026,,,,,,,,,TRUE
-8/4/2023,174,2,715,https://youtube.com/live/aCkWiRbNVbM?t=715,13,A Foggy Day (in London Town),5/15/2026,,,,,,,,,TRUE
+8/4/2023,174,2,715,https://youtube.com/live/aCkWiRbNVbM?t=715,14,A Foggy Day (in London Town),12/4/2026,,,,,,,,,TRUE
 8/4/2023,174,3,1158,https://youtube.com/live/aCkWiRbNVbM?t=1158,11,De Volta ao Samba,9/25/2026,,,,,,,,,TRUE
 8/4/2023,174,4,1533,https://youtube.com/live/aCkWiRbNVbM?t=1533,9,Agua de Beber,9/11/2026,,,,,,,,,TRUE
 8/4/2023,174,5,1859,https://youtube.com/live/aCkWiRbNVbM?t=1859,13,Stars Fell on Alabama,9/4/2026,,,,,,,,,TRUE
@@ -1457,7 +1457,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 9/29/2023,,4,,,11,Trans Europe Express,11/6/2026,,,,,,,,,TRUE
 9/29/2023,,5,,,13,Axel F,10/30/2026,,,,,,,,,TRUE
 9/29/2023,,6,,,14,Cantaloupe Island,10/30/2026,,,,,,,,,TRUE
-9/29/2023,,7,,,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+9/29/2023,,7,,,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 9/29/2023,,8,,,14,Zero-Nineteen,10/23/2026,,,,,,,,,TRUE
 9/29/2023,,9,,,11,Jean Pierre in Egypt,7/4/2025,,,,,,,,,TRUE
 9/29/2023,,10,,,13,Some Other Funk,7/24/2026,,,,,,,,,TRUE
@@ -1472,10 +1472,10 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/6/2023,181,4,1533,https://youtube.com/live/72lHM0ID4_8?t=1533,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
 10/6/2023,181,5,1859,https://youtube.com/live/72lHM0ID4_8?t=1859,14,Memories of Tomorrow,11/20/2026,,,,,,,,,TRUE
 10/6/2023,181,6,2240,https://youtube.com/live/72lHM0ID4_8?t=2240,17,Stolen Moments,9/18/2026,,,,,,,,,TRUE
-10/6/2023,181,7,2662,https://youtube.com/live/72lHM0ID4_8?t=2662,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+10/6/2023,181,7,2662,https://youtube.com/live/72lHM0ID4_8?t=2662,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 10/6/2023,181,8,3023,https://youtube.com/live/72lHM0ID4_8?t=3023,1,variations on inchworm,10/6/2023,,,,,,,,,#N/A
 10/13/2023,182,1,69,https://youtu.be/3gn7cZOMOqA?t=69,19,Little Sunflower,10/2/2026,,,,,,,,,TRUE
-10/13/2023,182,2,715,https://youtu.be/3gn7cZOMOqA?t=715,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+10/13/2023,182,2,715,https://youtu.be/3gn7cZOMOqA?t=715,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 10/13/2023,182,3,1158,https://youtu.be/3gn7cZOMOqA?t=1158,10,Feel like going home,9/18/2026,,,,,,,,,TRUE
 10/13/2023,182,4,1533,https://youtu.be/3gn7cZOMOqA?t=1533,14,So Nice,10/23/2026,,,,,,,,,TRUE
 10/13/2023,182,5,1859,https://youtu.be/3gn7cZOMOqA?t=1859,11,Midnight,7/3/2026,,,,,,,,,TRUE
@@ -1484,7 +1484,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/13/2023,182,8,3023,https://youtu.be/3gn7cZOMOqA?t=3023,4,CQ,11/15/2024,,,,,,,,,TRUE
 10/20/2023,183,1,,,15,Beautiful Love,11/13/2026,,,,,,,,,TRUE
 10/20/2023,183,2,,,14,This Can't Be Love,10/9/2026,,,,,,,,,TRUE
-10/20/2023,183,3,,,8,Look of Love,7/24/2026,,,,,,,,,TRUE
+10/20/2023,183,3,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
 10/20/2023,183,4,,,13,Inch Worm,8/14/2026,,,,,,,,,TRUE
 10/20/2023,183,5,,,1,The Bay,10/20/2023,,,,,,,,,#N/A
 10/20/2023,183,6,,,1,Wood and Grassland,10/20/2023,,,,,,,,,#N/A
@@ -1534,15 +1534,15 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/1/2023,189,1,,,15,Angel Eyes,8/21/2026,,,,,,,,,TRUE
 12/1/2023,189,2,,,8,Beat 70,12/26/2025,,,,,,,,,TRUE
 12/1/2023,189,3,,,11,Triste,5/15/2026,,,,,,,,,TRUE
-12/1/2023,189,4,,,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
+12/1/2023,189,4,,,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
 12/1/2023,189,5,,,10,Lucky Southern,12/5/2025,,,,,,,,,TRUE
 12/1/2023,189,6,,,13,Stars Fell on Alabama,9/4/2026,,,,,,,,,TRUE
-12/1/2023,189,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
-12/1/2023,189,8,,,8,Christmastime is Here,12/5/2025,,,,,,,,,TRUE
+12/1/2023,189,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
+12/1/2023,189,8,,,9,Christmastime is Here,12/11/2026,,,,,,,,,TRUE
 12/8/2023,190,1,,,10,Some day My Prince will Come,7/31/2026,,,,,,,,,TRUE
 12/8/2023,190,2,,,9,Cast your fate to the wind,7/17/2026,,,,,,,,,TRUE
 12/8/2023,190,3,,,16,Samba e Amor,9/25/2026,,,,,,,,,TRUE
-12/8/2023,190,4,,,7,White Christmas,12/6/2024,,,,,,,,,TRUE
+12/8/2023,190,4,,,8,White Christmas,12/4/2026,,,,,,,,,TRUE
 12/8/2023,190,5,,,17,My Little Suede Shoes,5/29/2026,,,,,,,,,TRUE
 12/8/2023,190,6,,,9,O Christmas Tree,12/5/2025,,,,,,,,,TRUE
 12/8/2023,190,7,,,10,Give me the Night,8/7/2026,,,,,,,,,TRUE
@@ -1553,7 +1553,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/15/2023,191,4,,,17,All the things you are,6/12/2026,,,,,,,,,TRUE
 12/15/2023,191,5,1800,https://youtube.com/live/PFt-ZzJqLC8?t=1800,17,Eleven Twelve,9/18/2026,,,,,,,,,TRUE
 12/15/2023,191,6,,,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
-12/15/2023,191,7,,,7,The Holly and the Ivy,12/12/2025,,,,,,,,,TRUE
+12/15/2023,191,7,,,8,The Holly and the Ivy,12/4/2026,,,,,,,,,TRUE
 12/15/2023,191,8,,,2,The Christmas Song,12/15/2023,,,,,,,,,#N/A
 12/22/2023,192,1,,,12,A Child is Born,11/27/2026,,,,,,,,,TRUE
 12/22/2023,192,2,,,12,The Touch of your Lips,10/30/2026,,,,,,,,,TRUE
@@ -1561,7 +1561,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/22/2023,192,4,,,5,Go Tell it on the Mountain,12/26/2025,,,,,,,,,TRUE
 12/22/2023,192,5,,,4,God Rest Ye Merry Gentlemen,12/22/2023,,,,,,,,,TRUE
 12/22/2023,192,6,,,3,Skating,12/19/2025,,,,,,,,,#N/A
-12/22/2023,192,7,,,5,O Come O Come Emmanuel,12/19/2025,,,,,,,,,TRUE
+12/22/2023,192,7,,,6,O Come O Come Emmanuel,12/11/2026,,,,,,,,,TRUE
 12/22/2023,192,8,,,1,Some Children Him,12/22/2023,,,,,,,,,#N/A
 12/29/2023,193,1,,,12,Also Sprach Zarathustra,5/22/2026,,,,,,,,,TRUE
 12/29/2023,193,2,,,16,Alice in Wonderland,11/27/2026,,,,,,,,,TRUE
@@ -1569,10 +1569,10 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/29/2023,193,4,,,16,All Blues,7/3/2026,,,,,,,,,TRUE
 12/29/2023,193,5,,,12,Frog,9/4/2026,,,,,,,,,TRUE
 12/29/2023,193,6,,,12,So Danco Samba,7/3/2026,,,,,,,,,TRUE
-12/29/2023,193,7,,,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+12/29/2023,193,7,,,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 12/29/2023,193,8,,,4,What are you doing New Year's Eve?,12/27/2024,,,,,,,,,#N/A
 1/5/2024,194,1,,,15,Desde,6/26/2026,,,,,,,,,TRUE
-1/5/2024,194,2,,,14,Moanin,3/6/2026,,,,,,,,,TRUE
+1/5/2024,194,2,,,15,Moanin,12/11/2026,,,,,,,,,TRUE
 1/5/2024,194,3,,,9,Soul Sauce,10/16/2026,,,,,,,,,TRUE
 1/5/2024,194,4,,,16,My Funny Valentine,10/2/2026,,,,,,,,,TRUE
 1/5/2024,194,5,,,7,Simplismente,9/20/2024,,,,,,,,,TRUE
@@ -1584,11 +1584,11 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/12/2024,195,3,1158,https://youtube.com/live/dkMgQ_pHYNk?t=1158,13,Caminhos Cruzados,9/18/2026,,,,,,,,,TRUE
 1/12/2024,195,4,1533,https://youtube.com/live/dkMgQ_pHYNk?t=1533,15,The Chicken,11/27/2026,,,,,,,,,TRUE
 1/12/2024,195,5,1859,https://youtube.com/live/dkMgQ_pHYNk?t=1859,14,Emily,9/11/2026,,,,,,,,,TRUE
-1/12/2024,195,6,2240,https://youtube.com/live/dkMgQ_pHYNk?t=2240,13,A Foggy Day (in London Town),5/15/2026,,,,,,,,,TRUE
+1/12/2024,195,6,2240,https://youtube.com/live/dkMgQ_pHYNk?t=2240,14,A Foggy Day (in London Town),12/4/2026,,,,,,,,,TRUE
 1/12/2024,195,7,2662,https://youtube.com/live/dkMgQ_pHYNk?t=2662,12,If you want me to stay,8/7/2026,,,,,,,,,TRUE
 1/12/2024,195,8,3339,https://youtube.com/live/dkMgQ_pHYNk?t=3339,1,Melodica looper and VCV,1/12/2024,,,,,,,,,#N/A
 1/19/2024,196,1,,,8,Mad World,6/5/2026,,,,,,,,,TRUE
-1/19/2024,196,2,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+1/19/2024,196,2,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 1/19/2024,196,3,,,16,If i were a bell,9/25/2026,,,,,,,,,TRUE
 1/19/2024,196,4,,,13,La Fiesta,8/7/2026,,,,,,,,,TRUE
 1/19/2024,196,5,,,17,Look to the Sky,8/28/2026,,,,,,,,,TRUE
@@ -1614,7 +1614,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 2/2/2024,198,8,,,1,Orba with VCV swirling,2/2/2024,,,,,,,,,#N/A
 2/9/2024,199,1,,,14,So Nice,10/23/2026,,,,,,,,,TRUE
 2/9/2024,199,2,,,17,Stolen Moments,9/18/2026,,,,,,,,,TRUE
-2/9/2024,199,3,,,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+2/9/2024,199,3,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 2/9/2024,199,4,,,13,Some Other Funk,7/24/2026,,,,,,,,,TRUE
 2/9/2024,199,5,1887,https://youtube.com/live/58Ubua0JmUU?t=1887,17,Nardis,3/20/2026,,,,,,,,,TRUE
 2/9/2024,199,6,,,10,They Can't Take that away from me,10/23/2026,,,,,,,,,TRUE
@@ -1689,13 +1689,13 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/5/2024,,9,,,2,Lovesong,4/5/2024,,,,,,,,,TRUE
 4/5/2024,,10,,,4,Take Me To the River,5/15/2026,,,,,,,,,TRUE
 4/5/2024,,11,,,1,Pinnacles (Abscission Day),4/5/2024,,,,,,,,,#N/A
-4/12/2024,204,1,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+4/12/2024,204,1,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 4/12/2024,204,2,,,12,The Touch of your Lips,10/30/2026,,,,,,,,,TRUE
 4/12/2024,204,3,,,12,This Masquerade,6/12/2026,,,,,,,,,TRUE
 4/12/2024,204,4,,,8,River Man,7/24/2026,,,,,,,,,TRUE
 4/12/2024,204,5,,,11,Au Privave,7/10/2026,,,,,,,,,TRUE
 4/12/2024,204,6,,,15,How Deep is the Ocean,11/27/2026,,,,,,,,,TRUE
-4/12/2024,204,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+4/12/2024,204,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 4/12/2024,204,8,,,1,improv closer apr 12,4/12/2024,,,,,,,,,#N/A
 4/19/2024,205,1,,,16,Swim Shebang,8/28/2026,,,,,,,,,TRUE
 4/19/2024,205,2,,,8,Chega de Saudade,11/20/2026,,,,,,,,,TRUE
@@ -1728,8 +1728,8 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 5/10/2024,208,5,,,11,New Day LoFi,8/21/2026,,,,,,,,,TRUE
 5/10/2024,208,6,,,13,Mo Better Blues,11/6/2026,,,,,,,,,TRUE
 5/10/2024,208,7,,,12,Frog,9/4/2026,,,,,,,,,TRUE
-5/10/2024,208,8,,,8,Look of Love,7/24/2026,,,,,,,,,TRUE
-5/17/2024,209,1,,,13,A Foggy Day (in London Town),5/15/2026,,,,,,,,,TRUE
+5/10/2024,208,8,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
+5/17/2024,209,1,,,14,A Foggy Day (in London Town),12/4/2026,,,,,,,,,TRUE
 5/17/2024,209,2,,,15,Black Orpheus (Manha de Carnaval),7/17/2026,,,,,,,,,TRUE
 5/17/2024,209,3,,,10,Take Five (King Tubby),1/9/2026,,,,,,,,,TRUE
 5/17/2024,209,4,,,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
@@ -1792,7 +1792,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 7/5/2024,216,2,,,15,The Chicken,11/27/2026,,,,,,,,,TRUE
 7/5/2024,216,3,,,7,Up Jumped Spring,11/20/2026,,,,,,,,,TRUE
 7/5/2024,216,4,,,10,Georgia On My Mind,11/6/2026,,,,,,,,,TRUE
-7/5/2024,216,5,,,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+7/5/2024,216,5,,,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 7/5/2024,216,6,,,8,Girl from Ipanema,11/13/2026,,,,,,,,,TRUE
 7/5/2024,216,7,,,12,Monkey Pants,6/26/2026,,,,,,,,,TRUE
 7/5/2024,216,8,,,1,Closer July 6,7/5/2024,,,,,,,,,#N/A
@@ -1824,10 +1824,10 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/2/2024,219,1,,,9,Desafinado,9/11/2026,,,,,,,,,TRUE
 8/2/2024,219,2,,,9,Waters of March,6/5/2026,,,,,,,,,TRUE
 8/2/2024,219,3,,,17,Impressions,7/17/2026,,,,,,,,,TRUE
-8/2/2024,219,4,,,8,Look of Love,7/24/2026,,,,,,,,,TRUE
+8/2/2024,219,4,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
 8/2/2024,219,5,,,7,Deacon Blues,7/10/2026,,,,,,,,,TRUE
 8/2/2024,219,6,,,11,Trans Europe Express,11/6/2026,,,,,,,,,TRUE
-8/2/2024,219,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+8/2/2024,219,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 8/2/2024,219,8,,,1,ambient accordion closer Aug 2,8/2/2024,,,,,,,,,#N/A
 8/9/2024,220,1,,,15,Fly me to the moon,5/22/2026,,,,,,,,,TRUE
 8/9/2024,220,2,,,14,Gentle Rain,10/2/2026,,,,,,,,,TRUE
@@ -1859,7 +1859,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/30/2024,222,3,,,16,My Funny Valentine,10/2/2026,,,,,,,,,TRUE
 8/30/2024,222,4,,,13,Footprints,4/24/2026,,,,,,,,,TRUE
 8/30/2024,222,5,,,6,Umbrella,8/29/2025,,,,,,,,,TRUE
-8/30/2024,222,6,,,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+8/30/2024,222,6,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 8/30/2024,222,7,,,4,September,8/21/2026,,,,,,,,,TRUE
 8/30/2024,222,8,,,2,Feel like going home closer,8/29/2025,,,,,,,,,#N/A
 9/7/2024,223,1,,,15,Beautiful Love,11/13/2026,,,,,,,,,TRUE
@@ -1878,7 +1878,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 9/13/2024,224,6,,,13,St. Thomas,10/16/2026,,,,,,,,,TRUE
 9/13/2024,224,7,,,9,Agua de Beber,9/11/2026,,,,,,,,,TRUE
 9/13/2024,224,8,,,1,shipping news ambient closer,9/13/2024,,,,,,,,,#N/A
-9/20/2024,225,1,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+9/20/2024,225,1,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 9/20/2024,225,2,,,6,Limehouse Blues,8/7/2026,,,,,,,,,TRUE
 9/20/2024,225,3,,,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
 9/20/2024,225,4,,,8,Seven Steps to Heaven,11/7/2025,,,,,,,,,TRUE
@@ -1887,7 +1887,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 9/20/2024,225,7,,,8,Lovely Day,3/13/2026,,,,,,,,,TRUE
 9/20/2024,225,8,,,8,"Hi Lili, Hi Lo",8/21/2026,,,,,,,,,TRUE
 9/27/2024,226,1,,,13,Caminhos Cruzados,9/18/2026,,,,,,,,,TRUE
-9/27/2024,226,2,,,14,Moanin,3/6/2026,,,,,,,,,TRUE
+9/27/2024,226,2,,,15,Moanin,12/11/2026,,,,,,,,,TRUE
 9/27/2024,226,3,,,14,Zero-Nineteen,10/23/2026,,,,,,,,,TRUE
 9/27/2024,226,4,,,15,Night in Tunisia,6/26/2026,,,,,,,,,TRUE
 9/27/2024,226,5,,,12,A Child is Born,11/27/2026,,,,,,,,,TRUE
@@ -1903,7 +1903,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/4/2024,227,7,,,2,Apollo 17,8/14/2026,,,,,,,,,#N/A
 10/4/2024,227,8,,,2,Antelope Valley closer,8/14/2026,,,,,,,,,#N/A
 10/11/2024,228,1,,,16,Cold Duck Time,5/8/2026,,,,,,,,,TRUE
-10/11/2024,228,2,,,13,A Foggy Day (in London Town),5/15/2026,,,,,,,,,TRUE
+10/11/2024,228,2,,,14,A Foggy Day (in London Town),12/4/2026,,,,,,,,,TRUE
 10/11/2024,228,3,,,13,O Barquinho,8/7/2026,,,,,,,,,TRUE
 10/11/2024,228,4,,,17,Autumn Leaves,8/28/2026,,,,,,,,,TRUE
 10/11/2024,228,5,,,12,Frog,9/4/2026,,,,,,,,,TRUE
@@ -1960,23 +1960,23 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/22/2024,234,7,,,9,Canto de Osshana,5/29/2026,,,,,,,,,TRUE
 11/22/2024,234,8,,,6,Lawns,7/24/2026,,,,,,,,,TRUE
 11/29/2024,235,1,,,3,Skating,12/19/2025,,,,,,,,,#N/A
-11/29/2024,235,2,,,8,Christmastime is Here,12/5/2025,,,,,,,,,TRUE
-11/29/2024,235,3,,,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
+11/29/2024,235,2,,,9,Christmastime is Here,12/11/2026,,,,,,,,,TRUE
+11/29/2024,235,3,,,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
 11/29/2024,235,4,,,13,Mo Better Blues,11/6/2026,,,,,,,,,TRUE
 11/29/2024,235,5,,,16,Nearness of You,9/4/2026,,,,,,,,,TRUE
 11/29/2024,235,6,,,12,So Danco Samba,7/3/2026,,,,,,,,,TRUE
 11/29/2024,235,7,,,10,Song for my Father,1/9/2026,,,,,,,,,TRUE
 11/29/2024,235,8,,,1,Closer Nov 29,11/29/2024,,,,,,,,,#N/A
-12/6/2024,236,1,,,7,White Christmas,12/6/2024,,,,,,,,,TRUE
+12/6/2024,236,1,,,8,White Christmas,12/4/2026,,,,,,,,,TRUE
 12/6/2024,236,2,,,13,Bye Bye Blackbird,10/23/2026,,,,,,,,,TRUE
 12/6/2024,236,3,,,19,Samba De Orfeu,9/25/2026,,,,,,,,,TRUE
 12/6/2024,236,4,,,1,What Child is This?,12/6/2024,,,,,,,,,#N/A
 12/6/2024,236,5,,,12,Summertime,2/13/2026,,,,,,,,,TRUE
 12/6/2024,236,6,,,8,Girl Talk,6/5/2026,,,,,,,,,TRUE
-12/6/2024,236,7,,,7,The Holly and the Ivy,12/12/2025,,,,,,,,,TRUE
+12/6/2024,236,7,,,8,The Holly and the Ivy,12/4/2026,,,,,,,,,TRUE
 12/6/2024,236,8,,,1,closer white christmas,12/6/2024,,,,,,,,,#N/A
 12/13/2024,237,1,,,9,O Christmas Tree,12/5/2025,,,,,,,,,TRUE
-12/13/2024,237,2,,,5,O Come O Come Emmanuel,12/19/2025,,,,,,,,,TRUE
+12/13/2024,237,2,,,6,O Come O Come Emmanuel,12/11/2026,,,,,,,,,TRUE
 12/13/2024,237,3,,,2,Santa Claus is Coming to Town,12/13/2024,,,,,,,,,#N/A
 12/13/2024,237,4,,,12,God Bless the Child,10/16/2026,,,,,,,,,TRUE
 12/13/2024,237,5,,,10,I Can't get started,8/28/2026,,,,,,,,,TRUE
@@ -1985,7 +1985,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/13/2024,237,8,,,1,closer dec 13,12/13/2024,,,,,,,,,#N/A
 12/20/2024,238,1,,,9,Have yourself a Merry Little Christmas,12/12/2025,,,,,,,,,TRUE
 12/20/2024,238,2,,,12,Well You Needn’t,3/6/2026,,,,,,,,,TRUE
-12/20/2024,238,3,,,8,Christmastime is here,12/5/2025,,,,,,,,,TRUE
+12/20/2024,238,3,,,9,Christmastime is here,12/11/2026,,,,,,,,,TRUE
 12/20/2024,238,4,,,13,Mo Better Blues,11/6/2026,,,,,,,,,TRUE
 12/20/2024,238,5,,,5,I'll be home for Christmas,12/20/2024,,,,,,,,,TRUE
 12/20/2024,238,6,,,16,Alice in Wonderland,11/27/2026,,,,,,,,,TRUE
@@ -2005,7 +2005,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/31/2024,240,4,,,11,Root Down (and Get it),11/20/2026,,,,,,,,,TRUE
 12/31/2024,240,5,,,11,Trans Europe Express,11/6/2026,,,,,,,,,TRUE
 12/31/2024,240,6,,,13,Freedom Jazz Dance,11/6/2026,,,,,,,,,TRUE
-12/31/2024,240,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+12/31/2024,240,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 12/31/2024,240,8,,,12,Monkey Pants,6/26/2026,,,,,,,,,TRUE
 12/31/2024,240,9,,,8,Lovely Day,3/13/2026,,,,,,,,,TRUE
 1/3/2025,241,1,,,15,So What,8/28/2026,,,,,,,,,TRUE
@@ -2031,7 +2031,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/17/2025,201,6,,,15,Isn't it Romantic,3/13/2026,,,,,,,,,TRUE
 1/17/2025,201,7,,,18,Afro Blue,3/6/2026,,,,,,,,,TRUE
 1/17/2025,201,8,,,3,VCV wobbly chords closer,3/7/2025,,,,,,,,,#N/A
-1/24/2025,243,1,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+1/24/2025,243,1,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 1/24/2025,243,2,,,9,Minor Swing,5/29/2026,,,,,,,,,TRUE
 1/24/2025,243,3,,,7,Ternura,8/28/2026,,,,,,,,,TRUE
 1/24/2025,243,4,,,10,Some day my Prince will Come,7/31/2026,,,,,,,,,TRUE
@@ -2046,7 +2046,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/31/2025,244,5,,,7,Deacon Blues,7/10/2026,,,,,,,,,TRUE
 1/31/2025,244,6,,,8,Chega de Saudade,11/20/2026,,,,,,,,,TRUE
 1/31/2025,244,7,,,5,Baby Elephant Walk,10/17/2025,,,,,,,,,TRUE
-1/31/2025,244,8,,,8,Look of Love,7/24/2026,,,,,,,,,TRUE
+1/31/2025,244,8,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
 2/7/2025,245,1,,,15,The Egg and You,11/13/2026,,,,,,,,,TRUE
 2/7/2025,245,2,,,12,Saga of Harrison Crabfeathers,11/13/2026,,,,,,,,,TRUE
 2/7/2025,245,3,,,8,Girl from Ipanema,11/13/2026,,,,,,,,,TRUE
@@ -2062,7 +2062,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 2/14/2025,246,4,,,15,The Chicken,11/27/2026,,,,,,,,,TRUE
 2/14/2025,246,5,,,13,Time Remembered,9/4/2026,,,,,,,,,TRUE
 2/14/2025,246,6,,,16,Fotografia,9/25/2026,,,,,,,,,TRUE
-2/14/2025,246,7,,,8,Sing Sing Sing,2/14/2025,,,,,,,,,TRUE
+2/14/2025,246,7,,,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
 2/14/2025,246,8,,,13,My Romance,9/25/2026,,,,,,,,,TRUE
 2/21/2025,247,1,,,10,I Can't get started,8/28/2026,,,,,,,,,TRUE
 2/21/2025,247,2,,,9,It might as well be spring,3/13/2026,,,,,,,,,TRUE
@@ -2096,7 +2096,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/14/2025,249,6,,,7,Time after time,7/31/2026,,,,,,,,,TRUE
 3/14/2025,249,7,,,9,Agua de Beber,9/11/2026,,,,,,,,,TRUE
 3/14/2025,249,8,,,13,Caminhos Cruzados,9/18/2026,,,,,,,,,TRUE
-3/21/2025,,1,,,13,A Foggy Day (in London Town),5/15/2026,,,,,,,,,TRUE
+3/21/2025,,1,,,14,A Foggy Day (in London Town),12/4/2026,,,,,,,,,TRUE
 3/21/2025,,2,,,15,Angel Eyes,8/21/2026,,,,,,,,,TRUE
 3/21/2025,,3,,,17,Eleven Twelve,9/18/2026,,,,,,,,,TRUE
 3/21/2025,,4,,,19,Caravan,9/25/2026,,,,,,,,,TRUE
@@ -2109,7 +2109,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/21/2025,,11,,,18,Maiden Voyage,10/9/2026,,,,,,,,,TRUE
 3/28/2025,250,1,,,17,Naima,8/14/2026,,,,,,,,,TRUE
 3/28/2025,250,2,,,12,Rise,10/2/2026,,,,,,,,,TRUE
-3/28/2025,250,3,,,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+3/28/2025,250,3,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 3/28/2025,250,4,,,14,Pocket Calculator,11/27/2026,,,,,,,,,TRUE
 3/28/2025,250,5,,,17,Autumn Leaves,8/28/2026,,,,,,,,,TRUE
 3/28/2025,250,6,,,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
@@ -2129,7 +2129,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/11/2025,251,4,,,15,Night in Tunisia,6/26/2026,,,,,,,,,TRUE
 4/11/2025,251,5,,,15,Softly as in a morning Sunrise,7/24/2026,,,,,,,,,TRUE
 4/11/2025,251,6,,,17,My Little Suede Shoes,5/29/2026,,,,,,,,,TRUE
-4/11/2025,251,7,,,14,Moanin,3/6/2026,,,,,,,,,TRUE
+4/11/2025,251,7,,,15,Moanin,12/11/2026,,,,,,,,,TRUE
 4/11/2025,251,8,,,1,April 11 closer,4/11/2025,,,,,,,,,#N/A
 4/18/2025,252,1,,,14,Emily,9/11/2026,,,,,,,,,TRUE
 4/18/2025,252,2,,,15,Black Orpheus (Manha de Carnaval),7/17/2026,,,,,,,,,TRUE
@@ -2145,7 +2145,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/25/2025,253,4,,,12,Days of Wine and Roses,9/11/2026,,,,,,,,,TRUE
 4/25/2025,253,5,,,14,Morning,10/2/2026,,,,,,,,,TRUE
 4/25/2025,253,6,,,11,Avalon,9/18/2026,,,,,,,,,TRUE
-4/25/2025,253,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+4/25/2025,253,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 4/25/2025,253,8,,,1,Modular Closer,4/25/2025,,,,,,,,,#N/A
 5/2/2025,254,1,,,1,Ambient Set CNPS,5/2/2025,,,,,,,,,#N/A
 5/9/2025,255,1,,,15,Fly me to the moon,5/22/2026,,,,,,,,,TRUE
@@ -2170,7 +2170,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 5/23/2025,257,2,,,7,Once I loved,11/27/2026,,,,,,,,,TRUE
 5/23/2025,257,3,,,5,Killer Joe,10/16/2026,,,,,,,,,TRUE
 5/23/2025,257,4,,,11,Mas Que Nada,10/9/2026,,,,,,,,,TRUE
-5/23/2025,257,5,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+5/23/2025,257,5,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 5/23/2025,257,6,,,9,It's only a paper Moon,7/31/2026,,,,,,,,,TRUE
 5/23/2025,257,7,,,11,Root Down (and Get it),11/20/2026,,,,,,,,,TRUE
 5/23/2025,257,8,,,1,ambient melodica closer,5/23/2025,,,,,,,,,#N/A
@@ -2240,7 +2240,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 7/25/2025,265,2,,,14,Watermelon Man,11/13/2026,,,,,,,,,TRUE
 7/25/2025,265,3,,,10,I Mean You,10/2/2026,,,,,,,,,TRUE
 7/25/2025,265,4,,,11,Midnight,7/3/2026,,,,,,,,,TRUE
-7/25/2025,265,5,,,8,Look of Love,7/24/2026,,,,,,,,,TRUE
+7/25/2025,265,5,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
 7/25/2025,265,6,,,9,Eu Quero E Sossego,5/8/2026,,,,,,,,,TRUE
 7/25/2025,265,7,,,12,If you want me to stay,8/7/2026,,,,,,,,,TRUE
 7/25/2025,265,8,,,1,Shipping News Closer,7/25/2025,,,,,,,,,#N/A
@@ -2258,7 +2258,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/8/2025,267,4,,,19,Little Sunflower,10/2/2026,,,,,,,,,TRUE
 8/8/2025,267,5,,,15,What is this thing called love,11/20/2026,,,,,,,,,TRUE
 8/8/2025,267,6,,,13,Inch Worm,8/14/2026,,,,,,,,,TRUE
-8/8/2025,267,7,,,3,Some Other time,7/17/2026,,,,,,,,,TRUE
+8/8/2025,267,7,,,4,Some Other time,12/4/2026,,,,,,,,,TRUE
 8/8/2025,267,8,,,15,Sunny,4/24/2026,,,,,,,,,TRUE
 8/8/2025,267,9,,,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
 8/15/2025,268,1,,,15,Beautiful Love,11/13/2026,,,,,,,,,TRUE
@@ -2276,14 +2276,14 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 8/22/2025,269,4,,,15,Black Orpheus (Manha de Carnaval),7/17/2026,,,,,,,,,TRUE
 8/22/2025,269,5,,,12,Frog,9/4/2026,,,,,,,,,TRUE
 8/22/2025,269,6,,,8,Bonita,8/28/2026,,,,,,,,,TRUE
-8/22/2025,269,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+8/22/2025,269,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 8/22/2025,269,8,,,11,De Volta Ao Samba,9/25/2026,,,,,,,,,TRUE
 8/29/2025,,1,,,10,Some day my Prince will Come,7/31/2026,,,,,,,,,TRUE
 8/29/2025,,2,,,17,My Little Suede Shoes,5/29/2026,,,,,,,,,TRUE
 8/29/2025,,3,,,16,My Funny Valentine,10/2/2026,,,,,,,,,TRUE
 8/29/2025,,4,,,13,Footprints,4/24/2026,,,,,,,,,TRUE
 8/29/2025,,5,,,6,Umbrella,8/29/2025,,,,,,,,,TRUE
-8/29/2025,,6,,,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+8/29/2025,,6,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 8/29/2025,,7,,,4,September,8/21/2026,,,,,,,,,TRUE
 8/29/2025,,8,,,2,Feel like going home closer,8/29/2025,,,,,,,,,#N/A
 9/5/2025,270,1,,,15,What is this thing called love,11/20/2026,,,,,,,,,TRUE
@@ -2311,7 +2311,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 9/19/2025,272,8,,,8,You and the Night and the Music,8/21/2026,,,,,,,,,TRUE
 9/26/2025,273,1,,,14,Morning,10/2/2026,,,,,,,,,TRUE
 9/26/2025,273,2,,,14,This Can't Be Love,10/9/2026,,,,,,,,,TRUE
-9/26/2025,273,3,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+9/26/2025,273,3,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 9/26/2025,273,4,,,15,Angel eyes,8/21/2026,,,,,,,,,TRUE
 9/26/2025,273,5,,,4,If you never come to me,10/9/2026,,,,,,,,,TRUE
 9/26/2025,273,6,,,13,Mo Better Blues,11/6/2026,,,,,,,,,TRUE
@@ -2348,7 +2348,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/24/2025,276,3,,,12,God Bless the Child,10/16/2026,,,,,,,,,TRUE
 10/24/2025,276,4,,,5,Scrapple from the Apple,10/16/2026,,,,,,,,,TRUE
 10/24/2025,276,5,,,14,Gentle Rain,10/2/2026,,,,,,,,,TRUE
-10/24/2025,276,6,,,13,A Foggy Day (in London town),5/15/2026,,,,,,,,,TRUE
+10/24/2025,276,6,,,14,A Foggy Day (in London town),12/4/2026,,,,,,,,,TRUE
 10/24/2025,276,7,,,12,Monkey Pants,6/26/2026,,,,,,,,,TRUE
 10/24/2025,276,8,,,1,Closer,10/24/2025,,,,,,,,,#N/A
 10/31/2025,277,1,,,2,Is you is or is you ain't my baby?,10/31/2025,,,,,,,,,TRUE
@@ -2396,26 +2396,26 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/5/2025,280,4,,,9,"Gee Baby, Ain't I good to you",1/30/2026,,,,,,,,,#N/A
 12/5/2025,280,5,,,12,Waters of March,6/5/2026,,,,,,,,,TRUE
 12/5/2025,280,6,,,13,Days of Wine and Roses,9/11/2026,,,,,,,,,TRUE
-12/5/2025,280,7,,,8,Somewhere Over the Rainbow,12/5/2025,,,,,,,,,#N/A
+12/5/2025,280,7,,,9,Somewhere Over the Rainbow,12/5/2025,,,,,,,,,#N/A
 12/5/2025,280,8,,,13,Some Other Funk,7/24/2026,,,,,,,,,TRUE
-12/5/2025,280,9,,,8,Christmastime is Here,12/5/2025,,,,,,,,,TRUE
+12/5/2025,280,9,,,9,Christmastime is Here,12/11/2026,,,,,,,,,TRUE
 12/12/2025,281,1,,,9,Have yourself a Merry little Christmas,12/12/2025,,,,,,,,,TRUE
 12/12/2025,281,2,,,8,Bonita,8/28/2026,,,,,,,,,TRUE
 12/12/2025,281,3,,,16,All Blues,7/3/2026,,,,,,,,,TRUE
 12/12/2025,281,4,,,13,How Insensitive,6/26/2026,,,,,,,,,TRUE
 12/12/2025,281,5,,,8,Girl Talk,6/5/2026,,,,,,,,,TRUE
-12/12/2025,281,6,,,7,The Holly and the Ivy,12/12/2025,,,,,,,,,TRUE
-12/12/2025,281,7,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+12/12/2025,281,6,,,8,The Holly and the Ivy,12/4/2026,,,,,,,,,TRUE
+12/12/2025,281,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 12/12/2025,281,8,,,1,Euro Closer Euclid,12/12/2025,,,,,,,,,#N/A
 12/19/2025,282,1,,,3,Skating,12/19/2025,,,,,,,,,#N/A
 12/19/2025,282,2,,,15,Night in Tunisia,6/26/2026,,,,,,,,,TRUE
 12/19/2025,282,3,,,15,Desde,6/26/2026,,,,,,,,,TRUE
 12/19/2025,282,4,,,17,Eleven Twelve,9/18/2026,,,,,,,,,TRUE
 12/19/2025,282,5,,,14,So Nice,10/23/2026,,,,,,,,,TRUE
-12/19/2025,282,6,,,5,O Come O Come Emmanuel,12/19/2025,,,,,,,,,TRUE
-12/19/2025,282,7,,,8,Christmas is Coming,12/19/2025,,,,,,,,,TRUE
+12/19/2025,282,6,,,6,O Come O Come Emmanuel,12/11/2026,,,,,,,,,TRUE
+12/19/2025,282,7,,,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
 12/19/2025,282,8,,,3,Some Children See Him,12/19/2025,,,,,,,,,#N/A
-12/26/2025,283,1,,,2,Let it Snow,12/26/2025,,,,,,,,,#N/A
+12/26/2025,283,1,,,3,Let it Snow,12/11/2026,,,,,,,,,#N/A
 12/26/2025,283,2,,,4,Our Spanish Love Song,10/23/2026,,,,,,,,,TRUE
 12/26/2025,283,3,,,12,Them Funky Changes,7/31/2026,,,,,,,,,TRUE
 12/26/2025,283,4,,,7,Once I Loved,11/27/2026,,,,,,,,,TRUE
@@ -2431,7 +2431,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 1/2/2026,284,7,,,6,Solsbury Hill,11/20/2026,,,,,,,,,TRUE
 1/2/2026,284,8,,,13,Inch Worm,8/14/2026,,,,,,,,,TRUE
 1/2/2026,284,9,,,1,EDM02,1/2/2026,,,,,,,,,#N/A
-1/9/2026,285,1,,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+1/9/2026,285,1,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 1/9/2026,285,2,,,4,Sermonette,7/10/2026,,,,,,,,,TRUE
 1/9/2026,285,3,,,11,Midnight,7/3/2026,,,,,,,,,TRUE
 1/9/2026,285,4,,,10,Take Five (King Tubby),1/9/2026,,,,,,,,,TRUE
@@ -2488,7 +2488,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 3/6/2026,73,1,,,16,My Funny Valentine,10/2/2026,,,,,,,,,TRUE
 3/6/2026,73,2,,,12,Well You Needn’t,3/6/2026,,,,,,,,,TRUE
 3/6/2026,73,3,,,7,Begin the Beguine,10/16/2026,,,,,,,,,TRUE
-3/6/2026,73,4,,,14,Moanin,3/6/2026,,,,,,,,,TRUE
+3/6/2026,73,4,,,15,Moanin,12/11/2026,,,,,,,,,TRUE
 3/6/2026,73,5,,,18,Afro Blue,3/6/2026,,,,,,,,,TRUE
 3/6/2026,73,6,,,8,Burbling,3/6/2026,,,,,,,,,TRUE
 3/6/2026,73,7,,,2,Piano Improv,3/6/2026,,,,,,,,,#N/A
@@ -2548,7 +2548,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 4/24/2026,296,7,,,11,Root Down (and Get it),11/20/2026,,,,,,,,,TRUE
 4/24/2026,296,8,,,1,BoC closer apr 24,4/24/2026,,,,,,,,,#N/A
 5/1/2026,297,1,,,9,Sister Sadie,10/9/2026,,,,,,,,,TRUE
-5/1/2026,297,2,,,14,Corcovado,5/1/2026,,,,,,,,,TRUE
+5/1/2026,297,2,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
 5/1/2026,297,3,,,15,Alberta,5/1/2026,,,,,,,,,TRUE
 5/1/2026,297,4,,,13,My Romance,9/25/2026,,,,,,,,,TRUE
 5/1/2026,297,5,,,12,Newsky Bluesky,10/2/2026,,,,,,,,,TRUE
@@ -2562,11 +2562,11 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 5/8/2026,23,5,,,19,Little Sunflower,10/2/2026,,,,,,,,,TRUE
 5/8/2026,23,6,,,5,Where or When,5/8/2026,,,,,,,,,#N/A
 5/8/2026,23,7,,,16,Cold Duck Time,5/8/2026,,,,,,,,,TRUE
-5/15/2026,298,1,,,13,A Foggy Day (In London Town),5/15/2026,,,,,,,,,TRUE
+5/15/2026,298,1,,,14,A Foggy Day (In London Town),12/4/2026,,,,,,,,,TRUE
 5/15/2026,298,2,,,11,Triste,5/15/2026,,,,,,,,,TRUE
 5/15/2026,298,3,,,7,Up Jumped Spring,11/20/2026,,,,,,,,,TRUE
 5/15/2026,298,4,,,5,Scrapple from the Apple,10/16/2026,,,,,,,,,TRUE
-5/15/2026,298,5,,,9,Amphibious,5/15/2026,,,,,,,,,TRUE
+5/15/2026,298,5,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
 5/15/2026,298,6,,,15,Blue in Green,7/3/2026,,,,,,,,,TRUE
 5/15/2026,298,7,,,4,Take me to the River,5/15/2026,,,,,,,,,TRUE
 5/15/2026,298,8,,,1,rhodes ambient closer may 15,5/15/2026,,,,,,,,,#N/A
@@ -2595,7 +2595,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 6/5/2026,256,7,,,5,Viva La Money,11/27/2026,,,,,,,,,TRUE
 6/5/2026,256,8,,,2,Berlin Streetscape closer,6/5/2026,,,,,,,,,#N/A
 6/12/2026,299B,1,361,,14,Night and Day,6/12/2026,,,,,,,,,TRUE
-6/12/2026,299B,2,871,,9,Bossa Antigua,6/12/2026,,,,,,,,,TRUE
+6/12/2026,299B,2,871,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
 6/12/2026,299B,3,1253,,8,My Favorite Things,6/12/2026,,,,,,,,,TRUE
 6/12/2026,299B,4,1893,,10,They Can't Take that away from me,10/23/2026,,,,,,,,,TRUE
 6/12/2026,299B,5,2259,,7,Once I loved,11/27/2026,,,,,,,,,TRUE
@@ -2635,37 +2635,37 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 7/10/2026,266,6,2048,,7,Deacon Blues,7/10/2026,,,,,,,,,TRUE
 7/10/2026,266,7,2670,,4,Sermonette,7/10/2026,,,,,,,,,TRUE
 7/10/2026,266,8,3041,,2,epiano closer aug 1,7/10/2026,,,,,,,,,#N/A
-7/17/2026,304,1,209,https://youtu.be/BgzVVBcr0E0?t=209,15,Black Orpheus (Manha de Carnaval),7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,2,554,https://youtu.be/BgzVVBcr0E0?t=554,9,Cast your Fate to the Wind,7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,3,1089,https://youtu.be/BgzVVBcr0E0?t=1089,7,"Gee Baby, Ain’t I Good to You",7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,4,1412,https://youtu.be/BgzVVBcr0E0?t=1412,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,5,1896,https://youtu.be/BgzVVBcr0E0?t=1896,13,Sugar,7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,6,2336,https://youtu.be/BgzVVBcr0E0?t=2336,17,Impressions,7/17/2026,,,,,,,,,TRUE
-7/17/2026,304,7,2941,https://youtu.be/BgzVVBcr0E0?t=2941,3,Some Other time,7/17/2026,,,,,,,,,TRUE
-7/24/2026,305,1,270,https://youtu.be/gg3hWvG5VEE?t=270,8,Look of Love,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,2,646,https://youtu.be/gg3hWvG5VEE?t=646,15,Softly as in a morning Sunrise,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,3,1081,https://youtu.be/gg3hWvG5VEE?t=1081,11,Brazil,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,4,1521,https://youtu.be/gg3hWvG5VEE?t=1521,13,How high the Moon,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,5,1839,https://youtu.be/gg3hWvG5VEE?t=1839,13,Some Other Funk,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,6,2268,https://youtu.be/gg3hWvG5VEE?t=2268,8,River Man,7/24/2026,,,,,,,,,TRUE
-7/24/2026,305,7,2720,https://youtu.be/gg3hWvG5VEE?t=2720,6,Solsbury Hill,11/20/2026,,,,,,,,,TRUE
-7/24/2026,305,8,3082,https://youtu.be/gg3hWvG5VEE?t=3082,6,Lawns,7/24/2026,,,,,,,,,TRUE
-7/31/2026,306,1,324,https://youtu.be/7QlS51KD8Hw?t=324,9,It's only a paper moon,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,2,679,https://youtu.be/7QlS51KD8Hw?t=679,14,O Cantador (Like a Lover),7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,3,1185,https://youtu.be/7QlS51KD8Hw?t=1185,10,Some Day my Prince will Come,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,4,1619,https://youtu.be/7QlS51KD8Hw?t=1619,7,Time after Time,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,5,1976,https://youtu.be/7QlS51KD8Hw?t=1976,12,Them funky changes,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,6,2544,https://youtu.be/7QlS51KD8Hw?t=2544,14,Very Early,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,7,2880,https://youtu.be/7QlS51KD8Hw?t=2880,12,Estate,7/31/2026,,,,,,,,,TRUE
-7/31/2026,306,8,3617,https://youtu.be/7QlS51KD8Hw?t=3617,1,Euro Rack new kit for july 31,7/31/2026,,,,,,,,,#N/A
-8/7/2026,307,1,166,https://youtu.be/Fp34ox2HtnQ?t=166,6,Limehouse Blues,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,2,474,https://youtu.be/Fp34ox2HtnQ?t=474,13,O Barquinho,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,3,821,https://youtu.be/Fp34ox2HtnQ?t=821,10,Give me the Night,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,4,1457,https://youtu.be/Fp34ox2HtnQ?t=1457,9,A Lotus on Irish Streams,11/13/2026,,,,,,,,,TRUE
-8/7/2026,307,5,1818,https://youtu.be/Fp34ox2HtnQ?t=1818,13,La Fiesta,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,6,2517,https://youtu.be/Fp34ox2HtnQ?t=2517,10,Over the Rainbow,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,7,2942,https://youtu.be/Fp34ox2HtnQ?t=2942,12,If you want me to stay,8/7/2026,,,,,,,,,TRUE
-8/7/2026,307,8,3505,https://youtu.be/Fp34ox2HtnQ?t=3505,1,Euro Rack Cooldown Aug 7,8/7/2026,,,,,,,,,#N/A
+7/17/2026,304,1,209,https://youtu.be/tUF3glUfFdQ?t=209,15,Black Orpheus (Manha de Carnaval),7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,2,554,https://youtu.be/tUF3glUfFdQ?t=554,9,Cast your Fate to the Wind,7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,3,1089,https://youtu.be/tUF3glUfFdQ?t=1089,7,"Gee Baby, Ain’t I Good to You",7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,4,1412,https://youtu.be/tUF3glUfFdQ?t=1412,11,New Phone Who Dis,7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,5,1896,https://youtu.be/tUF3glUfFdQ?t=1896,13,Sugar,7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,6,2336,https://youtu.be/tUF3glUfFdQ?t=2336,17,Impressions,7/17/2026,,,,,,,,,TRUE
+7/17/2026,304,7,2941,https://youtu.be/tUF3glUfFdQ?t=2941,4,Some Other time,12/4/2026,,,,,,,,,TRUE
+7/24/2026,305,1,270,https://youtu.be/tUF3glUfFdQ?t=270,9,Look of Love,12/11/2026,,,,,,,,,TRUE
+7/24/2026,305,2,646,https://youtu.be/tUF3glUfFdQ?t=646,15,Softly as in a morning Sunrise,7/24/2026,,,,,,,,,TRUE
+7/24/2026,305,3,1081,https://youtu.be/tUF3glUfFdQ?t=1081,11,Brazil,7/24/2026,,,,,,,,,TRUE
+7/24/2026,305,4,1521,https://youtu.be/tUF3glUfFdQ?t=1521,13,How high the Moon,7/24/2026,,,,,,,,,TRUE
+7/24/2026,305,5,1839,https://youtu.be/tUF3glUfFdQ?t=1839,13,Some Other Funk,7/24/2026,,,,,,,,,TRUE
+7/24/2026,305,6,2268,https://youtu.be/tUF3glUfFdQ?t=2268,8,River Man,7/24/2026,,,,,,,,,TRUE
+7/24/2026,305,7,2720,https://youtu.be/tUF3glUfFdQ?t=2720,6,Solsbury Hill,11/20/2026,,,,,,,,,TRUE
+7/24/2026,305,8,3082,https://youtu.be/tUF3glUfFdQ?t=3082,6,Lawns,7/24/2026,,,,,,,,,TRUE
+7/31/2026,306,1,324,https://youtu.be/tUF3glUfFdQ?t=324,9,It's only a paper moon,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,2,679,https://youtu.be/tUF3glUfFdQ?t=679,14,O Cantador (Like a Lover),7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,3,1185,https://youtu.be/tUF3glUfFdQ?t=1185,10,Some Day my Prince will Come,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,4,1619,https://youtu.be/tUF3glUfFdQ?t=1619,7,Time after Time,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,5,1976,https://youtu.be/tUF3glUfFdQ?t=1976,12,Them funky changes,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,6,2544,https://youtu.be/tUF3glUfFdQ?t=2544,14,Very Early,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,7,2880,https://youtu.be/tUF3glUfFdQ?t=2880,12,Estate,7/31/2026,,,,,,,,,TRUE
+7/31/2026,306,8,3617,https://youtu.be/tUF3glUfFdQ?t=3617,1,Euro Rack new kit for july 31,7/31/2026,,,,,,,,,#N/A
+8/7/2026,307,1,166,https://youtu.be/tUF3glUfFdQ?t=166,6,Limehouse Blues,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,2,474,https://youtu.be/tUF3glUfFdQ?t=474,13,O Barquinho,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,3,821,https://youtu.be/tUF3glUfFdQ?t=821,10,Give me the Night,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,4,1457,https://youtu.be/tUF3glUfFdQ?t=1457,9,A Lotus on Irish Streams,11/13/2026,,,,,,,,,TRUE
+8/7/2026,307,5,1818,https://youtu.be/tUF3glUfFdQ?t=1818,13,La Fiesta,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,6,2517,https://youtu.be/tUF3glUfFdQ?t=2517,10,Over the Rainbow,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,7,2942,https://youtu.be/tUF3glUfFdQ?t=2942,12,If you want me to stay,8/7/2026,,,,,,,,,TRUE
+8/7/2026,307,8,3505,https://youtu.be/tUF3glUfFdQ?t=3505,1,Euro Rack Cooldown Aug 7,8/7/2026,,,,,,,,,#N/A
 8/14/2026,227,1,,,14,Coming Home,8/14/2026,,,,,,,,,TRUE
 8/14/2026,227,2,,,2,WWV,8/14/2026,,,,,,,,,#N/A
 8/14/2026,227,3,,,13,Inch Worm,8/14/2026,,,,,,,,,TRUE
@@ -2796,3 +2796,19 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/27/2026,319,6,,,15,How Deep is the Ocean,11/27/2026,,,,,,,,,TRUE
 11/27/2026,319,7,,,5,Viva La Money,11/27/2026,,,,,,,,,TRUE
 11/27/2026,319,8,,,1,Child Is Born closer nov 27,11/27/2026,,,,,,,,,#N/A
+12/4/2026,320,1,,,4,Some Other Time,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,2,,,8,The Holly and the Ivy,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,3,,,15,Corcovado,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,4,,,9,Christmas is Coming,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,5,,,14,A Foggy Day (In London Town),12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,6,,,8,White Christmas,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,7,,,10,Amphibious,12/4/2026,,,,,,,,,TRUE
+12/4/2026,320,8,,,1,I Wonder as I Wander,12/4/2026,,,,,,,,,#N/A
+12/11/2026,321,1,,,10,Bossa Antigua,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,2,,,9,Look of Love,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,3,,,15,Moanin,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,4,,,3,Let It Snow,12/11/2026,,,,,,,,,#N/A
+12/11/2026,321,5,,,6,O Come O Come Emmanuel,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,6,,,9,Christmastime is here,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,7,,,9,Sing Sing Sing,12/11/2026,,,,,,,,,TRUE
+12/11/2026,321,8,,,1,piano eurorack closer dec 11,12/11/2026,,,,,,,,,#N/A
