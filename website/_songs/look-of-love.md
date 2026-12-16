@@ -3,7 +3,7 @@ layout: song
 title: "Look of Love"
 composer: "Burt Bacharach"
 style: "Ballad"
-play_count: 8
+play_count: 9
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -57,9 +57,16 @@ performances:
     notes: ""
     rerun: false
   - date: "7/24/2026"
-    url: "https://youtu.be/gg3hWvG5VEE?t=270"
+    url: "https://youtu.be/tUF3glUfFdQ?t=270"
     episode: "305"
     episode_slug: "episode-305"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/11/2026"
+    url: ""
+    episode: "321"
+    episode_slug: "episode-321"
     tempo: ""
     notes: ""
     rerun: false

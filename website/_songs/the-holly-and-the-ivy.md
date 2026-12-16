@@ -3,7 +3,7 @@ layout: song
 title: "The Holly and the Ivy"
 composer: "Traditional"
 style: "Christmas"
-play_count: 7
+play_count: 8
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -53,6 +53,13 @@ performances:
     url: ""
     episode: "281"
     episode_slug: "episode-281"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/4/2026"
+    url: ""
+    episode: "320"
+    episode_slug: "episode-320"
     tempo: ""
     notes: ""
     rerun: false

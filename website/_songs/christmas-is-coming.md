@@ -3,7 +3,7 @@ layout: song
 title: "Christmas is Coming"
 composer: "Vince Guaraldi"
 style: "Christmas"
-play_count: 8
+play_count: 9
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -60,6 +60,13 @@ performances:
     url: ""
     episode: "282"
     episode_slug: "episode-282"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/4/2026"
+    url: ""
+    episode: "320"
+    episode_slug: "episode-320"
     tempo: ""
     notes: ""
     rerun: false

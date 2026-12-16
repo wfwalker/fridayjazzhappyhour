@@ -64,7 +64,7 @@ performances:
     notes: ""
     rerun: false
   - date: "7/17/2026"
-    url: "https://youtu.be/BgzVVBcr0E0?t=554"
+    url: "https://youtu.be/tUF3glUfFdQ?t=554"
     episode: "304"
     episode_slug: "episode-304"
     tempo: ""

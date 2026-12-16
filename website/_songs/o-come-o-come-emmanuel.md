@@ -3,7 +3,7 @@ layout: song
 title: "O Come O Come Emmanuel"
 composer: "Traditional"
 style: "Christmas"
-play_count: 6
+play_count: 7
 hall_of_fame: true
 ready_rating: 5
 performances:
@@ -46,6 +46,13 @@ performances:
     url: ""
     episode: "282"
     episode_slug: "episode-282"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/11/2026"
+    url: ""
+    episode: "321"
+    episode_slug: "episode-321"
     tempo: ""
     notes: ""
     rerun: false

@@ -688,6 +688,11 @@
   composer: ""
   style: ""
   play_count: 1
+- title: "I Wonder as I Wander"
+  slug: "i-wonder-as-i-wander"
+  composer: ""
+  style: ""
+  play_count: 1
 - title: "Ice Closer VCV video"
   slug: "ice-closer-vcv-video"
   composer: ""
@@ -797,7 +802,7 @@
   slug: "let-it-snow"
   composer: ""
   style: ""
-  play_count: 2
+  play_count: 3
 - title: "Letters of the Alphabet improv"
   slug: "letters-of-the-alphabet-improv"
   composer: ""
@@ -1010,6 +1015,11 @@
   play_count: 1
 - title: "Piano Closer Oct 24"
   slug: "piano-closer-oct-24"
+  composer: ""
+  style: ""
+  play_count: 1
+- title: "piano eurorack closer dec 11"
+  slug: "piano-eurorack-closer-dec-11"
   composer: ""
   style: ""
   play_count: 1

@@ -3,7 +3,7 @@ layout: song
 title: "Sing Sing Sing"
 composer: "Louis Prima"
 style: "Pop"
-play_count: 8
+play_count: 9
 hall_of_fame: true
 ready_rating: 3
 performances:
@@ -60,6 +60,13 @@ performances:
     url: ""
     episode: "246"
     episode_slug: "episode-246"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/11/2026"
+    url: ""
+    episode: "321"
+    episode_slug: "episode-321"
     tempo: ""
     notes: ""
     rerun: false

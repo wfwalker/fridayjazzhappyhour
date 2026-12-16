@@ -3,7 +3,7 @@ layout: song
 title: "Bossa Antigua"
 composer: "Paul Desmond"
 style: "Bossa"
-play_count: 9
+play_count: 10
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -67,6 +67,13 @@ performances:
     url: ""
     episode: "299B"
     episode_slug: "episode-299b"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/11/2026"
+    url: ""
+    episode: "321"
+    episode_slug: "episode-321"
     tempo: ""
     notes: ""
     rerun: false

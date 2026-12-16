@@ -3,7 +3,7 @@ layout: song
 title: "Christmastime is Here"
 composer: "Vince Guaraldi"
 style: "Christmas"
-play_count: 8
+play_count: 9
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -60,6 +60,13 @@ performances:
     url: ""
     episode: "280"
     episode_slug: "episode-280"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/11/2026"
+    url: ""
+    episode: "321"
+    episode_slug: "episode-321"
     tempo: ""
     notes: ""
     rerun: false

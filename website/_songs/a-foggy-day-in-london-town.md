@@ -3,7 +3,7 @@ layout: song
 title: "A Foggy Day (in London town)"
 composer: "George Gerswin"
 style: "Swing"
-play_count: 13
+play_count: 14
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -95,6 +95,13 @@ performances:
     url: ""
     episode: "298"
     episode_slug: "episode-298"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/4/2026"
+    url: ""
+    episode: "320"
+    episode_slug: "episode-320"
     tempo: ""
     notes: ""
     rerun: false

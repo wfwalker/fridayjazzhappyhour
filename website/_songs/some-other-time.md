@@ -3,7 +3,7 @@ layout: song
 title: "Some Other time"
 composer: "Leonard Bernstein"
 style: "Ballad"
-play_count: 3
+play_count: 4
 hall_of_fame: true
 ready_rating: 0
 performances:
@@ -22,9 +22,16 @@ performances:
     notes: ""
     rerun: false
   - date: "7/17/2026"
-    url: "https://youtu.be/BgzVVBcr0E0?t=2941"
+    url: "https://youtu.be/tUF3glUfFdQ?t=2941"
     episode: "304"
     episode_slug: "episode-304"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/4/2026"
+    url: ""
+    episode: "320"
+    episode_slug: "episode-320"
     tempo: ""
     notes: ""
     rerun: false
