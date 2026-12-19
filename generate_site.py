@@ -1,4 +1,5 @@
 import csv
+import json
 import os
 import re
 import datetime
@@ -689,6 +690,98 @@ def generate_episode_pages(episodes_data, rerun_keys, canonical_dates, metadata,
             
     print(f"Generated {len(episodes_data)} episode files.")
 
+def generate_rerun_planner_data(episodes_data, songs_data, hof, rerun_keys, canonical_dates, metadata, out_path):
+    """Generates website/_data/rerun_planner.json with per-episode last-song-play dates for client-side filtering."""
+    # Compute the most recent play date (ISO YYYY-MM-DD) for every song slug across all shows (including reruns)
+    song_last_played = {}
+    for slug, sdata in songs_data.items():
+        latest_key = (0, 0, 0)
+        latest_iso = ""
+        for perf in sdata["performances"]:
+            d_str = perf["date"] or canonical_dates.get(perf["episode"], "")
+            d_key = parse_date_key(d_str)
+            if d_key > latest_key:
+                latest_key = d_key
+                latest_iso = normalize_date_str(d_str)
+        if latest_iso:
+            song_last_played[slug] = latest_iso
+
+    # Map each episode number to any rerun dates/slugs
+    reruns_by_epi = {}
+    for (epi, date) in episodes_data.keys():
+        if epi and (epi, date) in rerun_keys:
+            reruns_by_epi.setdefault(epi, []).append({
+                "slug": get_episode_slug(epi, date, True),
+                "date": format_long_date(date),
+                "date_iso": normalize_date_str(date),
+            })
+    for epi in reruns_by_epi:
+        reruns_by_epi[epi].sort(key=lambda x: x["date_iso"])
+
+    planner_entries = []
+    for (epi, date), data in episodes_data.items():
+        # Only list original broadcasts as rerun candidates (past reruns are shown as badges on the original)
+        if (epi, date) in rerun_keys:
+            continue
+
+        norm_date = normalize_date_str(date)
+        meta_entry = metadata.get((epi, norm_date)) or metadata.get(("", norm_date)) or {}
+        yt_url = meta_entry.get("url") or data["youtube_url"] or ""
+        theme = meta_entry.get("theme") or ""
+        slug = get_episode_slug(epi, date, False)
+        long_date = format_long_date(date)
+        title = f"Episode {epi} ({long_date})" if epi else f"Show ({long_date})"
+
+        # Sort setlist by song number
+        def parse_song_num(item):
+            try:
+                return int(item["song_num"])
+            except ValueError:
+                return 999
+
+        sorted_setlist = sorted(data["setlist"], key=parse_song_num)
+        songs_list = []
+        last_song_play_iso = ""
+        for item in sorted_setlist:
+            s_slug = item["slug"]
+            lp_iso = song_last_played.get(s_slug, norm_date)
+            if lp_iso > last_song_play_iso:
+                last_song_play_iso = lp_iso
+            songs_list.append({
+                "name": item["name"],
+                "slug": s_slug,
+                "hof": s_slug in hof,
+                "last_played_iso": lp_iso,
+            })
+
+        most_recent_songs = [
+            s["name"] for s in songs_list if s["last_played_iso"] == last_song_play_iso
+        ]
+
+        planner_entries.append({
+            "episode": epi,
+            "slug": slug,
+            "title": title,
+            "date_iso": norm_date,
+            "date_long": long_date,
+            "youtube_url": yt_url,
+            "theme": theme,
+            "song_count": len(songs_list),
+            "last_song_play_iso": last_song_play_iso,
+            "most_recent_songs": most_recent_songs,
+            "reruns": reruns_by_epi.get(epi, []),
+            "songs": songs_list,
+        })
+
+    planner_entries.sort(key=lambda x: (x["date_iso"], x["slug"]))
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, mode='w', encoding='utf-8') as f:
+        json.dump(planner_entries, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    print(f"Generated rerun planner data for {len(planner_entries)} original episodes -> {out_path}")
+
+
 def main():
     print("🚀 Starting Unified Friday Jazz Happy Hour Site Generator...")
     
@@ -704,6 +797,10 @@ def main():
     
     # 4. Generate Episode pages
     generate_episode_pages(episodes_data, rerun_keys, canonical_dates, metadata, episodes_output_dir)
+
+    # 5. Generate Rerun Planner data feed
+    planner_path = os.path.join(data_output_dir, "rerun_planner.json")
+    generate_rerun_planner_data(episodes_data, songs_data, hof, rerun_keys, canonical_dates, metadata, planner_path)
     
     print("✅ Site generation successfully complete!")
 
