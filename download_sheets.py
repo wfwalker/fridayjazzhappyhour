@@ -22,6 +22,14 @@ CONFIG_FILE = SCRIPT_DIR / "sheets_config.json"
 DEFAULT_OUTPUT_DIR = SCRIPT_DIR
 DEFAULT_TABS = ["Songs", "Hall of Fame", "Episodes"]
 
+# Volatile formula-driven columns that churn daily/weekly and are unused by generate_site.py.
+# Headers and column positions are preserved; only cell values are blanked unless --raw is passed.
+VOLATILE_COLUMNS = {
+    "episodes": {"last play from setlist", "days since latest play in setlist"},
+    "hall of fame": {"count", "latest", "days since"},
+    "songs": {"url", "count", "most recent date"},
+}
+
 
 def extract_sheet_id(value):
     """Accept either a raw Google Spreadsheet ID or a full Google Sheets URL."""
@@ -88,7 +96,32 @@ def sanitize_filename(name):
     return re.sub(r'[/\\?%*:|"<>]', "_", name).strip()
 
 
-def download_tabs(service, sheet_id, tab_names, output_dir, prefix=None):
+def blank_volatile_columns(tab_name, rows):
+    """Blank cell values in volatile formula columns while keeping headers and column order intact."""
+    targets = VOLATILE_COLUMNS.get(tab_name.strip().lower())
+    if not targets or len(rows) <= 1:
+        return rows, []
+
+    header = rows[0]
+    blank_indices = [
+        idx for idx, col in enumerate(header) if col.strip().lower() in targets
+    ]
+    if not blank_indices:
+        return rows, []
+
+    cleaned = [header]
+    for row in rows[1:]:
+        new_row = list(row)
+        for idx in blank_indices:
+            if idx < len(new_row):
+                new_row[idx] = ""
+        cleaned.append(new_row)
+
+    blanked_names = [header[idx].strip() for idx in blank_indices]
+    return cleaned, blanked_names
+
+
+def download_tabs(service, sheet_id, tab_names, output_dir, prefix=None, strip_volatile=True):
     """Fetch each requested tab from the spreadsheet and write it as a CSV."""
     try:
         meta = (
@@ -144,6 +177,10 @@ def download_tabs(service, sheet_id, tab_names, output_dir, prefix=None):
         max_cols = max((len(row) for row in rows), default=0)
         padded_rows = [row + [""] * (max_cols - len(row)) for row in rows]
 
+        blanked_names = []
+        if strip_volatile:
+            padded_rows, blanked_names = blank_volatile_columns(tab, padded_rows)
+
         filename = (
             f"{sanitize_filename(file_prefix)} - {sanitize_filename(tab)}.csv"
             if file_prefix
@@ -155,7 +192,8 @@ def download_tabs(service, sheet_id, tab_names, output_dir, prefix=None):
             writer = csv.writer(f)
             writer.writerows(padded_rows)
 
-        print(f"Saved {len(padded_rows)} rows -> {output_path}")
+        note = f" (blanked volatile columns: {', '.join(blanked_names)})" if blanked_names else ""
+        print(f"Saved {len(padded_rows)} rows -> {output_path}{note}")
         written_files.append(output_path)
 
     return written_files
@@ -192,6 +230,11 @@ def main():
         "--prefix",
         help="Optional filename prefix (defaults to the Google Spreadsheet title).",
     )
+    parser.add_argument(
+        "--raw",
+        action="store_true",
+        help="Keep volatile formula-driven columns (Days Since, Count, Most Recent date, URL) instead of blanking them.",
+    )
 
     args = parser.parse_args()
 
@@ -218,6 +261,7 @@ def main():
         tab_names=args.tabs,
         output_dir=output_dir,
         prefix=args.prefix,
+        strip_volatile=not args.raw,
     )
 
 
