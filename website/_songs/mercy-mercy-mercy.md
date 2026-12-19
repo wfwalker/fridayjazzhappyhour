@@ -71,7 +71,7 @@ performances:
     notes: ""
     rerun: false
   - date: "9/1/2023"
-    url: "https://youtu.be/zxhyx-uWlJQ?t=2662"
+    url: "https://youtu.be/0GeyrAZtG6E?t=2662"
     episode: "178"
     episode_slug: "episode-178"
     tempo: ""
@@ -106,7 +106,7 @@ performances:
     notes: ""
     rerun: false
   - date: "6/26/2026"
-    url: ""
+    url: "https://youtu.be/dB9OWiootqU?t=1749"
     episode: "299D"
     episode_slug: "episode-299d"
     tempo: ""

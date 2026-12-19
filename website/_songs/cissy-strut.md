@@ -3,7 +3,7 @@ layout: song
 title: "Cissy Strut"
 composer: "The Meters"
 style: "Funk"
-play_count: 14
+play_count: 15
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -105,4 +105,11 @@ performances:
     tempo: ""
     notes: ""
     rerun: true
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
+    tempo: ""
+    notes: ""
+    rerun: false
 ---

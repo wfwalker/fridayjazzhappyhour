@@ -43,7 +43,7 @@ performances:
     notes: ""
     rerun: false
   - date: "9/8/2023"
-    url: "https://youtu.be/bIdPZtsIf-M?t=2662"
+    url: "https://youtu.be/zxhyx-uWlJQ?t=2662"
     episode: "129"
     episode_slug: "episode-129-rerun-982023"
     tempo: ""

@@ -3,7 +3,7 @@ layout: song
 title: "Have yourself a Merry little Christmas"
 composer: "Martin and Blane"
 style: "Christmas"
-play_count: 9
+play_count: 10
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -67,6 +67,13 @@ performances:
     url: ""
     episode: "281"
     episode_slug: "episode-281"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

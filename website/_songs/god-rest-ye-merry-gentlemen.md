@@ -3,7 +3,7 @@ layout: song
 title: "God Rest Ye Merry Gentlemen"
 composer: "Traditional"
 style: "Christmas"
-play_count: 4
+play_count: 5
 hall_of_fame: true
 ready_rating: 3
 performances:
@@ -32,6 +32,13 @@ performances:
     url: ""
     episode: "192"
     episode_slug: "episode-192"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

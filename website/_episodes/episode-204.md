@@ -10,7 +10,7 @@ theme: ""
 shirt: ""
 tip_jar: ""
 notes: ""
-youtube_url: "https://youtube.com/live/615Te08Ru0U?"
+youtube_url: "https://youtube.com/live/615Te08Ru0U"
 image: "/assets/images/title-slides/episode-204.jpg"
 setlist:
   - song_num: "1"

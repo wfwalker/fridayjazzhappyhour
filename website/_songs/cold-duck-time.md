@@ -71,7 +71,7 @@ performances:
     notes: ""
     rerun: false
   - date: "3/29/2024"
-    url: "https://youtu.be/brtK3KrZ6Io?t=2662"
+    url: "https://youtu.be/IYPkv1FJGOo?t=2662"
     episode: "55"
     episode_slug: "episode-55-rerun-3292024"
     tempo: ""

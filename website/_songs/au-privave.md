@@ -78,7 +78,7 @@ performances:
     notes: ""
     rerun: false
   - date: "7/10/2026"
-    url: ""
+    url: "https://youtu.be/Y7N5xhpZ0Vs?t=181"
     episode: "266"
     episode_slug: "episode-266-rerun-7102026"
     tempo: ""

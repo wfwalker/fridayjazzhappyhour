@@ -3,7 +3,7 @@ layout: song
 title: "Lucky Southern"
 composer: "Keith Jarrett"
 style: "Pop"
-play_count: 10
+play_count: 11
 hall_of_fame: true
 ready_rating: 3
 performances:
@@ -74,6 +74,13 @@ performances:
     url: ""
     episode: "280"
     episode_slug: "episode-280"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

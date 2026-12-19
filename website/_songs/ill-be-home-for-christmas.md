@@ -3,7 +3,7 @@ layout: song
 title: "I'll be home for Christmas"
 composer: "Gannon and Kent"
 style: "Christmas"
-play_count: 5
+play_count: 6
 hall_of_fame: true
 ready_rating: 3
 performances:
@@ -39,6 +39,13 @@ performances:
     url: ""
     episode: "238"
     episode_slug: "episode-238"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

@@ -22,7 +22,7 @@ performances:
     notes: ""
     rerun: false
   - date: "3/29/2024"
-    url: "https://youtu.be/brtK3KrZ6Io?t=1533"
+    url: "https://youtu.be/IYPkv1FJGOo?t=1533"
     episode: "55"
     episode_slug: "episode-55-rerun-3292024"
     tempo: ""
@@ -43,7 +43,7 @@ performances:
     notes: ""
     rerun: false
   - date: "7/10/2026"
-    url: ""
+    url: "https://youtu.be/Y7N5xhpZ0Vs?t=1323"
     episode: "266"
     episode_slug: "episode-266-rerun-7102026"
     tempo: ""

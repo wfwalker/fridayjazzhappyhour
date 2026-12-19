@@ -36,7 +36,7 @@ performances:
     notes: "oh yeah"
     rerun: false
   - date: "9/1/2023"
-    url: "https://youtu.be/zxhyx-uWlJQ?t=1533"
+    url: "https://youtu.be/0GeyrAZtG6E?t=1533"
     episode: "178"
     episode_slug: "episode-178"
     tempo: ""

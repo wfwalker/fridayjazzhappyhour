@@ -3,7 +3,7 @@ layout: song
 title: "This Masquerade"
 composer: "Leon Russell"
 style: "Funk"
-play_count: 12
+play_count: 13
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -85,9 +85,16 @@ performances:
     notes: ""
     rerun: false
   - date: "6/12/2026"
-    url: ""
+    url: "https://youtu.be/AdK1TEaIbN8?t=3051"
     episode: "299B"
     episode_slug: "episode-299b"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

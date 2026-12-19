@@ -3,7 +3,7 @@ layout: song
 title: "O Christmas Tree"
 composer: "Traditional"
 style: "Christmas"
-play_count: 9
+play_count: 10
 hall_of_fame: true
 ready_rating: 5
 performances:
@@ -67,6 +67,13 @@ performances:
     url: ""
     episode: "280"
     episode_slug: "episode-280"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
     tempo: ""
     notes: ""
     rerun: false

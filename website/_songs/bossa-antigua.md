@@ -64,7 +64,7 @@ performances:
     notes: ""
     rerun: false
   - date: "6/12/2026"
-    url: ""
+    url: "https://youtu.be/AdK1TEaIbN8?t=871"
     episode: "299B"
     episode_slug: "episode-299b"
     tempo: ""

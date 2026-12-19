@@ -64,7 +64,7 @@ performances:
     notes: "done?"
     rerun: false
   - date: "9/1/2023"
-    url: "https://youtu.be/zxhyx-uWlJQ?t=2240"
+    url: "https://youtu.be/0GeyrAZtG6E?t=2240"
     episode: "178"
     episode_slug: "episode-178"
     tempo: ""

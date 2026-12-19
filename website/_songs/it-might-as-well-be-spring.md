@@ -3,7 +3,7 @@ layout: song
 title: "It Might as Well be Spring"
 composer: "Rogers and Hammerstein"
 style: "Bossa"
-play_count: 9
+play_count: 10
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -70,4 +70,11 @@ performances:
     tempo: ""
     notes: ""
     rerun: true
+  - date: "12/18/2026"
+    url: ""
+    episode: "322"
+    episode_slug: "episode-322"
+    tempo: ""
+    notes: ""
+    rerun: false
 ---

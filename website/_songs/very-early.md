@@ -50,7 +50,7 @@ performances:
     notes: ""
     rerun: false
   - date: "9/8/2023"
-    url: "https://youtu.be/bIdPZtsIf-M?t=268"
+    url: "https://youtu.be/zxhyx-uWlJQ?t=268"
     episode: "129"
     episode_slug: "episode-129-rerun-982023"
     tempo: ""
@@ -99,7 +99,7 @@ performances:
     notes: ""
     rerun: true
   - date: "7/31/2026"
-    url: "https://youtu.be/tUF3glUfFdQ?t=2544"
+    url: "https://youtu.be/7QlS51KD8Hw?t=2544"
     episode: "306"
     episode_slug: "episode-306"
     tempo: ""
