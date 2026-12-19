@@ -11,8 +11,12 @@ from googleapiclient.http import MediaFileUpload
 
 # Scopes required to manage YouTube Live events
 SCOPES = ['https://www.googleapis.com/auth/youtube']
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-def get_authenticated_service(credentials_path="client_secrets.json", token_path="token.json"):
+def get_authenticated_service(
+    credentials_path=os.path.join(SCRIPT_DIR, "client_secrets.json"),
+    token_path=os.path.join(SCRIPT_DIR, "token.json"),
+):
     """Authenticates the user and returns an authorized YouTube API service client."""
     creds = None
     if os.path.exists(token_path):
@@ -164,37 +168,32 @@ def add_video_to_playlist(youtube, playlist_id, video_id):
         print(f"  Warning: Could not add video to playlist: {e}", file=sys.stderr)
         return False
 
-def main():
-    parser = argparse.ArgumentParser(description="Schedule a YouTube Live Stream and upload its cover slide.")
-    parser.add_argument("--show", required=True, help="Episode number (e.g. 305).")
-    parser.add_argument("--date", required=True, help="Date of show in YYYY-MM-DD format (e.g. 2026-07-24).")
-    parser.add_argument("--thumbnail", required=True, help="Path to the cover slide JPEG image.")
-    parser.add_argument("--description", default="", help="Description text for the stream.")
-    parser.add_argument("--headline", help="Custom headline text to prepend to the stream description.")
-    parser.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public", help="Privacy status (default: public).")
-    
-    args = parser.parse_args()
-    
+def run_schedule_stream(
+    show,
+    date_str,
+    thumbnail,
+    description="",
+    headline="",
+    privacy="public",
+    print_summary=True,
+):
+    """Schedules a YouTube Live stream, uploads its thumbnail, and adds it to the playlist."""
     # Target 5:00 PM Pacific Time on the show date (automatically handles PST/PDT)
-    try:
-        show_date = datetime.date.fromisoformat(args.date)
-    except ValueError:
-        parser.error(f"Invalid --date '{args.date}'. Expected YYYY-MM-DD format.")
-
+    show_date = datetime.date.fromisoformat(date_str)
     pacific_tz = ZoneInfo("America/Los_Angeles")
     start_time_iso = datetime.datetime.combine(
         show_date, datetime.time(17, 0), tzinfo=pacific_tz
     ).isoformat()
-    
-    title = f"Bill Walker's Friday Jazz Happy Hour # {args.show}"
-    
+
+    title = f"Bill Walker's Friday Jazz Happy Hour # {show}"
+
     # Build description body
-    body_text = args.description or f"Welcome to Friday Jazz Happy Hour # {args.show}!\nLive streaming every Friday at 5:00 PM Pacific."
-    if args.headline:
-        description_text = f"{args.headline}\n\n{body_text}"
+    body_text = description or f"Welcome to Friday Jazz Happy Hour # {show}!\nLive streaming every Friday at 5:00 PM Pacific."
+    if headline:
+        description_text = f"{headline}\n\n{body_text}"
     else:
         description_text = body_text
-        
+
     # Append the three standard footer links
     footer = (
         "\n\n"
@@ -203,16 +202,16 @@ def main():
         "▶ original music: https://billwalker.bandcamp.com/"
     )
     description_text += footer
-    
+
     # 1. Auth with credentials
     youtube = get_authenticated_service()
-    
+
     # 2. Schedule Event Page
-    broadcast_id = schedule_broadcast(youtube, title, description_text, start_time_iso, args.privacy)
-    
+    broadcast_id = schedule_broadcast(youtube, title, description_text, start_time_iso, privacy)
+
     # 3. Get RTMP Stream configuration
     stream_id = get_or_create_stream(youtube)
-    
+
     # 4. Bind Broadcast to Ingestion Stream
     print("Binding broadcast to ingestion settings...")
     youtube.liveBroadcasts().bind(
@@ -220,30 +219,66 @@ def main():
         part="id,contentDetails",
         streamId=stream_id
     ).execute()
-    
+
     # 5. Upload Custom Slide
-    upload_thumbnail(youtube, broadcast_id, args.thumbnail)
-    
+    upload_thumbnail(youtube, broadcast_id, thumbnail)
+
     # 6. Add to Playlist
     playlist_name = "Bill Walker's Friday Jazz Happy Hour"
     playlist_id = find_playlist_id(youtube, playlist_name)
     if playlist_id:
         add_video_to_playlist(youtube, playlist_id, broadcast_id)
-    
+
     watch_url = f"https://youtu.be/{broadcast_id}"
     studio_url = f"https://studio.youtube.com/video/{broadcast_id}/livestreaming"
-    print("\n" + "="*60)
-    print(" STREAM SUCCESSFULLY SCHEDULED!")
-    print("="*60)
-    print(f"Watch URL:  {watch_url}")
-    print(f"Studio URL: {studio_url}")
-    print("="*60)
-    print("\n" + "!"*60)
-    print(" REMINDER: TURN OFF LIVE CHAT LEADERBOARD MANUALLY")
-    print(" The YouTube API cannot disable the leaderboard.")
-    print(" Open Studio -> Edit -> Customization -> uncheck Leaderboard:")
-    print(f" {studio_url}")
-    print("!"*60)
+
+    if print_summary:
+        print("\n" + "="*60)
+        print(" STREAM SUCCESSFULLY SCHEDULED!")
+        print("="*60)
+        print(f"Watch URL:  {watch_url}")
+        print(f"Studio URL: {studio_url}")
+        print("="*60)
+        print("\n" + "!"*60)
+        print(" REMINDER: TURN OFF LIVE CHAT LEADERBOARD MANUALLY")
+        print(" The YouTube API cannot disable the leaderboard.")
+        print(" Open Studio -> Edit -> Customization -> uncheck Leaderboard:")
+        print(f" {studio_url}")
+        print("!"*60)
+
+    return {
+        "broadcast_id": broadcast_id,
+        "watch_url": watch_url,
+        "studio_url": studio_url,
+        "start_time_iso": start_time_iso,
+        "title": title,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Schedule a YouTube Live Stream and upload its cover slide.")
+    parser.add_argument("--show", required=True, help="Episode number (e.g. 305).")
+    parser.add_argument("--date", required=True, help="Date of show in YYYY-MM-DD format (e.g. 2026-07-24).")
+    parser.add_argument("--thumbnail", required=True, help="Path to the cover slide JPEG image.")
+    parser.add_argument("--description", default="", help="Description text for the stream.")
+    parser.add_argument("--headline", default="", help="Custom headline text to prepend to the stream description.")
+    parser.add_argument("--privacy", choices=["public", "unlisted", "private"], default="public", help="Privacy status (default: public).")
+
+    args = parser.parse_args()
+
+    try:
+        datetime.date.fromisoformat(args.date)
+    except ValueError:
+        parser.error(f"Invalid --date '{args.date}'. Expected YYYY-MM-DD format.")
+
+    run_schedule_stream(
+        show=args.show,
+        date_str=args.date,
+        thumbnail=args.thumbnail,
+        description=args.description,
+        headline=args.headline,
+        privacy=args.privacy,
+    )
 
 if __name__ == "__main__":
     main()
