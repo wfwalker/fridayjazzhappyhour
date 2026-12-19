@@ -199,11 +199,10 @@ def read_songs_metadata(path, episodes_metadata=None):
                     epi_dates_map[epi] = set()
                 epi_dates_map[epi].add(date)
                 
-        # Resolve canonical dates and rerun dates
+        # Resolve canonical dates (earliest original air date) and rerun dates
         canonical_dates = {}
         for epi, dates in epi_dates_map.items():
-            dates_list = list(dates)
-            canonical_dates[epi] = max(dates_list, key=lambda d: dates_list.count(d))
+            canonical_dates[epi] = min(dates, key=parse_date_key)
             
         rerun_keys = set()
         for epi, dates in epi_dates_map.items():
