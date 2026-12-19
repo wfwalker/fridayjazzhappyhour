@@ -20,6 +20,13 @@ def slugify(text):
     text = re.sub(r'[\s-]+', '-', text)
     return text.strip('-')
 
+def normalize_episode_num(epi):
+    """Normalize letter-suffixed episode numbers (e.g. '199b' -> '199B')."""
+    epi = epi.strip()
+    if re.fullmatch(r'\d+[a-zA-Z]+', epi):
+        return epi.upper()
+    return epi
+
 def parse_date_key(date_str):
     parts = date_str.split('/')
     if len(parts) == 3:
@@ -138,7 +145,7 @@ def read_episodes_metadata(path):
             if not row or len(row) <= max(epi_idx, url_idx):
                 continue
             date = row[date_idx].strip()
-            epi = row[epi_idx].strip()
+            epi = normalize_episode_num(row[epi_idx])
             url = row[url_idx].strip().rstrip("?&")
             tip_jar = row[tip_jar_idx].strip() if len(row) > tip_jar_idx else ""
             theme = row[theme_idx].strip() if len(row) > theme_idx else ""
@@ -193,7 +200,7 @@ def read_songs_metadata(path, episodes_metadata=None):
             if not row or len(row) <= name_idx:
                 continue
             date = row[date_idx].strip()
-            epi = row[epi_idx].strip()
+            epi = normalize_episode_num(row[epi_idx])
             if epi and date:
                 if epi not in epi_dates_map:
                     epi_dates_map[epi] = set()
@@ -224,7 +231,7 @@ def read_songs_metadata(path, episodes_metadata=None):
             song_counts[slug] = song_counts.get(slug, 0) + 1
             
             date = row[date_idx].strip()
-            epi = row[epi_idx].strip()
+            epi = normalize_episode_num(row[epi_idx])
             song_num = row[song_num_idx].strip()
             tempo = row[tempo_idx].strip()
             composer = row[composer_idx].strip()
