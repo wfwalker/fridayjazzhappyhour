@@ -36,7 +36,7 @@ setlist:
     slug: "quiet-now"
     url: "https://youtu.be/Wa5KVG0iCKM?t=3150"
     time: "52:30"
-    style: "ballad"
+    style: "Ballad"
     composer: "Denny Zeitlin"
     notes: ""
     hof: false

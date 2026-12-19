@@ -1,0 +1,475 @@
+---
+layout: default
+title: "Set Planner"
+subtitle: "Browse songs you haven't performed recently and assemble a fresh setlist."
+---
+
+<section class="card-panel planner-controls" aria-label="Set planner filters">
+  <div class="planner-controls-row">
+    <div class="planner-field">
+      <label for="minDaysInput" class="planner-label">Minimum Days Since Last Performed</label>
+      <div class="planner-days-group">
+        <input type="number" id="minDaysInput" class="form-input planner-days-input" value="150" min="0" max="3000" step="10">
+        <div class="planner-presets" role="group" aria-label="Quick day presets">
+          <button type="button" class="badge badge--link planner-preset" data-days="180">180d</button>
+          <button type="button" class="badge badge--link planner-preset is-active" data-days="150">150d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="120">120d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="90">90d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="60">60d</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="planner-field">
+      <label for="styleFilter" class="planner-label">Style</label>
+      <select id="styleFilter" class="form-select">
+        <option value="">All Styles</option>
+      </select>
+    </div>
+
+    <div class="planner-field">
+      <label for="readyFilter" class="planner-label">Min Readiness</label>
+      <select id="readyFilter" class="form-select">
+        <option value="0" selected>Any</option>
+        <option value="3">3+ ★</option>
+        <option value="4">4+ ★</option>
+        <option value="5">5 ★</option>
+      </select>
+    </div>
+
+    <div class="planner-field">
+      <label for="sortSelect" class="planner-label">Sort By</label>
+      <select id="sortSelect" class="form-select">
+        <option value="oldest" selected>Longest Unplayed</option>
+        <option value="ready">Highest Readiness</option>
+        <option value="plays-desc">Most Played</option>
+        <option value="plays-asc">Least Played</option>
+        <option value="title">Title (A–Z)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="planner-controls-row planner-controls-secondary">
+    <div class="search-box-wrapper">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="songSearch" class="form-input" placeholder="Search by song title, composer, style, or notes...">
+    </div>
+
+    <div class="planner-checkboxes">
+      <label class="planner-checkbox">
+        <input type="checkbox" id="hofOnly" checked>
+        <span>Hall of Fame only</span>
+      </label>
+      <label class="planner-checkbox">
+        <input type="checkbox" id="excludeChristmas">
+        <span>Exclude Christmas</span>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section id="draftSetPanel" class="card-panel set-draft-panel" hidden aria-label="Candidate setlist">
+  <div class="set-draft-header">
+    <div>
+      <h3 class="set-draft-title">Candidate Setlist (<span id="draftCount">0</span>)</h3>
+      <div id="draftStyles" class="set-draft-styles"></div>
+    </div>
+    <div class="set-draft-actions">
+      <button type="button" id="copySetBtn" class="badge badge--gradient set-draft-btn">Copy Setlist</button>
+      <button type="button" id="clearSetBtn" class="badge badge--link set-draft-btn">Clear</button>
+    </div>
+  </div>
+  <ol id="draftList" class="set-draft-list"></ol>
+</section>
+
+<div id="plannerSummary" class="planner-summary" aria-live="polite"></div>
+
+<div class="songs-table-container">
+  <table class="songs-table set-planner-table">
+    <thead>
+      <tr>
+        <th style="width: 44px;">Pick</th>
+        <th>Song</th>
+        <th>Style</th>
+        <th>Ready</th>
+        <th>Last Played</th>
+        <th style="text-align: right;">Days Ago</th>
+        <th style="text-align: right;">Plays</th>
+      </tr>
+    </thead>
+    <tbody id="setPlannerBody"></tbody>
+  </table>
+</div>
+
+<script type="application/json" id="setPlannerData">{{ site.data.set_planner | jsonify }}</script>
+<script>
+(function () {
+  const BASE_URL = {{ "" | relative_url | jsonify }}.replace(/\/$/, "");
+  const dataEl = document.getElementById("setPlannerData");
+  const songs = JSON.parse(dataEl.textContent || "[]");
+
+  const minDaysInput = document.getElementById("minDaysInput");
+  const styleFilter = document.getElementById("styleFilter");
+  const readyFilter = document.getElementById("readyFilter");
+  const sortSelect = document.getElementById("sortSelect");
+  const searchInput = document.getElementById("songSearch");
+  const hofOnlyInput = document.getElementById("hofOnly");
+  const excludeChristmasInput = document.getElementById("excludeChristmas");
+  const presetButtons = Array.from(document.querySelectorAll(".planner-preset"));
+  const summaryEl = document.getElementById("plannerSummary");
+  const tbodyEl = document.getElementById("setPlannerBody");
+
+  const draftPanel = document.getElementById("draftSetPanel");
+  const draftCountEl = document.getElementById("draftCount");
+  const draftStylesEl = document.getElementById("draftStyles");
+  const draftListEl = document.getElementById("draftList");
+  const copySetBtn = document.getElementById("copySetBtn");
+  const clearSetBtn = document.getElementById("clearSetBtn");
+
+  const MS_PER_DAY = 86400000;
+  const now = new Date();
+  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const dateFmt = new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+  function parseIsoToUtc(iso) {
+    if (!iso) return null;
+    const parts = iso.split("-").map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return null;
+    return Date.UTC(parts[0], parts[1] - 1, parts[2]);
+  }
+
+  function daysBetweenToday(iso) {
+    const utc = parseIsoToUtc(iso);
+    if (utc === null) return null;
+    return Math.floor((todayUtc - utc) / MS_PER_DAY);
+  }
+
+  function formatShortDate(iso) {
+    const utc = parseIsoToUtc(iso);
+    if (utc === null) return "Never";
+    return dateFmt.format(new Date(utc));
+  }
+
+  // Populate Style dropdown dynamically
+  const stylesSet = new Set();
+  songs.forEach((s) => {
+    if (s.style) stylesSet.add(s.style);
+  });
+  Array.from(stylesSet)
+    .sort((a, b) => a.localeCompare(b))
+    .forEach((style) => {
+      const opt = document.createElement("option");
+      opt.value = style.toLowerCase();
+      opt.textContent = style;
+      styleFilter.appendChild(opt);
+    });
+
+  // Enrich songs once with live day counts relative to today
+  const songBySlug = new Map();
+  const enriched = songs.map((s) => {
+    const daysSince = daysBetweenToday(s.last_played_iso);
+    const searchBlob = [s.title, s.composer, s.style, s.notes].join(" ").toLowerCase();
+    const item = Object.assign({}, s, {
+      daysSince, // null if never played
+      sortDays: daysSince === null ? 999999 : daysSince,
+      styleLower: (s.style || "").toLowerCase(),
+      searchBlob,
+    });
+    songBySlug.set(item.slug, item);
+    return item;
+  });
+
+  // Candidate setlist state (ordered array of slugs)
+  const pickedSlugs = [];
+
+  function createEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function renderStars(ready) {
+    const span = createEl("span", "ready-stars");
+    if (!ready) {
+      span.textContent = "-";
+      span.className = "planner-song-date";
+      return span;
+    }
+    const filled = createEl("span", null, "★".repeat(ready));
+    const empty = createEl("span", "star-empty", "★".repeat(Math.max(0, 5 - ready)));
+    span.appendChild(filled);
+    span.appendChild(empty);
+    span.setAttribute("aria-label", `${ready} out of 5`);
+    return span;
+  }
+
+  function togglePick(slug) {
+    const idx = pickedSlugs.indexOf(slug);
+    if (idx === -1) {
+      pickedSlugs.push(slug);
+    } else {
+      pickedSlugs.splice(idx, 1);
+    }
+    renderDraft();
+    renderTable();
+  }
+
+  function movePick(idx, delta) {
+    const next = idx + delta;
+    if (next < 0 || next >= pickedSlugs.length) return;
+    const tmp = pickedSlugs[idx];
+    pickedSlugs[idx] = pickedSlugs[next];
+    pickedSlugs[next] = tmp;
+    renderDraft();
+  }
+
+  function renderDraft() {
+    draftCountEl.textContent = String(pickedSlugs.length);
+    draftPanel.hidden = pickedSlugs.length === 0;
+    if (pickedSlugs.length === 0) return;
+
+    const styleCounts = {};
+    pickedSlugs.forEach((slug) => {
+      const s = songBySlug.get(slug);
+      const st = (s && s.style) || "Other";
+      styleCounts[st] = (styleCounts[st] || 0) + 1;
+    });
+    draftStylesEl.textContent = Object.entries(styleCounts)
+      .map(([st, count]) => `${count} ${st}`)
+      .join(" · ");
+
+    draftListEl.innerHTML = "";
+    pickedSlugs.forEach((slug, idx) => {
+      const s = songBySlug.get(slug);
+      if (!s) return;
+      const li = createEl("li", "set-draft-item");
+      const info = createEl("div", "set-draft-item-info");
+      info.appendChild(createEl("span", "set-draft-song-title", s.title));
+      if (s.style) {
+        info.appendChild(createEl("span", "badge-style", s.style));
+      }
+      if (s.daysSince !== null) {
+        info.appendChild(createEl("span", "planner-song-date", `${s.daysSince}d ago`));
+      }
+      li.appendChild(info);
+
+      const btns = createEl("div", "set-draft-item-btns");
+      const upBtn = createEl("button", "set-draft-mini-btn", "↑");
+      upBtn.type = "button";
+      upBtn.title = "Move up";
+      upBtn.disabled = idx === 0;
+      upBtn.addEventListener("click", () => movePick(idx, -1));
+
+      const downBtn = createEl("button", "set-draft-mini-btn", "↓");
+      downBtn.type = "button";
+      downBtn.title = "Move down";
+      downBtn.disabled = idx === pickedSlugs.length - 1;
+      downBtn.addEventListener("click", () => movePick(idx, 1));
+
+      const rmBtn = createEl("button", "set-draft-mini-btn", "×");
+      rmBtn.type = "button";
+      rmBtn.title = "Remove";
+      rmBtn.addEventListener("click", () => togglePick(slug));
+
+      btns.appendChild(upBtn);
+      btns.appendChild(downBtn);
+      btns.appendChild(rmBtn);
+      li.appendChild(btns);
+      draftListEl.appendChild(li);
+    });
+  }
+
+  function updatePresetState(days) {
+    presetButtons.forEach((btn) => {
+      btn.classList.toggle("is-active", Number(btn.dataset.days) === days);
+    });
+  }
+
+  function renderTable() {
+    const minDays = Math.max(0, parseInt(minDaysInput.value, 10) || 0);
+    const styleVal = styleFilter.value;
+    const minReady = parseInt(readyFilter.value, 10) || 0;
+    const sortBy = sortSelect.value;
+    const query = searchInput.value.trim().toLowerCase();
+    const hofOnly = hofOnlyInput.checked;
+    const excludeChristmas = excludeChristmasInput.checked;
+
+    updatePresetState(minDays);
+
+    const pool = enriched.filter((s) => (hofOnly ? s.hof : true));
+    const filtered = pool.filter((s) => {
+      if (s.daysSince !== null && s.daysSince < minDays) return false;
+      if (styleVal && s.styleLower !== styleVal) return false;
+      if (excludeChristmas && s.styleLower === "christmas") return false;
+      if (minReady > 0 && s.ready < minReady) return false;
+      if (query && !s.searchBlob.includes(query)) return false;
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      if (sortBy === "oldest") {
+        return b.sortDays - a.sortDays || a.title.localeCompare(b.title);
+      }
+      if (sortBy === "ready") {
+        return b.ready - a.ready || b.sortDays - a.sortDays;
+      }
+      if (sortBy === "plays-desc") {
+        return b.play_count - a.play_count || b.sortDays - a.sortDays;
+      }
+      if (sortBy === "plays-asc") {
+        return a.play_count - b.play_count || b.sortDays - a.sortDays;
+      }
+      return a.title.localeCompare(b.title);
+    });
+
+    const todayLabel = dateFmt.format(new Date(todayUtc));
+    const scopeLabel = hofOnly ? "Hall of Fame songs" : "all songs";
+    summaryEl.textContent =
+      `Showing ${filtered.length} of ${pool.length} ${scopeLabel} not performed in the last ${minDays} days (as of ${todayLabel}).`;
+
+    tbodyEl.innerHTML = "";
+    if (filtered.length === 0) {
+      const tr = createEl("tr");
+      const td = createEl(
+        "td",
+        "planner-empty",
+        `No songs match a ${minDays}-day threshold with your current filters.`
+      );
+      td.colSpan = 7;
+      tr.appendChild(td);
+      tbodyEl.appendChild(tr);
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    filtered.forEach((s) => {
+      const isPicked = pickedSlugs.includes(s.slug);
+      const tr = createEl("tr", isPicked ? "song-row is-picked" : "song-row");
+
+      // Pick button
+      const pickTd = createEl("td");
+      const pickBtn = createEl("button", isPicked ? "set-pick-btn is-picked" : "set-pick-btn", isPicked ? "✓" : "+");
+      pickBtn.type = "button";
+      pickBtn.title = isPicked ? "Remove from candidate setlist" : "Add to candidate setlist";
+      pickBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        togglePick(s.slug);
+      });
+      pickTd.appendChild(pickBtn);
+      tr.appendChild(pickTd);
+
+      // Song title
+      const titleTd = createEl("td");
+      if (s.has_song_page) {
+        const a = createEl("a", "song-title-link", s.title);
+        a.href = `${BASE_URL}/songs/${s.slug}/`;
+        titleTd.appendChild(a);
+      } else if (!s.hof) {
+        const a = createEl("a", "song-title-link", s.title);
+        a.href = `${BASE_URL}/one-off-songs.html#${s.slug}`;
+        titleTd.appendChild(a);
+      } else {
+        titleTd.appendChild(createEl("span", null, s.title));
+      }
+      tr.appendChild(titleTd);
+
+      // Style
+      const styleTd = createEl("td");
+      if (s.style) {
+        styleTd.appendChild(createEl("span", "badge-style", s.style));
+      } else {
+        styleTd.textContent = "-";
+      }
+      tr.appendChild(styleTd);
+
+      // Ready rating
+      const readyTd = createEl("td");
+      readyTd.appendChild(renderStars(s.ready));
+      tr.appendChild(readyTd);
+
+      // Last played date + episode link
+      const lastTd = createEl("td");
+      if (s.last_played_iso) {
+        const epLabel = s.last_episode ? ` (#${s.last_episode}${s.last_episode_rerun ? " Rerun" : ""})` : "";
+        if (s.last_episode_slug) {
+          const epLink = createEl("a", "song-title-link", `${formatShortDate(s.last_played_iso)}${epLabel}`);
+          epLink.href = `${BASE_URL}/episodes/${s.last_episode_slug}/`;
+          lastTd.appendChild(epLink);
+        } else {
+          lastTd.textContent = `${formatShortDate(s.last_played_iso)}${epLabel}`;
+        }
+      } else {
+        lastTd.textContent = "Never played";
+      }
+      tr.appendChild(lastTd);
+
+      // Days ago
+      const daysTd = createEl("td");
+      daysTd.style.textAlign = "right";
+      daysTd.appendChild(
+        createEl(
+          "span",
+          "badge-count",
+          s.daysSince === null ? "Never" : String(s.daysSince)
+        )
+      );
+      tr.appendChild(daysTd);
+
+      // Plays
+      const playsTd = createEl("td");
+      playsTd.style.textAlign = "right";
+      playsTd.appendChild(createEl("span", "badge-count", String(s.play_count)));
+      tr.appendChild(playsTd);
+
+      fragment.appendChild(tr);
+    });
+
+    tbodyEl.appendChild(fragment);
+  }
+
+  presetButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      minDaysInput.value = btn.dataset.days;
+      renderTable();
+    });
+  });
+
+  [minDaysInput, styleFilter, readyFilter, sortSelect, searchInput, hofOnlyInput, excludeChristmasInput].forEach((el) => {
+    el.addEventListener("input", renderTable);
+    el.addEventListener("change", renderTable);
+  });
+
+  copySetBtn.addEventListener("click", async () => {
+    const text = pickedSlugs
+      .map((slug, idx) => {
+        const s = songBySlug.get(slug);
+        return s ? `${idx + 1}. ${s.title}` : "";
+      })
+      .filter(Boolean)
+      .join("\n");
+    try {
+      await navigator.clipboard.writeText(text);
+      copySetBtn.textContent = "Copied!";
+      setTimeout(() => {
+        copySetBtn.textContent = "Copy Setlist";
+      }, 1500);
+    } catch (_err) {
+      window.prompt("Copy setlist:", text);
+    }
+  });
+
+  clearSetBtn.addEventListener("click", () => {
+    pickedSlugs.length = 0;
+    renderDraft();
+    renderTable();
+  });
+
+  renderTable();
+})();
+</script>

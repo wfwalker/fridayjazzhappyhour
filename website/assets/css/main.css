@@ -1107,3 +1107,140 @@ footer {
     text-align: left;
   }
 }
+
+/* 13. Set Planner Tool */
+.set-planner-table {
+  border-spacing: 0 6px;
+}
+
+.set-planner-table .song-row {
+  cursor: default;
+}
+
+.set-planner-table .song-row td {
+  padding: 0.65rem 1rem;
+}
+
+.set-planner-table .song-row.is-picked td {
+  border-color: rgba(59, 130, 246, 0.45);
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.set-pick-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.set-pick-btn:hover {
+  border-color: var(--accent-hover);
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.set-pick-btn.is-picked {
+  background: var(--accent-gradient);
+  border-color: transparent;
+  color: white;
+}
+
+.set-draft-panel {
+  margin-bottom: 1.5rem;
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.set-draft-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.set-draft-title {
+  font-family: var(--font-title);
+  font-weight: var(--font-title-weight);
+  font-size: 1.2rem;
+  margin: 0 0 0.2rem 0;
+}
+
+.set-draft-styles {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.set-draft-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.set-draft-btn {
+  cursor: pointer;
+}
+
+.set-draft-list {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.set-draft-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.set-draft-item-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.set-draft-song-title {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.set-draft-item-btns {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.set-draft-mini-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.set-draft-mini-btn:hover:not(:disabled) {
+  border-color: var(--accent-hover);
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.set-draft-mini-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}

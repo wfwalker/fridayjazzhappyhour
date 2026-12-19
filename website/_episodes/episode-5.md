@@ -18,7 +18,7 @@ setlist:
     slug: "emotional-weather-report"
     url: "https://youtu.be/mlWuikMRDGo?t=335"
     time: "05:35"
-    style: "swing"
+    style: "Swing"
     composer: "Tom Waits"
     notes: "REDO with jazz dummer"
     hof: false
@@ -27,7 +27,7 @@ setlist:
     slug: "eye-in-the-sky"
     url: "https://youtu.be/mlWuikMRDGo?t=655"
     time: "10:55"
-    style: "pop"
+    style: "Pop"
     composer: "Alan Parsons"
     notes: "REDO"
     hof: false
@@ -36,7 +36,7 @@ setlist:
     slug: "shake-it-off"
     url: "https://youtu.be/mlWuikMRDGo?t=1452"
     time: "24:12"
-    style: "pop"
+    style: "Pop"
     composer: "Taylor Swift"
     notes: "sing or dont sing"
     hof: false
@@ -45,7 +45,7 @@ setlist:
     slug: "in-walked-bud"
     url: "https://youtu.be/mlWuikMRDGo?t=1860"
     time: "31:00"
-    style: "funk"
+    style: "Funk"
     composer: "Thelonius Monk"
     notes: "REDO (fuzz gtr?)"
     hof: false

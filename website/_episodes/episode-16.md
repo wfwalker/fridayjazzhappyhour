@@ -18,7 +18,7 @@ setlist:
     slug: "there-is-no-greater-love"
     url: "https://youtu.be/pX-E6ZVGrpA?t=224"
     time: "03:44"
-    style: "swing"
+    style: "Swing"
     composer: "Isham Jones"
     notes: "drums too loud"
     hof: false
@@ -36,7 +36,7 @@ setlist:
     slug: "but-beautiful"
     url: "https://youtu.be/pX-E6ZVGrpA?t=3314"
     time: "55:14"
-    style: "ballad"
+    style: "Ballad"
     composer: "Jimmy Van Heusen"
     notes: ""
     hof: false
@@ -54,7 +54,7 @@ setlist:
     slug: "little-samba"
     url: "https://youtu.be/pX-E6ZVGrpA?t=694"
     time: "11:34"
-    style: "samba"
+    style: "Samba"
     composer: "Bill Walker"
     notes: "nice improv"
     hof: false

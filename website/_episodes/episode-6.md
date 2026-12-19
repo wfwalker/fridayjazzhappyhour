@@ -54,7 +54,7 @@ setlist:
     slug: "surrey-with-the-fringe-on-top"
     url: "https://youtu.be/9EwAG0vUho8?t=2648"
     time: "44:08"
-    style: "swing"
+    style: "Swing"
     composer: "Hammerstein"
     notes: ""
     hof: false

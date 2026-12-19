@@ -45,7 +45,7 @@ setlist:
     slug: "rainbow-connection"
     url: "https://youtu.be/nAk_30ixPvc?t=982"
     time: "16:22"
-    style: "pop"
+    style: "Pop"
     composer: "Paul Williams"
     notes: "whiffed start; transpose down?"
     hof: false
@@ -72,7 +72,7 @@ setlist:
     slug: "in-the-wee-small-hours-of-the-morning"
     url: "https://youtu.be/nAk_30ixPvc?t=2463"
     time: "41:03"
-    style: "ballad"
+    style: "Ballad"
     composer: ""
     notes: ""
     hof: false

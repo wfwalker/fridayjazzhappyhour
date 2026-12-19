@@ -1,0 +1,292 @@
+---
+layout: default
+title: "Rerun Planner"
+subtitle: "Find past episodes where none of the songs in the setlist have been played recently."
+---
+
+<section class="card-panel planner-controls" aria-label="Rerun planner filters">
+  <div class="planner-controls-row">
+    <div class="planner-field">
+      <label for="minDaysInput" class="planner-label">Minimum Days Since Any Song Was Played</label>
+      <div class="planner-days-group">
+        <input type="number" id="minDaysInput" class="form-input planner-days-input" value="150" min="0" max="3000" step="10">
+        <div class="planner-presets" role="group" aria-label="Quick day presets">
+          <button type="button" class="badge badge--link planner-preset" data-days="180">180d</button>
+          <button type="button" class="badge badge--link planner-preset is-active" data-days="150">150d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="120">120d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="90">90d</button>
+          <button type="button" class="badge badge--link planner-preset" data-days="60">60d</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="planner-field">
+      <label for="minSongsSelect" class="planner-label">Setlist Size</label>
+      <select id="minSongsSelect" class="form-select">
+        <option value="1" selected>Any (# of songs)</option>
+        <option value="5">5+ songs</option>
+        <option value="7">7+ songs</option>
+      </select>
+    </div>
+
+    <div class="planner-field">
+      <label for="sortSelect" class="planner-label">Sort By</label>
+      <select id="sortSelect" class="form-select">
+        <option value="freshest" selected>Most Days Fresh</option>
+        <option value="oldest">Oldest Broadcast</option>
+        <option value="newest">Newest Broadcast</option>
+        <option value="songs">Most Songs</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="planner-controls-row planner-controls-secondary">
+    <div class="search-box-wrapper">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="plannerSearch" class="form-input" placeholder="Filter by episode #, song title, or theme...">
+    </div>
+
+    <div class="planner-checkboxes">
+      <label class="planner-checkbox">
+        <input type="checkbox" id="hideReruns">
+        <span>Hide already-rerun episodes</span>
+      </label>
+      <label class="planner-checkbox">
+        <input type="checkbox" id="requireYoutube">
+        <span>Has YouTube link</span>
+      </label>
+    </div>
+  </div>
+</section>
+
+<div id="plannerSummary" class="planner-summary" aria-live="polite"></div>
+<div id="plannerResults" class="planner-results"></div>
+
+<script type="application/json" id="plannerData">{{ site.data.rerun_planner | jsonify }}</script>
+<script>
+(function () {
+  const BASE_URL = {{ "" | relative_url | jsonify }}.replace(/\/$/, "");
+  const dataEl = document.getElementById("plannerData");
+  const episodes = JSON.parse(dataEl.textContent || "[]");
+
+  const minDaysInput = document.getElementById("minDaysInput");
+  const minSongsSelect = document.getElementById("minSongsSelect");
+  const sortSelect = document.getElementById("sortSelect");
+  const searchInput = document.getElementById("plannerSearch");
+  const hideRerunsInput = document.getElementById("hideReruns");
+  const requireYoutubeInput = document.getElementById("requireYoutube");
+  const presetButtons = Array.from(document.querySelectorAll(".planner-preset"));
+  const summaryEl = document.getElementById("plannerSummary");
+  const resultsEl = document.getElementById("plannerResults");
+
+  const MS_PER_DAY = 86400000;
+  const now = new Date();
+  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const dateFmt = new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+  function parseIsoToUtc(iso) {
+    if (!iso) return null;
+    const parts = iso.split("-").map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) return null;
+    return Date.UTC(parts[0], parts[1] - 1, parts[2]);
+  }
+
+  function daysBetweenToday(iso) {
+    const utc = parseIsoToUtc(iso);
+    if (utc === null) return null;
+    return Math.floor((todayUtc - utc) / MS_PER_DAY);
+  }
+
+  function formatShortDate(iso) {
+    const utc = parseIsoToUtc(iso);
+    if (utc === null) return iso || "";
+    return dateFmt.format(new Date(utc));
+  }
+
+  // Enrich episodes once with live day counts relative to today
+  const enriched = episodes.map((ep) => {
+    const daysFresh = daysBetweenToday(ep.last_song_play_iso);
+    const searchBlob = [
+      ep.episode,
+      ep.title,
+      ep.theme,
+      ...(ep.songs || []).map((s) => s.name),
+    ]
+      .join(" ")
+      .toLowerCase();
+    return Object.assign({}, ep, {
+      daysFresh: daysFresh === null ? -1 : daysFresh,
+      searchBlob,
+    });
+  });
+
+  function updatePresetState(days) {
+    presetButtons.forEach((btn) => {
+      btn.classList.toggle("is-active", Number(btn.dataset.days) === days);
+    });
+  }
+
+  function createEl(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+
+  function render() {
+    const minDays = Math.max(0, parseInt(minDaysInput.value, 10) || 0);
+    const minSongs = parseInt(minSongsSelect.value, 10) || 1;
+    const sortBy = sortSelect.value;
+    const query = searchInput.value.trim().toLowerCase();
+    const hideReruns = hideRerunsInput.checked;
+    const requireYoutube = requireYoutubeInput.checked;
+
+    updatePresetState(minDays);
+
+    let filtered = enriched.filter((ep) => {
+      if (ep.daysFresh < minDays) return false;
+      if (ep.song_count < minSongs) return false;
+      if (hideReruns && ep.reruns && ep.reruns.length > 0) return false;
+      if (requireYoutube && !ep.youtube_url) return false;
+      if (query && !ep.searchBlob.includes(query)) return false;
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      if (sortBy === "freshest") {
+        return b.daysFresh - a.daysFresh || a.date_iso.localeCompare(b.date_iso);
+      }
+      if (sortBy === "oldest") {
+        return a.date_iso.localeCompare(b.date_iso);
+      }
+      if (sortBy === "newest") {
+        return b.date_iso.localeCompare(a.date_iso);
+      }
+      if (sortBy === "songs") {
+        return b.song_count - a.song_count || b.daysFresh - a.daysFresh;
+      }
+      return 0;
+    });
+
+    const todayLabel = dateFmt.format(new Date(todayUtc));
+    summaryEl.textContent =
+      `Showing ${filtered.length} of ${enriched.length} original episodes where no song has been played in the last ${minDays} days (as of ${todayLabel}).`;
+
+    resultsEl.innerHTML = "";
+
+    if (filtered.length === 0) {
+      const empty = createEl("div", "card-panel planner-empty");
+      empty.appendChild(
+        createEl(
+          "p",
+          null,
+          `No episodes match a ${minDays}-day threshold with your current filters. Try lowering the day threshold (e.g. 120d or 90d) or clearing a filter.`
+        )
+      );
+      resultsEl.appendChild(empty);
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    filtered.forEach((ep) => {
+      const card = createEl("article", "card-panel planner-card");
+
+      // Header row
+      const header = createEl("div", "planner-card-header");
+      const titleGroup = createEl("div", "planner-card-title-group");
+
+      const titleLink = createEl("a", "planner-episode-link", ep.title);
+      titleLink.href = `${BASE_URL}/episodes/${ep.slug}/`;
+      titleGroup.appendChild(titleLink);
+
+      const metaRow = createEl("div", "planner-card-meta");
+      metaRow.appendChild(createEl("span", "badge", `${ep.song_count} ${ep.song_count === 1 ? "song" : "songs"}`));
+
+      if (ep.theme) {
+        metaRow.appendChild(createEl("span", "badge badge--accent", `Theme: ${ep.theme}`));
+      }
+
+      if (ep.reruns && ep.reruns.length > 0) {
+        ep.reruns.forEach((rr) => {
+          const rrLink = createEl("a", "badge badge--link badge--rerun-link", `Already rerun: ${rr.date}`);
+          rrLink.href = `${BASE_URL}/episodes/${rr.slug}/`;
+          metaRow.appendChild(rrLink);
+        });
+      }
+
+      if (ep.youtube_url) {
+        const ytLink = createEl("a", "badge badge--link badge--accent", "Watch on YouTube ↗");
+        ytLink.href = ep.youtube_url;
+        ytLink.target = "_blank";
+        ytLink.rel = "noopener noreferrer";
+        metaRow.appendChild(ytLink);
+      }
+
+      titleGroup.appendChild(metaRow);
+      header.appendChild(titleGroup);
+
+      // Freshness pill
+      const freshBox = createEl("div", "planner-freshness");
+      freshBox.appendChild(createEl("span", "badge badge--success planner-days-badge", `${ep.daysFresh} days fresh`));
+      const recentList = ep.most_recent_songs || [];
+      let bottleneckText;
+      if (recentList.length > 1 && ep.last_song_play_iso === ep.date_iso && recentList.length === ep.song_count) {
+        bottleneckText = `No song played since broadcast (${formatShortDate(ep.last_song_play_iso)})`;
+      } else if (recentList.length <= 2) {
+        bottleneckText = `Most recent song play: ${recentList.join(", ")} (${formatShortDate(ep.last_song_play_iso)})`;
+      } else {
+        bottleneckText = `Most recent song play: ${recentList.slice(0, 2).join(", ")} + ${recentList.length - 2} more (${formatShortDate(ep.last_song_play_iso)})`;
+      }
+      freshBox.appendChild(createEl("div", "planner-bottleneck", bottleneckText));
+      header.appendChild(freshBox);
+      card.appendChild(header);
+
+      // Expandable setlist breakdown
+      const details = createEl("details", "planner-setlist-details");
+      details.appendChild(createEl("summary", "planner-setlist-summary", "Inspect setlist & last-played dates"));
+
+      const list = createEl("ul", "planner-song-list");
+      (ep.songs || []).forEach((song) => {
+        const isBottleneck = song.last_played_iso === ep.last_song_play_iso;
+        const li = createEl("li", isBottleneck ? "planner-song-item is-bottleneck" : "planner-song-item");
+
+        const songLink = createEl("a", "song-title-link", song.name);
+        songLink.href = song.hof
+          ? `${BASE_URL}/songs/${song.slug}/`
+          : `${BASE_URL}/one-off-songs.html#${song.slug}`;
+        li.appendChild(songLink);
+
+        const songDays = daysBetweenToday(song.last_played_iso);
+        const daysText = songDays !== null ? `${songDays}d ago (${formatShortDate(song.last_played_iso)})` : "Unknown";
+        li.appendChild(createEl("span", "planner-song-date", daysText));
+        list.appendChild(li);
+      });
+      details.appendChild(list);
+      card.appendChild(details);
+
+      fragment.appendChild(card);
+    });
+
+    resultsEl.appendChild(fragment);
+  }
+
+  presetButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      minDaysInput.value = btn.dataset.days;
+      render();
+    });
+  });
+
+  [minDaysInput, minSongsSelect, sortSelect, searchInput, hideRerunsInput, requireYoutubeInput].forEach((el) => {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+
+  render();
+})();
+</script>

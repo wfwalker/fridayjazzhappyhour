@@ -151,7 +151,7 @@
 - title: "Blue Bossa"
   slug: "blue-bossa"
   composer: "Kenny Dorham"
-  style: "bossa"
+  style: "Bossa"
   play_count: 3
 - title: "Blues in F"
   slug: "blues-in-f"
@@ -181,7 +181,7 @@
 - title: "But Beautiful"
   slug: "but-beautiful"
   composer: "Jimmy Van Heusen"
-  style: "ballad"
+  style: "Ballad"
   play_count: 2
 - title: "But Not For Me"
   slug: "but-not-for-me"
@@ -451,7 +451,7 @@
 - title: "Crystal Silence"
   slug: "crystal-silence"
   composer: "Chick Corea"
-  style: "ballad"
+  style: "Ballad"
   play_count: 3
 - title: "Da Licenca"
   slug: "da-licenca"
@@ -466,12 +466,12 @@
 - title: "Dinosaur Night"
   slug: "dinosaur-night"
   composer: "Bill Walker"
-  style: "accordion"
+  style: "Accordion"
   play_count: 3
 - title: "Don't Get Around Much Anymore"
   slug: "dont-get-around-much-anymore"
   composer: "Duke Ellington"
-  style: "swing"
+  style: "Swing"
   play_count: 1
 - title: "Dub Techno Arpeggios"
   slug: "dub-techno-arpeggios"
@@ -501,7 +501,7 @@
 - title: "Emotional Weather Report"
   slug: "emotional-weather-report"
   composer: "Tom Waits"
-  style: "swing"
+  style: "Swing"
   play_count: 2
 - title: "epiano closer aug 1"
   slug: "epiano-closer-aug-1"
@@ -566,7 +566,7 @@
 - title: "Eye in the Sky"
   slug: "eye-in-the-sky"
   composer: "Alan Parsons"
-  style: "pop"
+  style: "Pop"
   play_count: 1
 - title: "feb 20 rhodes closer"
   slug: "feb-20-rhodes-closer"
@@ -651,7 +651,7 @@
 - title: "Hippies on a Corner"
   slug: "hippies-on-a-corner"
   composer: "Joe Sample"
-  style: "funk"
+  style: "Funk"
   play_count: 1
 - title: "Homage to Eno"
   slug: "homage-to-eno"
@@ -741,12 +741,12 @@
 - title: "In the wee small hours of the morning"
   slug: "in-the-wee-small-hours-of-the-morning"
   composer: ""
-  style: "ballad"
+  style: "Ballad"
   play_count: 2
 - title: "In Walked Bud"
   slug: "in-walked-bud"
   composer: "Thelonius Monk"
-  style: "funk"
+  style: "Funk"
   play_count: 2
 - title: "interesting piano closer"
   slug: "interesting-piano-closer"
@@ -796,7 +796,7 @@
 - title: "Lean on Me"
   slug: "lean-on-me"
   composer: "Bill Withers"
-  style: "VOCAL"
+  style: "Vocal"
   play_count: 1
 - title: "Let It Snow"
   slug: "let-it-snow"
@@ -816,7 +816,7 @@
 - title: "Little Samba"
   slug: "little-samba"
   composer: "Bill Walker"
-  style: "samba"
+  style: "Samba"
   play_count: 3
 - title: "LOFi Improvisation"
   slug: "lofi-improvisation"
@@ -881,7 +881,7 @@
 - title: "My Foolish Heart"
   slug: "my-foolish-heart"
   composer: ""
-  style: "ballad"
+  style: "Ballad"
   play_count: 3
 - title: "My Funny Valentine (minimal techno remix)"
   slug: "my-funny-valentine-minimal-techno-remix"
@@ -1006,7 +1006,7 @@
 - title: "Peter Gunn / Trouble Comin’ Everyday"
   slug: "peter-gunn-trouble-comin-everyday"
   composer: "Henry Mancini"
-  style: "funk"
+  style: "Funk"
   play_count: 1
 - title: "piano and pad and euclid sequence"
   slug: "piano-and-pad-and-euclid-sequence"
@@ -1056,12 +1056,12 @@
 - title: "Quiet Now"
   slug: "quiet-now"
   composer: "Denny Zeitlin"
-  style: "ballad"
+  style: "Ballad"
   play_count: 2
 - title: "Rainbow Connection"
   slug: "rainbow-connection"
   composer: "Paul Williams"
-  style: "pop"
+  style: "Pop"
   play_count: 1
 - title: "Rando Bass"
   slug: "rando-bass"
@@ -1126,12 +1126,12 @@
 - title: "Secret Love"
   slug: "secret-love"
   composer: "Sammy Fein"
-  style: "pop"
+  style: "Pop"
   play_count: 3
 - title: "Shake It Off"
   slug: "shake-it-off"
   composer: "Taylor Swift"
-  style: "pop"
+  style: "Pop"
   play_count: 1
 - title: "shipping news ambient closer"
   slug: "shipping-news-ambient-closer"
@@ -1206,12 +1206,12 @@
 - title: "Spring Can Really Hang You Up the Most"
   slug: "spring-can-really-hang-you-up-the-most"
   composer: "Tommy Wolf"
-  style: "ballad"
+  style: "Ballad"
   play_count: 2
 - title: "Spring is Here"
   slug: "spring-is-here"
   composer: ""
-  style: "ballad"
+  style: "Ballad"
   play_count: 1
 - title: "Starshine (Fretless Improvisation)"
   slug: "starshine-fretless-improvisation"
@@ -1231,7 +1231,7 @@
 - title: "Surrey with the Fringe on Top"
   slug: "surrey-with-the-fringe-on-top"
   composer: "Hammerstein"
-  style: "swing"
+  style: "Swing"
   play_count: 3
 - title: "Tenderly"
   slug: "tenderly"
@@ -1261,7 +1261,7 @@
 - title: "The Merry-go-round of Life"
   slug: "the-merry-go-round-of-life"
   composer: "Joe Hisaishi"
-  style: "ballad"
+  style: "Ballad"
   play_count: 1
 - title: "The Ocean"
   slug: "the-ocean"
@@ -1271,7 +1271,7 @@
 - title: "There is no greater love"
   slug: "there-is-no-greater-love"
   composer: "Isham Jones"
-  style: "swing"
+  style: "Swing"
   play_count: 1
 - title: "Turn out the Stars"
   slug: "turn-out-the-stars"
@@ -1331,7 +1331,7 @@
 - title: "Walk to the Park"
   slug: "walk-to-the-park"
   composer: ""
-  style: "techno"
+  style: "Techno"
   play_count: 1
 - title: "Waltz for Debby"
   slug: "waltz-for-debby"
@@ -1361,7 +1361,7 @@
 - title: "We’ll Be Together Again"
   slug: "well-be-together-again"
   composer: "Carl Fischer"
-  style: "ballad"
+  style: "Ballad"
   play_count: 6
 - title: "What are you doing New Year's Eve?"
   slug: "what-are-you-doing-new-years-eve"
@@ -1376,7 +1376,7 @@
 - title: "What Time Is It?"
   slug: "what-time-is-it"
   composer: "Ken Nordine"
-  style: "spoken"
+  style: "Spoken"
   play_count: 1
 - title: "When in Rome"
   slug: "when-in-rome"
@@ -1406,5 +1406,5 @@
 - title: "‘Round Midnight"
   slug: "round-midnight"
   composer: ""
-  style: "ballad"
+  style: "Ballad"
   play_count: 1

@@ -63,7 +63,7 @@ setlist:
     slug: "little-samba"
     url: "https://youtu.be/8OIItLaezQk?t=200"
     time: "03:20"
-    style: "samba"
+    style: "Samba"
     composer: ""
     notes: ""
     hof: false

@@ -54,7 +54,7 @@ setlist:
     slug: "what-time-is-it"
     url: "https://youtu.be/8aHUkT2wFNc?t=1810"
     time: "30:10"
-    style: "spoken"
+    style: "Spoken"
     composer: "Ken Nordine"
     notes: ""
     hof: false
@@ -72,7 +72,7 @@ setlist:
     slug: "lean-on-me"
     url: "https://youtu.be/8aHUkT2wFNc?t=2890"
     time: "48:10"
-    style: "VOCAL"
+    style: "Vocal"
     composer: "Bill Withers"
     notes: "tracks good; singing meh"
     hof: false

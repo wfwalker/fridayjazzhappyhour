@@ -36,7 +36,7 @@ setlist:
     slug: "spring-is-here"
     url: "https://youtu.be/pWeOutFnTGs?t=1830"
     time: "30:30"
-    style: "ballad"
+    style: "Ballad"
     composer: ""
     notes: ""
     hof: false
@@ -45,7 +45,7 @@ setlist:
     slug: "round-midnight"
     url: "https://youtu.be/pWeOutFnTGs?t=2548"
     time: "42:28"
-    style: "ballad"
+    style: "Ballad"
     composer: ""
     notes: ""
     hof: false
@@ -72,7 +72,7 @@ setlist:
     slug: "my-foolish-heart"
     url: "https://youtu.be/pWeOutFnTGs?t=3331"
     time: "55:31"
-    style: "ballad"
+    style: "Ballad"
     composer: ""
     notes: ""
     hof: false

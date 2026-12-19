@@ -27,7 +27,7 @@ setlist:
     slug: "peter-gunn-trouble-comin-everyday"
     url: "https://youtu.be/s0MwmoMYKj8?t=1130"
     time: "18:50"
-    style: "funk"
+    style: "Funk"
     composer: "Henry Mancini"
     notes: "REDO"
     hof: false
@@ -45,7 +45,7 @@ setlist:
     slug: "dinosaur-night"
     url: "https://youtu.be/s0MwmoMYKj8?t=2242"
     time: "37:22"
-    style: "accordion"
+    style: "Accordion"
     composer: "Bill Walker"
     notes: ""
     hof: false

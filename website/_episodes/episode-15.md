@@ -27,7 +27,7 @@ setlist:
     slug: "blue-bossa"
     url: "https://youtu.be/LCcBhJKB8YA?t=825"
     time: "13:45"
-    style: "bossa"
+    style: "Bossa"
     composer: "Kenny Dorham"
     notes: "(see Week14 file on disk"
     hof: false
@@ -45,7 +45,7 @@ setlist:
     slug: "well-be-together-again"
     url: "https://youtu.be/LCcBhJKB8YA?t=2125"
     time: "35:25"
-    style: "ballad"
+    style: "Ballad"
     composer: "Carl Fischer"
     notes: ""
     hof: false

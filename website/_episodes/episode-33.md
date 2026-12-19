@@ -63,7 +63,7 @@ setlist:
     slug: "surrey-with-the-fringe-on-top"
     url: "https://youtu.be/kRuS4bBAE_s?t=2272"
     time: "37:52"
-    style: "swing"
+    style: "Swing"
     composer: ""
     notes: ""
     hof: false
@@ -72,7 +72,7 @@ setlist:
     slug: "walk-to-the-park"
     url: "https://youtu.be/kRuS4bBAE_s?t=2690"
     time: "44:50"
-    style: "techno"
+    style: "Techno"
     composer: ""
     notes: ""
     hof: false

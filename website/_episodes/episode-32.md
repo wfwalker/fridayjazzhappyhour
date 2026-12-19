@@ -27,7 +27,7 @@ setlist:
     slug: "secret-love"
     url: "https://youtu.be/fk8JSTyNEfM?t=843"
     time: "14:03"
-    style: "pop"
+    style: "Pop"
     composer: ""
     notes: ""
     hof: false
@@ -81,7 +81,7 @@ setlist:
     slug: "my-foolish-heart"
     url: "https://youtu.be/fk8JSTyNEfM?t=3318"
     time: "55:18"
-    style: "ballad"
+    style: "Ballad"
     composer: ""
     notes: ""
     hof: false

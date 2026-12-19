@@ -18,7 +18,7 @@ setlist:
     slug: "crystal-silence"
     url: "https://youtu.be/4UMdp7mQUrM?t=224"
     time: "03:44"
-    style: "ballad"
+    style: "Ballad"
     composer: "Chick Corea"
     notes: ""
     hof: false
@@ -45,7 +45,7 @@ setlist:
     slug: "the-merry-go-round-of-life"
     url: "https://youtu.be/4UMdp7mQUrM?t=2380"
     time: "39:40"
-    style: "ballad"
+    style: "Ballad"
     composer: "Joe Hisaishi"
     notes: "REDO"
     hof: false
@@ -54,7 +54,7 @@ setlist:
     slug: "spring-can-really-hang-you-up-the-most"
     url: "https://youtu.be/4UMdp7mQUrM?t=3427"
     time: "57:07"
-    style: "ballad"
+    style: "Ballad"
     composer: "Tommy Wolf"
     notes: ""
     hof: false
@@ -72,7 +72,7 @@ setlist:
     slug: "hippies-on-a-corner"
     url: "https://youtu.be/4UMdp7mQUrM?t=3105"
     time: "51:45"
-    style: "funk"
+    style: "Funk"
     composer: "Joe Sample"
     notes: ""
     hof: false

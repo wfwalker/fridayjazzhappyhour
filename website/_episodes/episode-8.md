@@ -45,7 +45,7 @@ setlist:
     slug: "well-be-together-again"
     url: "https://youtu.be/ODap9wBMyeU?t=3222"
     time: "53:42"
-    style: "ballad"
+    style: "Ballad"
     composer: "Carl Fischer"
     notes: ""
     hof: false

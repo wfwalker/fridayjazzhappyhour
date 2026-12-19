@@ -18,7 +18,7 @@ setlist:
     slug: "dont-get-around-much-anymore"
     url: "https://youtu.be/jqycjkIUaCs?t=168"
     time: "02:48"
-    style: "swing"
+    style: "Swing"
     composer: "Duke Ellington"
     notes: ""
     hof: false

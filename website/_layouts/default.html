@@ -17,6 +17,10 @@
         <a href="{{ '/one-off-songs.html' | relative_url }}">One-Off Songs</a>
         <a href="{{ '/episodes.html' | relative_url }}">Episodes</a>
         <a href="{{ '/colophon.html' | relative_url }}">Colophon</a>
+        {% if jekyll.environment == "development" %}
+          <a href="{{ '/rerun-planner.html' | relative_url }}">Rerun Planner</a>
+          <a href="{{ '/set-planner.html' | relative_url }}">Set Planner</a>
+        {% endif %}
       </nav>
     </div>
   </header>
