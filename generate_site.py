@@ -28,6 +28,12 @@ def normalize_episode_num(epi):
         return epi.upper()
     return epi
 
+def normalize_style(style):
+    """Normalize style capitalization to Title Case (e.g. 'bossa' -> 'Bossa', 'VOCAL' -> 'Vocal')."""
+    if not style:
+        return ""
+    return re.sub(r'\s+', ' ', style.strip()).title()
+
 def parse_date_key(date_str):
     parts = date_str.split('/')
     if len(parts) == 3:
@@ -100,6 +106,7 @@ def read_hall_of_fame(path):
         ready_idx = header.index('ready') if 'ready' in header else 2
         style_idx = header.index('style') if 'style' in header else 6
         composer_idx = header.index('composer') if 'composer' in header else (7 if len(header) > 7 else -1)
+        notes_idx = header.index('notes') if 'notes' in header else (8 if len(header) > 8 else -1)
         
         for row in reader:
             limit_idx = max(title_idx, ready_idx, style_idx, composer_idx)
@@ -107,15 +114,17 @@ def read_hall_of_fame(path):
                 continue
             title = row[title_idx].strip()
             ready = row[ready_idx].strip()
-            style = row[style_idx].strip()
+            style = normalize_style(row[style_idx])
             composer = row[composer_idx].strip() if composer_idx != -1 else ""
+            notes = row[notes_idx].strip() if notes_idx != -1 and len(row) > notes_idx else ""
             if title:
                 slug = slugify(title)
                 hof[slug] = {
                     "title": title,
                     "ready": ready,
                     "style": style,
-                    "composer": composer
+                    "composer": composer,
+                    "notes": notes
                 }
     print(f"Loaded {len(hof)} songs from Hall of Fame.")
     return hof
@@ -236,7 +245,7 @@ def read_songs_metadata(path, episodes_metadata=None):
             song_num = row[song_num_idx].strip()
             tempo = row[tempo_idx].strip()
             composer = row[composer_idx].strip()
-            style = row[style_idx].strip()
+            style = normalize_style(row[style_idx])
             notes = row[notes_idx].strip()
             offset = row[offset_idx].strip()
 
@@ -662,7 +671,7 @@ def generate_episode_pages(episodes_data, rerun_keys, canonical_dates, metadata,
             for r_row in r:
                 if len(r_row) > max(title_idx, style_idx):
                     title = r_row[title_idx].strip()
-                    style = r_row[style_idx].strip()
+                    style = normalize_style(r_row[style_idx])
                     if title:
                         hof_data[slugify(title)] = style
                         
@@ -782,6 +791,77 @@ def generate_rerun_planner_data(episodes_data, songs_data, hof, rerun_keys, cano
     print(f"Generated rerun planner data for {len(planner_entries)} original episodes -> {out_path}")
 
 
+def generate_set_planner_data(songs_data, hof, rerun_keys, canonical_dates, out_path):
+    """Generates website/_data/set_planner.json with per-song last-played dates and readiness metadata."""
+    entries = []
+    all_slugs = sorted(set(songs_data.keys()) | set(hof.keys()))
+
+    for slug in all_slugs:
+        sdata = songs_data.get(slug)
+        hof_data = hof.get(slug)
+        is_hof = hof_data is not None
+
+        if is_hof:
+            title = hof_data["title"]
+            style = hof_data["style"] or (sdata["style"] if sdata and sdata["style"] else "")
+            composer = hof_data["composer"] or (sdata["composer"] if sdata and sdata["composer"] else "")
+            notes = hof_data.get("notes", "")
+            try:
+                ready = int(hof_data["ready"])
+            except (ValueError, TypeError):
+                ready = 0
+        else:
+            title = max(sorted(list(set(sdata["names"]))), key=sdata["names"].count)
+            style = sdata["style"] or ""
+            composer = sdata["composer"] or ""
+            notes = ""
+            ready = 0
+
+        performances = sdata["performances"] if sdata else []
+        play_count = len(performances)
+
+        last_played_iso = ""
+        last_episode = ""
+        last_episode_slug = ""
+        last_episode_rerun = False
+        latest_key = (0, 0, 0)
+
+        for perf in performances:
+            epi = perf["episode"]
+            d_str = perf["date"] or canonical_dates.get(epi, "")
+            d_key = parse_date_key(d_str)
+            if d_key >= latest_key and d_str:
+                latest_key = d_key
+                last_played_iso = normalize_date_str(d_str)
+                last_episode = epi
+                last_episode_rerun = (epi, d_str) in rerun_keys if epi else False
+                last_episode_slug = get_episode_slug(epi, d_str, last_episode_rerun)
+
+        entries.append({
+            "slug": slug,
+            "title": title,
+            "hof": is_hof,
+            "has_song_page": is_hof and play_count > 0,
+            "style": style,
+            "composer": composer,
+            "ready": ready,
+            "notes": notes,
+            "play_count": play_count,
+            "last_played_iso": last_played_iso,
+            "last_episode": last_episode,
+            "last_episode_slug": last_episode_slug,
+            "last_episode_rerun": last_episode_rerun,
+        })
+
+    entries.sort(key=lambda x: x["title"].lower())
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, mode='w', encoding='utf-8') as f:
+        json.dump(entries, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    print(f"Generated set planner data for {len(entries)} songs -> {out_path}")
+
+
 def main():
     print("🚀 Starting Unified Friday Jazz Happy Hour Site Generator...")
     
@@ -798,9 +878,12 @@ def main():
     # 4. Generate Episode pages
     generate_episode_pages(episodes_data, rerun_keys, canonical_dates, metadata, episodes_output_dir)
 
-    # 5. Generate Rerun Planner data feed
+    # 5. Generate Rerun Planner & Set Planner data feeds
     planner_path = os.path.join(data_output_dir, "rerun_planner.json")
     generate_rerun_planner_data(episodes_data, songs_data, hof, rerun_keys, canonical_dates, metadata, planner_path)
+
+    set_planner_path = os.path.join(data_output_dir, "set_planner.json")
+    generate_set_planner_data(songs_data, hof, rerun_keys, canonical_dates, set_planner_path)
     
     print("✅ Site generation successfully complete!")
 
