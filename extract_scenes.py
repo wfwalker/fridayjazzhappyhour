@@ -4,7 +4,7 @@ import re
 import xml.etree.ElementTree as ET
 
 # Common Ableton section cues and structural labels to ignore as song starts
-CUE_BLACKLIST = {
+CUE_BLOCKLIST = {
     "INTRO", "VERSE", "CHORUS", "LAST CHORUS", "HEAD", "LAST HEAD", 
     "BREAK", "PICKUP", "BOMP", "VCV OFF", "MELODICER", "OUTRO", "SOLO"
 }
@@ -18,7 +18,7 @@ def is_valid_song_name(name):
         return False
         
     # 2. Filter out single-word structural cues
-    if name in CUE_BLACKLIST:
+    if name in CUE_BLOCKLIST:
         return False
         
     # 3. Filter out structural markers like A 1, B 2, C 12 (Letter + space + digit)
