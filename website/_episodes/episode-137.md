@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/Vyo_oTHKhUY"
 image: "/assets/images/title-slides/episode-137.jpg"
+related_episodes:
+  - slug: "episode-137-rerun-1022026"
+    date: "October 2, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "I Mean You"

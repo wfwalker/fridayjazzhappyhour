@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/Abpqiida-00"
 image: "/assets/images/title-slides/episode-122-rerun-3132026.jpg"
+related_episodes:
+  - slug: "episode-122"
+    date: "July 15, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Swim Shebang"

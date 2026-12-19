@@ -12,6 +12,13 @@ tip_jar: "Community Foundation Santa Cruz County"
 notes: ""
 youtube_url: "https://youtu.be/m7JFcEdod0E"
 image: "/assets/images/title-slides/episode-23.jpg"
+related_episodes:
+  - slug: "episode-23-rerun-11142025"
+    date: "November 14, 2025"
+    rerun: true
+  - slug: "episode-23-rerun-582026"
+    date: "May 8, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Lullaby of Birdland"

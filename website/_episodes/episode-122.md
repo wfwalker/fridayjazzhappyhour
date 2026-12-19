@@ -12,6 +12,10 @@ tip_jar: ""
 notes: "for March 2026 rerun"
 youtube_url: "https://youtu.be/vl789QxMIG4"
 image: "/assets/images/title-slides/episode-122.jpg"
+related_episodes:
+  - slug: "episode-122-rerun-3132026"
+    date: "March 13, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Swim Shebang"

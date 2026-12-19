@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/E3D4ALlqlfU"
 image: "/assets/images/title-slides/episode-256.jpg"
+related_episodes:
+  - slug: "episode-256-rerun-652026"
+    date: "June 5, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Girl Talk"

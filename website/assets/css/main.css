@@ -767,6 +767,44 @@ footer {
   margin-bottom: 1.5rem;
 }
 
+.related-broadcasts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.badge--link {
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.badge--link:hover,
+.badge--link:focus-visible {
+  transform: translateY(-2px);
+  color: var(--text-primary);
+  border-color: var(--accent-hover);
+  background-color: rgba(59, 130, 246, 0.14);
+}
+
+.badge--link:focus-visible {
+  outline: 2px solid var(--accent-hover);
+  outline-offset: 2px;
+}
+
+.badge--rerun-link {
+  border-color: rgba(239, 68, 68, 0.35);
+  color: #f87171;
+  background-color: rgba(239, 68, 68, 0.12);
+}
+
+.badge--rerun-link:hover,
+.badge--rerun-link:focus-visible {
+  border-color: rgba(248, 113, 113, 0.65);
+  background-color: rgba(239, 68, 68, 0.22);
+  color: #fecaca;
+}
+
 /* Episode Header Navigation Row */
 .episode-nav-row {
   display: flex;

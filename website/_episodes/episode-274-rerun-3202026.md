@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/NEHrCFkNTxM"
 image: "/assets/images/title-slides/episode-274-rerun-3202026.jpg"
+related_episodes:
+  - slug: "episode-274"
+    date: "October 10, 2025"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Desafinado"

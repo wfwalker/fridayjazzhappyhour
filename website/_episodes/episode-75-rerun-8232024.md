@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/wIeo7pq_84U"
 image: "/assets/images/title-slides/episode-75-rerun-8232024.jpg"
+related_episodes:
+  - slug: "episode-75"
+    date: "August 20, 2021"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Fotografia"

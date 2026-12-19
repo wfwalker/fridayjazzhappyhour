@@ -11,6 +11,10 @@ shirt: ""
 tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/O7L1WEQKaZ4"
+related_episodes:
+  - slug: "episode-245"
+    date: "February 7, 2025"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "The Egg and You"

@@ -12,6 +12,10 @@ tip_jar: "MyGood.org"
 notes: "yes"
 youtube_url: "https://youtu.be/brtK3KrZ6Io"
 image: "/assets/images/title-slides/episode-55.jpg"
+related_episodes:
+  - slug: "episode-55-rerun-3292024"
+    date: "March 29, 2024"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Forty Days"

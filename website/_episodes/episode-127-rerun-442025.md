@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: ""
 image: "/assets/images/title-slides/episode-127-rerun-442025.jpg"
+related_episodes:
+  - slug: "episode-127"
+    date: "August 19, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Bye Bye Blackbird"

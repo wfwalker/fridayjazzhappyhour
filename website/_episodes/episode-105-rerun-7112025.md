@@ -12,6 +12,10 @@ tip_jar: ""
 notes: "RERUN"
 youtube_url: ""
 image: "/assets/images/title-slides/episode-105-rerun-7112025.jpg"
+related_episodes:
+  - slug: "episode-105"
+    date: "March 17, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "O Cantador (Like a Lover)"

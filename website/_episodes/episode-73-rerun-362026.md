@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/oe2hNJys2KI"
 image: "/assets/images/title-slides/episode-73-rerun-362026.jpg"
+related_episodes:
+  - slug: "episode-73"
+    date: "August 6, 2021"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "My Funny Valentine"

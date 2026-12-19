@@ -12,6 +12,10 @@ tip_jar: "norcalunitedway.org fire relief"
 notes: "for March 2026 rerun"
 youtube_url: "https://youtu.be/WOvFSmKeHH4"
 image: "/assets/images/title-slides/episode-73.jpg"
+related_episodes:
+  - slug: "episode-73-rerun-362026"
+    date: "March 6, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "My Funny Valentine"

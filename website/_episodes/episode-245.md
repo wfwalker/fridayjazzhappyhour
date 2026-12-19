@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/MyJ3ADimRnw"
 image: "/assets/images/title-slides/episode-245.jpg"
+related_episodes:
+  - slug: "episode-245-rerun-11132026"
+    date: "November 13, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "The Egg and You"

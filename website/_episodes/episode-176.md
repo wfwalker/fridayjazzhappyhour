@@ -12,6 +12,10 @@ tip_jar: ""
 notes: "maybe"
 youtube_url: "https://youtu.be/MIwLmoFc8Dk"
 image: "/assets/images/title-slides/episode-176.jpg"
+related_episodes:
+  - slug: "episode-176-rerun-8282026"
+    date: "August 28, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "I Can't Get Started"

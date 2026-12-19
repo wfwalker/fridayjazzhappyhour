@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/Rt-bLJElbiA"
 image: "/assets/images/title-slides/episode-114-rerun-5222026.jpg"
+related_episodes:
+  - slug: "episode-114"
+    date: "May 20, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "So Nice"

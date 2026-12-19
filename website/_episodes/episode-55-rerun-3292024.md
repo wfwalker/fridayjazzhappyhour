@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/IYPkv1FJGOo"
 image: "/assets/images/title-slides/episode-55-rerun-3292024.jpg"
+related_episodes:
+  - slug: "episode-55"
+    date: "April 2, 2021"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Forty Days"

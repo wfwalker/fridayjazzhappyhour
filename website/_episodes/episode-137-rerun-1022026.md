@@ -11,6 +11,10 @@ shirt: ""
 tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/tUF3glUfFdQ"
+related_episodes:
+  - slug: "episode-137"
+    date: "October 28, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "I Mean You"

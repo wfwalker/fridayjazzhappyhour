@@ -11,6 +11,10 @@ shirt: ""
 tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/Y7N5xhpZ0Vs"
+related_episodes:
+  - slug: "episode-266"
+    date: "August 1, 2025"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Au Privave"

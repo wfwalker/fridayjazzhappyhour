@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/VXmjfiJz2ZM"
 image: "/assets/images/title-slides/episode-127.jpg"
+related_episodes:
+  - slug: "episode-127-rerun-442025"
+    date: "April 4, 2025"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Bye Bye Blackbird"

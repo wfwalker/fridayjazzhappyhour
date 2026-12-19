@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtube.com/live/Lfke1fj6Wh0"
 image: "/assets/images/title-slides/episode-150.jpg"
+related_episodes:
+  - slug: "episode-150-rerun-7192024"
+    date: "July 19, 2024"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Look to the Sky"

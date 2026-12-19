@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/LbsjAeA49TU"
 image: "/assets/images/title-slides/episode-201.jpg"
+related_episodes:
+  - slug: "episode-201-rerun-1172025"
+    date: "January 17, 2025"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Stars Fell on Alabama"

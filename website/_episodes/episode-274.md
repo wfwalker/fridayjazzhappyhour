@@ -12,6 +12,10 @@ tip_jar: ""
 notes: "for March 2026 rerun"
 youtube_url: "https://youtu.be/kR4qrJNVi1o"
 image: "/assets/images/title-slides/episode-274.jpg"
+related_episodes:
+  - slug: "episode-274-rerun-3202026"
+    date: "March 20, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Desafinado"

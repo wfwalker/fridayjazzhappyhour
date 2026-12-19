@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: ""
 image: "/assets/images/title-slides/episode-201-rerun-1172025.jpg"
+related_episodes:
+  - slug: "episode-201"
+    date: "March 8, 2024"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Stars Fell on Alabama"

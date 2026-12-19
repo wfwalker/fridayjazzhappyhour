@@ -12,6 +12,10 @@ tip_jar: "lirs.org"
 notes: ""
 youtube_url: "https://youtu.be/wIeo7pq_84U"
 image: "/assets/images/title-slides/episode-75.jpg"
+related_episodes:
+  - slug: "episode-75-rerun-8232024"
+    date: "August 23, 2024"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Fotografia"

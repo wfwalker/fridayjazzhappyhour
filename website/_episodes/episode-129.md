@@ -12,6 +12,10 @@ tip_jar: "Mississippi Rapid Response Coalition"
 notes: ""
 youtube_url: "https://youtu.be/bIdPZtsIf-M"
 image: "/assets/images/title-slides/episode-129.jpg"
+related_episodes:
+  - slug: "episode-129-rerun-982023"
+    date: "September 8, 2023"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Very Early"

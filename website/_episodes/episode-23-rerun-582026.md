@@ -12,6 +12,13 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/M-Y2OyZvQsg"
 image: "/assets/images/title-slides/episode-23-rerun-582026.jpg"
+related_episodes:
+  - slug: "episode-23"
+    date: "August 21, 2020"
+    rerun: false
+  - slug: "episode-23-rerun-11142025"
+    date: "November 14, 2025"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Lullaby of Birdland"

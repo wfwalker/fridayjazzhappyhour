@@ -22,6 +22,20 @@ layout: default
     </div>
   {% endif %}
 
+  {% if page.related_episodes and page.related_episodes.size > 0 %}
+    <div class="related-broadcasts" aria-label="Related broadcasts">
+      {% for rel in page.related_episodes %}
+        <a href="{{ '/episodes/' | relative_url }}{{ rel.slug }}/" class="badge badge--link {% if rel.rerun %}badge--rerun-link{% else %}badge--accent{% endif %}">
+          {% if rel.rerun %}
+            {% if page.rerun %}🔁 Other Rerun: {{ rel.date }} →{% else %}🔁 Rerun: {{ rel.date }} →{% endif %}
+          {% else %}
+            ← Original Broadcast: {{ rel.date }}
+          {% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  {% endif %}
+
   <!-- Top Navigation & Watch Stream Row -->
   <div class="episode-nav-row">
     {% if page.previous %}

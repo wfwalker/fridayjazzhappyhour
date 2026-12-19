@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: ""
 image: "/assets/images/title-slides/episode-185-rerun-1172025.jpg"
+related_episodes:
+  - slug: "episode-185"
+    date: "November 3, 2023"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "It's only a paper moon"

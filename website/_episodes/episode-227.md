@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/828vW7qfZNo"
 image: "/assets/images/title-slides/episode-227.jpg"
+related_episodes:
+  - slug: "episode-227-rerun-8142026"
+    date: "August 14, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Coming Home"

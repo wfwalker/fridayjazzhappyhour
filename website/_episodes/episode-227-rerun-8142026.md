@@ -11,6 +11,10 @@ shirt: ""
 tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/Fp34ox2HtnQ"
+related_episodes:
+  - slug: "episode-227"
+    date: "October 4, 2024"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Coming Home"

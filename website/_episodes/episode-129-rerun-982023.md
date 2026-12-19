@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/zxhyx-uWlJQ"
 image: "/assets/images/title-slides/episode-129-rerun-982023.jpg"
+related_episodes:
+  - slug: "episode-129"
+    date: "September 2, 2022"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "Very Early"

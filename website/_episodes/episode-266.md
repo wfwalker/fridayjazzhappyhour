@@ -12,6 +12,10 @@ tip_jar: ""
 notes: ""
 youtube_url: ""
 image: "/assets/images/title-slides/episode-266.jpg"
+related_episodes:
+  - slug: "episode-266-rerun-7102026"
+    date: "July 10, 2026"
+    rerun: true
 setlist:
   - song_num: "1"
     name: "Au Privave"

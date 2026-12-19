@@ -11,6 +11,10 @@ shirt: ""
 tip_jar: ""
 notes: ""
 youtube_url: "https://youtu.be/6xxqCJ9oIZA"
+related_episodes:
+  - slug: "episode-176"
+    date: "August 18, 2023"
+    rerun: false
 setlist:
   - song_num: "1"
     name: "I Can't Get Started"
