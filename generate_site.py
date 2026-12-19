@@ -64,6 +64,16 @@ def format_offset_time(seconds_str):
             return f"{m:02d}:{s:02d}"
     except ValueError:
         return seconds_str
+
+def build_song_url(episode_url, offset):
+    """Synthesize a timestamped YouTube URL from an episode URL and offset in seconds."""
+    if not episode_url or not offset:
+        return ""
+    base_url = episode_url.strip().rstrip("?&")
+    if not base_url:
+        return ""
+    sep = "&" if "?" in base_url else "?"
+    return f"{base_url}{sep}t={offset.strip()}"
 # Data Loading Functions
 def read_hall_of_fame(path):
     """Read the Hall of Fame CSV and map slugified titles to metadata."""
@@ -129,7 +139,7 @@ def read_episodes_metadata(path):
                 continue
             date = row[date_idx].strip()
             epi = row[epi_idx].strip()
-            url = row[url_idx].strip()
+            url = row[url_idx].strip().rstrip("?&")
             tip_jar = row[tip_jar_idx].strip() if len(row) > tip_jar_idx else ""
             theme = row[theme_idx].strip() if len(row) > theme_idx else ""
             shirt = row[shirt_idx].strip() if len(row) > shirt_idx else ""
@@ -148,8 +158,14 @@ def read_episodes_metadata(path):
     print(f"Loaded metadata for {len(metadata)} episode entries.")
     return metadata
 
-def read_songs_metadata(path):
+def read_songs_metadata(path, episodes_metadata=None):
     """Parses Songs.csv once and extracts counts, date maps, episode groups, and song metadata."""
+    episodes_metadata = episodes_metadata or {}
+    episode_url_by_num = {}
+    for (m_epi, _m_date), m_info in episodes_metadata.items():
+        if m_epi and m_info.get("url") and m_epi not in episode_url_by_num:
+            episode_url_by_num[m_epi] = m_info["url"]
+
     songs_data = {}
     song_counts = {}
     epi_dates_map = {}
@@ -163,7 +179,6 @@ def read_songs_metadata(path):
         date_idx = header.index('date') if 'date' in header else 0
         epi_idx = header.index('epi #') if 'epi #' in header else 1
         song_num_idx = header.index('song #') if 'song #' in header else 2
-        url_idx = header.index('url') if 'url' in header else 4
         name_idx = header.index('name') if 'name' in header else 6
         tempo_idx = header.index('tempo') if 'tempo' in header else 9
         composer_idx = header.index('composer') if 'composer' in header else 10
@@ -212,12 +227,18 @@ def read_songs_metadata(path):
             date = row[date_idx].strip()
             epi = row[epi_idx].strip()
             song_num = row[song_num_idx].strip()
-            url = row[url_idx].strip()
             tempo = row[tempo_idx].strip()
             composer = row[composer_idx].strip()
             style = row[style_idx].strip()
             notes = row[notes_idx].strip()
             offset = row[offset_idx].strip()
+
+            # Synthesize song URL from Episodes.csv show URL + ?t=<offset>
+            effective_date = date or canonical_dates.get(epi, "")
+            norm_date = normalize_date_str(effective_date)
+            ep_meta = episodes_metadata.get((epi, norm_date)) or episodes_metadata.get(("", norm_date)) or {}
+            ep_url = ep_meta.get("url") or episode_url_by_num.get(epi, "")
+            url = build_song_url(ep_url, offset)
             
             # Populate songs aggregate
             if slug not in songs_data:
@@ -636,8 +657,8 @@ def main():
     metadata = read_episodes_metadata(episodes_csv_path)
     hof = read_hall_of_fame(hof_csv_path)
     
-    # 2. Parse Songs CSV once
-    song_counts, songs_data, episodes_data, rerun_keys, canonical_dates = read_songs_metadata(songs_csv_path)
+    # 2. Parse Songs CSV once (synthesizing song URLs from Episodes metadata + offset)
+    song_counts, songs_data, episodes_data, rerun_keys, canonical_dates = read_songs_metadata(songs_csv_path, metadata)
     
     # 3. Generate Song pages and data feeds
     generate_songs_and_data_feeds(songs_data, hof, rerun_keys, canonical_dates, songs_output_dir)
