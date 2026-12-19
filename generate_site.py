@@ -504,7 +504,14 @@ def generate_songs_and_data_feeds(songs_data, hof, rerun_keys, canonical_dates, 
     print(f"Generated {multi_play_count} individual Hall of Fame song pages.")
     print(f"Consolidated {len(one_offs_performances)} performances of {len(one_offs_meta)} unique non-rotation songs into website/_data/one_offs_performances.yml and website/_data/one_offs.yml.")
 
-def write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, metadata, hof_data, out_dir):
+def get_episode_slug(epi, date, is_rerun):
+    if epi:
+        if is_rerun:
+            return f"episode-{slugify(epi)}-rerun-{slugify(date)}"
+        return f"episode-{slugify(epi)}"
+    return f"show-{slugify(date)}"
+
+def write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, metadata, hof_data, out_dir, related_episodes=None):
     setlist = data["setlist"]
     
     # Sort setlist by Song #
@@ -543,15 +550,13 @@ def write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, meta
     
     # Generate slug and title with long date formatting
     long_date = format_long_date(date)
+    slug = get_episode_slug(epi, date, is_rerun)
     if epi:
         if is_rerun:
-            slug = f"episode-{slugify(epi)}-rerun-{slugify(date)}"
             title = f"Episode {epi} ({long_date}) (Rerun)"
         else:
-            slug = f"episode-{slugify(epi)}"
             title = f"Episode {epi} ({long_date})"
     else:
-        slug = f"show-{slugify(date)}"
         title = f"Show ({long_date})"
         
     # Check if title slide image exists
@@ -569,6 +574,15 @@ def write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, meta
     tip_jar_escaped = tip_jar.replace('"', '\\"')
     notes_escaped = notes.replace('"', '\\"')
     image_fm = f'\nimage: "{image_url}"' if image_url else ""
+
+    related_fm = ""
+    if related_episodes:
+        related_fm += "\nrelated_episodes:"
+        for rel in related_episodes:
+            rel_date_esc = rel["long_date"].replace('"', '\\"')
+            related_fm += f"\n  - slug: \"{rel['slug']}\""
+            related_fm += f"\n    date: \"{rel_date_esc}\""
+            related_fm += f"\n    rerun: {str(rel['rerun']).lower()}"
     
     # Build YAML setlist front-matter
     setlist_fm = ""
@@ -612,7 +626,7 @@ theme: "{theme_escaped}"
 shirt: "{shirt_escaped}"
 tip_jar: "{tip_jar_escaped}"
 notes: "{notes_escaped}"
-youtube_url: "{yt_url}"{image_fm}{setlist_fm}
+youtube_url: "{yt_url}"{image_fm}{related_fm}{setlist_fm}
 ---
 """
     file_path = os.path.join(out_dir, f"{slug}.md")
@@ -644,8 +658,27 @@ def generate_episode_pages(episodes_data, rerun_keys, canonical_dates, metadata,
                     if title:
                         hof_data[slugify(title)] = style
                         
+    # Group broadcasts by episode number so originals and reruns cross-link to each other
+    episode_groups = {}
+    for (epi, date) in episodes_data.keys():
+        if not epi:
+            continue
+        is_rerun = (epi, date) in rerun_keys
+        episode_groups.setdefault(epi, []).append({
+            "date": date,
+            "long_date": format_long_date(date),
+            "slug": get_episode_slug(epi, date, is_rerun),
+            "rerun": is_rerun,
+        })
+    for epi in episode_groups:
+        episode_groups[epi].sort(key=lambda x: parse_date_key(x["date"]))
+
     for (epi, date), data in episodes_data.items():
-        write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, metadata, hof_data, out_dir)
+        is_rerun = (epi, date) in rerun_keys
+        cur_slug = get_episode_slug(epi, date, is_rerun)
+        group = episode_groups.get(epi, [])
+        related = [entry for entry in group if entry["slug"] != cur_slug] if len(group) > 1 else []
+        write_single_episode_page(epi, date, data, rerun_keys, canonical_dates, metadata, hof_data, out_dir, related_episodes=related)
             
     print(f"Generated {len(episodes_data)} episode files.")
 
