@@ -1,19 +1,23 @@
 ---
 layout: episode
-title: "Episode 199b (October 3, 2025)"
-episode_number: "199b"
-date_string: "10/3/2025"
-date: 2025-10-03
+title: "Episode 199B (February 23, 2024)"
+episode_number: "199B"
+date_string: "2/23/2024"
+date: 2024-02-23
 song_count: 8
 rerun: false
 theme: ""
 shirt: ""
 tip_jar: ""
-notes: ""
-youtube_url: ""
+notes: "clips show"
+youtube_url: "https://youtu.be/I-zjKwi7Xqk"
 image: "/assets/images/title-slides/episode-199b.jpg"
+related_episodes:
+  - slug: "episode-199b-rerun-1032025"
+    date: "October 3, 2025"
+    rerun: true
 setlist:
-  - song_num: "2"
+  - song_num: "1"
     name: "Montara"
     slug: "montara"
     url: ""
@@ -22,7 +26,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "3"
+  - song_num: "2"
     name: "Softly as in a morning sunrise"
     slug: "softly-as-in-a-morning-sunrise"
     url: ""
@@ -31,7 +35,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "4"
+  - song_num: "3"
     name: "Burbling"
     slug: "burbling"
     url: ""
@@ -40,7 +44,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "5"
+  - song_num: "4"
     name: "Coming Home"
     slug: "coming-home"
     url: ""
@@ -49,7 +53,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "6"
+  - song_num: "5"
     name: "Canto de Osshana"
     slug: "canto-de-osshana"
     url: ""
@@ -58,7 +62,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "7"
+  - song_num: "6"
     name: "Blades"
     slug: "blades"
     url: ""
@@ -67,7 +71,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "8"
+  - song_num: "7"
     name: "Root Down (and Get it)"
     slug: "root-down-and-get-it"
     url: ""
@@ -76,7 +80,7 @@ setlist:
     composer: ""
     notes: ""
     hof: true
-  - song_num: "9"
+  - song_num: "8"
     name: "How Deep is the Ocean"
     slug: "how-deep-is-the-ocean"
     url: ""

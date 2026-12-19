@@ -65,11 +65,11 @@ performances:
     rerun: false
   - date: "10/3/2025"
     url: ""
-    episode: "199b"
-    episode_slug: "episode-199b"
+    episode: "199B"
+    episode_slug: "episode-199b-rerun-1032025"
     tempo: ""
     notes: ""
-    rerun: false
+    rerun: true
   - date: "4/24/2026"
     url: ""
     episode: "296"
