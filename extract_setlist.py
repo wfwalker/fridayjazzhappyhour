@@ -1,14 +1,19 @@
 import argparse
 import csv
+import datetime
 import difflib
 import gzip
 import json
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+TITLE_SLIDES_DIR = SCRIPT_DIR / "website" / "assets" / "images" / "title-slides"
+PACIFIC_TZ = ZoneInfo("America/Los_Angeles")
 DEFAULT_ALS_PATH = (
     "/Users/walker/Documents/AbletonLive/FJHH-HallOfFame Project/"
     "FJHH-HallOfFame-ASCEND26.als"
@@ -39,6 +44,50 @@ def clean_tempo(tempo_str):
         return str(int(val)) if val.is_integer() else f"{val:.1f}"
     except ValueError:
         return tempo_str
+
+
+def most_recent_friday(today=None):
+    """Return the most recent Friday (including today if Friday) in Pacific Time."""
+    if today is None:
+        today = datetime.datetime.now(PACIFIC_TZ).date()
+    days_since_friday = (today.weekday() - 4) % 7
+    return today - datetime.timedelta(days=days_since_friday)
+
+
+def format_sheet_date(date_obj):
+    """Format a date as M/D/YYYY (matching FJHH songs - Songs.csv)."""
+    return f"{date_obj.month}/{date_obj.day}/{date_obj.year}"
+
+
+def parse_date_arg(value):
+    """Parse YYYY-MM-DD or M/D/YYYY into a datetime.date."""
+    value = value.strip()
+    for fmt in ("%Y-%m-%d", "%m/%d/%Y"):
+        try:
+            return datetime.datetime.strptime(value, fmt).date()
+        except ValueError:
+            continue
+    raise ValueError(f"Invalid date '{value}'. Expected YYYY-MM-DD or M/D/YYYY.")
+
+
+def detect_highest_slide(slides_dir=TITLE_SLIDES_DIR):
+    """Return the highest episode number found in website/assets/images/title-slides."""
+    if not slides_dir.is_dir():
+        return None
+    highest = None
+    pattern = re.compile(r"^episode-(\d+)\.(?:jpe?g|png)$", re.IGNORECASE)
+    for entry in slides_dir.iterdir():
+        match = pattern.match(entry.name)
+        if match:
+            num = int(match.group(1))
+            if highest is None or num > highest:
+                highest = num
+    return highest
+
+
+def copy_to_clipboard(text):
+    """Copy text to the macOS clipboard via pbcopy, preserving literal tabs."""
+    subprocess.run(["pbcopy"], input=text.encode("utf-8"), check=True)
 
 
 def normalize_title(name, strip_leading_article=False):
@@ -318,6 +367,21 @@ def main():
         help=f"Substring of Max for Live device filename (default: {DEFAULT_DEVICE_MATCH}).",
     )
     parser.add_argument(
+        "--show",
+        "--episode",
+        dest="show",
+        help="Episode number for spreadsheet output (defaults to highest episode-*.jpg in title-slides).",
+    )
+    parser.add_argument(
+        "--date",
+        help="Show date in YYYY-MM-DD or M/D/YYYY format (defaults to most recent Friday).",
+    )
+    parser.add_argument(
+        "--copy",
+        action="store_true",
+        help="Copy the tab-separated rows directly to the macOS clipboard (preserves true tabs for Google Sheets).",
+    )
+    parser.add_argument(
         "--include-utility",
         action="store_true",
         help="Include utility scenes such as 'solo piano' in the numbered setlist.",
@@ -329,6 +393,22 @@ def main():
     )
 
     args = parser.parse_args()
+
+    if args.date:
+        try:
+            show_date = parse_date_arg(args.date)
+        except ValueError as exc:
+            parser.error(str(exc))
+    else:
+        show_date = most_recent_friday()
+    sheet_date = format_sheet_date(show_date)
+
+    if args.show is not None:
+        episode_num = str(args.show).strip()
+    else:
+        detected = detect_highest_slide()
+        episode_num = str(detected) if detected is not None else ""
+
     hof_entries = load_hall_of_fame(args.hof_csv)
     if not hof_entries:
         print(f"Warning: Could not load Hall of Fame CSV from {args.hof_csv}", file=sys.stderr)
@@ -371,9 +451,23 @@ def main():
             else:
                 print(f"  {i}. {entry['name']}{tempo_str}  [No Hall of Fame match]")
 
-        print("\nPlain titles (ready to paste into Google Sheets):")
-        for entry in songs:
-            print(entry["hof"]["title"] if entry["hof"] else entry["name"])
+        tsv_lines = []
+        for i, entry in enumerate(songs, 1):
+            title = entry["hof"]["title"] if entry["hof"] else entry["name"]
+            # Columns: Date, Episode #, Setlist #, unused1, unused2, unused3, Songname
+            tsv_lines.append(f"{sheet_date}\t{episode_num}\t{i}\t\t\t\t{title}")
+        tsv_block = "\n".join(tsv_lines)
+
+        print("\nSpreadsheet TSV (Date, Episode #, Setlist #, unused1, unused2, unused3, Songname):")
+        print(tsv_block)
+        if args.copy:
+            try:
+                copy_to_clipboard(tsv_block + "\n")
+                print("\nCopied tab-separated rows to clipboard — press Cmd+V in Google Sheets.")
+            except Exception as exc:
+                print(f"\nWarning: Could not copy to clipboard: {exc}", file=sys.stderr)
+        else:
+            print("\nTip: Run with --copy to put true tabs straight on your clipboard (Terminal mouse-copy converts tabs to spaces).")
 
     if utility:
         print("\nOther mapped utility slots:")
