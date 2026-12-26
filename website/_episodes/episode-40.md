@@ -45,10 +45,10 @@ setlist:
     slug: "let-it-snow"
     url: "https://youtu.be/yhWB3cwCzOI?t=1280"
     time: "21:20"
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "5"
     name: "O Come, O Come Emmanuel"
     slug: "o-come-o-come-emmanuel"
@@ -81,8 +81,8 @@ setlist:
     slug: "some-children-see-him"
     url: "https://youtu.be/yhWB3cwCzOI?t=3095"
     time: "51:35"
-    style: ""
+    style: "Christmas"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
 ---

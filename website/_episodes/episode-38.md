@@ -54,10 +54,10 @@ setlist:
     slug: "little-birdie"
     url: "https://youtu.be/8ALGHR-ErS0?t=1960"
     time: "32:40"
-    style: ""
+    style: "Funk"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "6"
     name: "Gentle Rain"
     slug: "gentle-rain"

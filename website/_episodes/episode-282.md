@@ -18,10 +18,10 @@ setlist:
     slug: "skating"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "2"
     name: "Night in Tunisia"
     slug: "night-in-tunisia"
@@ -81,8 +81,8 @@ setlist:
     slug: "some-children-see-him"
     url: ""
     time: ""
-    style: ""
+    style: "Christmas"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
 ---

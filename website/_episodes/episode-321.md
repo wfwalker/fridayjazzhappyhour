@@ -45,10 +45,10 @@ setlist:
     slug: "let-it-snow"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "5"
     name: "O Come O Come Emmanuel"
     slug: "o-come-o-come-emmanuel"

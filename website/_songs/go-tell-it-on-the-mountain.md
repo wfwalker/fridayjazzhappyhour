@@ -3,7 +3,7 @@ layout: song
 title: "Go Tell it on the Mountain"
 composer: "Traditional"
 style: "Christmas"
-play_count: 5
+play_count: 6
 hall_of_fame: true
 ready_rating: 3
 performances:
@@ -39,6 +39,13 @@ performances:
     url: ""
     episode: "283"
     episode_slug: "episode-283"
+    tempo: ""
+    notes: ""
+    rerun: false
+  - date: "12/25/2026"
+    url: ""
+    episode: "323"
+    episode_slug: "episode-323"
     tempo: ""
     notes: ""
     rerun: false

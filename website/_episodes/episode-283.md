@@ -18,10 +18,10 @@ setlist:
     slug: "let-it-snow"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "2"
     name: "Our Spanish Love Song"
     slug: "our-spanish-love-song"

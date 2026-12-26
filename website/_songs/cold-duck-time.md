@@ -3,7 +3,7 @@ layout: song
 title: "Cold Duck Time"
 composer: "Eddie Harris"
 style: "Funk"
-play_count: 16
+play_count: 17
 hall_of_fame: true
 ready_rating: 4
 performances:
@@ -119,4 +119,11 @@ performances:
     tempo: ""
     notes: ""
     rerun: true
+  - date: "12/25/2026"
+    url: ""
+    episode: "323"
+    episode_slug: "episode-323"
+    tempo: ""
+    notes: ""
+    rerun: false
 ---

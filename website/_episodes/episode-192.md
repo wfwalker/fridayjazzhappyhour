@@ -63,10 +63,10 @@ setlist:
     slug: "skating"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "7"
     name: "O Come O Come Emmanuel"
     slug: "o-come-o-come-emmanuel"

@@ -36,10 +36,10 @@ setlist:
     slug: "santa-claus-is-coming-to-town"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "4"
     name: "God Bless the Child"
     slug: "god-bless-the-child"

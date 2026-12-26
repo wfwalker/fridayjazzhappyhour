@@ -18,10 +18,10 @@ setlist:
     slug: "skating"
     url: ""
     time: ""
-    style: ""
+    style: "Swing"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "2"
     name: "Christmastime is Here"
     slug: "christmastime-is-here"

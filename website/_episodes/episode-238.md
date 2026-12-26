@@ -81,8 +81,8 @@ setlist:
     slug: "some-children-see-him"
     url: ""
     time: ""
-    style: ""
+    style: "Christmas"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
 ---

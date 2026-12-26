@@ -72,10 +72,10 @@ setlist:
     slug: "da-licenca"
     url: ""
     time: ""
-    style: ""
+    style: "Samba"
     composer: ""
     notes: ""
-    hof: false
+    hof: true
   - song_num: "8"
     name: "Piano Closer Oct 24"
     slug: "piano-closer-oct-24"
