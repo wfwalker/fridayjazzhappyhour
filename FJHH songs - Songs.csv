@@ -288,7 +288,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/4/2020,38,2,590,,,White Christmas,,,65,,,,,,,TRUE
 12/4/2020,38,3,1055,,,Well You Needn’t,,,90,,,,,,,TRUE
 12/4/2020,38,4,1475,,,These Foolish Things Remind me of You,,,70,,,,4,1,HOF,TRUE
-12/4/2020,38,5,1960,,,Little Birdie,,,90,,,,,,,#N/A
+12/4/2020,38,5,1960,,,Little Birdie,,,90,,,,,,,TRUE
 12/4/2020,38,6,2330,,,Gentle Rain,,,,,,,,,,TRUE
 12/4/2020,38,7,2818,,,Zero-Nineteen,,,151,,,,,,,TRUE
 12/4/2020,38,8,3325,,,I'll be home for Christmas,,,,,,,,,,TRUE
@@ -310,11 +310,11 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/18/2020,40,1,220,,,Christmastime is here,,,80,,,,,,,TRUE
 12/18/2020,40,2,580,,,With or Without you,,,90,,,,,,,TRUE
 12/18/2020,40,3,880,,,Christmas is Coming,,,144,,,,,,,TRUE
-12/18/2020,40,4,1280,,,Let It Snow,,,130,,,,,,,#N/A
+12/18/2020,40,4,1280,,,Let It Snow,,,130,,,,,,,TRUE
 12/18/2020,40,5,1787,,,"O Come, O Come Emmanuel",,,130,,,,,,,#N/A
 12/18/2020,40,6,2178,,,Our love is here to stay,,,,,,,,,,#N/A
 12/18/2020,40,7,2510,,,It Don’t Mean a Thing (If It Ain't Got That Swing),,,92,,,,,,,TRUE
-12/18/2020,40,8,3095,,,Some Children See Him,,,,,,,,,,#N/A
+12/18/2020,40,8,3095,,,Some Children See Him,,,,,,,,,,TRUE
 12/25/2020,41,1,260,,,Have yourself a Merry little Christmas,,,91,,,,,,,TRUE
 12/25/2020,41,2,597,,,White Christmas,,,65,,,,,,,TRUE
 12/25/2020,41,3,1069,,,Christmastime is here,,,80,,,,,,,TRUE
@@ -1549,7 +1549,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/8/2023,190,8,,,,I'll be home for Christmas,,,,,,,,,,TRUE
 12/15/2023,191,1,,,,Have yourself a Merry Little Christmas,,,,,,,,,,TRUE
 12/15/2023,191,2,,,,Night in Tunisia,,,,,,,,,,TRUE
-12/15/2023,191,3,,,,Santa Claus is Coming to town,,,,,,,,,,#N/A
+12/15/2023,191,3,,,,Santa Claus is Coming to town,,,,,,,,,,TRUE
 12/15/2023,191,4,,,,All the things you are,,,,,,,,,,TRUE
 12/15/2023,191,5,1800,,,Eleven Twelve,,,,,,,,,,TRUE
 12/15/2023,191,6,,,,Blue in Green,,,,,,,,,,TRUE
@@ -1560,7 +1560,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/22/2023,192,3,,,,Poinciana,,,,,,,,,,TRUE
 12/22/2023,192,4,,,,Go Tell it on the Mountain,,,,,,,,,,TRUE
 12/22/2023,192,5,,,,God Rest Ye Merry Gentlemen,,,,,,,,,,TRUE
-12/22/2023,192,6,,,,Skating,,,,,,,,,,#N/A
+12/22/2023,192,6,,,,Skating,,,,,,,,,,TRUE
 12/22/2023,192,7,,,,O Come O Come Emmanuel,,,,,,,,,,TRUE
 12/22/2023,192,8,,,,Some Children Him,,,,,,,,,,#N/A
 12/29/2023,193,1,,,,Also Sprach Zarathustra,,,,,,,,,,TRUE
@@ -1959,7 +1959,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 11/22/2024,234,6,,,,Montara,,,,,,,,,,TRUE
 11/22/2024,234,7,,,,Canto de Osshana,,,,,,,,,,TRUE
 11/22/2024,234,8,,,,Lawns,,,,,,,,,,TRUE
-11/29/2024,235,1,,,,Skating,,,,,,,,,,#N/A
+11/29/2024,235,1,,,,Skating,,,,,,,,,,TRUE
 11/29/2024,235,2,,,,Christmastime is Here,,,,,,,,,,TRUE
 11/29/2024,235,3,,,,Christmas is Coming,,,,,,,,,,TRUE
 11/29/2024,235,4,,,,Mo Better Blues,,,,,,,,,,TRUE
@@ -1977,7 +1977,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/6/2024,236,8,,,,closer white christmas,,,,,,,,,,#N/A
 12/13/2024,237,1,,,,O Christmas Tree,,,,,,,,,,TRUE
 12/13/2024,237,2,,,,O Come O Come Emmanuel,,,,,,,,,,TRUE
-12/13/2024,237,3,,,,Santa Claus is Coming to Town,,,,,,,,,,#N/A
+12/13/2024,237,3,,,,Santa Claus is Coming to Town,,,,,,,,,,TRUE
 12/13/2024,237,4,,,,God Bless the Child,,,,,,,,,,TRUE
 12/13/2024,237,5,,,,I Can't get started,,,,,,,,,,TRUE
 12/13/2024,237,6,,,,Morning,,,,,,,,,,TRUE
@@ -1990,7 +1990,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/20/2024,238,5,,,,I'll be home for Christmas,,,,,,,,,,TRUE
 12/20/2024,238,6,,,,Alice in Wonderland,,,,,,,,,,TRUE
 12/20/2024,238,7,,,,Some other Funk,,,,,,,,,,TRUE
-12/20/2024,238,8,,,,Some Children see him,,,,,,,,,,#N/A
+12/20/2024,238,8,,,,Some Children see him,,,,,,,,,,TRUE
 12/27/2024,239,1,,,,A Child is Born,,,,,,,,,,TRUE
 12/27/2024,239,2,,,,I Mean You,,,,,,,,,,TRUE
 12/27/2024,239,3,,,,Eu Quero E Sossego,,,,,,,,,,TRUE
@@ -2407,15 +2407,15 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/12/2025,281,6,,,,The Holly and the Ivy,,,,,,,,,,TRUE
 12/12/2025,281,7,,,,Amphibious,,,,,,,,,,TRUE
 12/12/2025,281,8,,,,Euro Closer Euclid,,,,,,,,,,#N/A
-12/19/2025,282,1,,,,Skating,,,,,,,,,,#N/A
+12/19/2025,282,1,,,,Skating,,,,,,,,,,TRUE
 12/19/2025,282,2,,,,Night in Tunisia,,,,,,,,,,TRUE
 12/19/2025,282,3,,,,Desde,,,,,,,,,,TRUE
 12/19/2025,282,4,,,,Eleven Twelve,,,,,,,,,,TRUE
 12/19/2025,282,5,,,,So Nice,,,,,,,,,,TRUE
 12/19/2025,282,6,,,,O Come O Come Emmanuel,,,,,,,,,,TRUE
 12/19/2025,282,7,,,,Christmas is Coming,,,,,,,,,,TRUE
-12/19/2025,282,8,,,,Some Children See Him,,,,,,,,,,#N/A
-12/26/2025,283,1,,,,Let it Snow,,,,,,,,,,#N/A
+12/19/2025,282,8,,,,Some Children See Him,,,,,,,,,,TRUE
+12/26/2025,283,1,,,,Let it Snow,,,,,,,,,,TRUE
 12/26/2025,283,2,,,,Our Spanish Love Song,,,,,,,,,,TRUE
 12/26/2025,283,3,,,,Them Funky Changes,,,,,,,,,,TRUE
 12/26/2025,283,4,,,,Once I Loved,,,,,,,,,,TRUE
@@ -2752,7 +2752,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 10/23/2026,315,4,,,,They Can't Take That Away from Me,,,,,,,,,,TRUE
 10/23/2026,315,5,,,,Nightingale Sang in Berkeley Square,,,,,,,,,,TRUE
 10/23/2026,315,6,,,,Our Spanish Love Song,,,,,,,,,,TRUE
-10/23/2026,315,7,,,,Da Licenca,,,,,,,,,,#N/A
+10/23/2026,315,7,,,,Da Licenca,,,,,,,,,,TRUE
 10/23/2026,315,8,,,,Piano Closer Oct 24,,,,,,,,,,#N/A
 10/30/2026,316,1,,,,Axel F,,,,,,,,,,TRUE
 10/30/2026,316,2,,,,Poinciana,,,,,,,,,,TRUE
@@ -2807,7 +2807,7 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/11/2026,321,1,,,,Bossa Antigua,,,,,,,,,,TRUE
 12/11/2026,321,2,,,,Look of Love,,,,,,,,,,TRUE
 12/11/2026,321,3,,,,Moanin,,,,,,,,,,TRUE
-12/11/2026,321,4,,,,Let It Snow,,,,,,,,,,#N/A
+12/11/2026,321,4,,,,Let It Snow,,,,,,,,,,TRUE
 12/11/2026,321,5,,,,O Come O Come Emmanuel,,,,,,,,,,TRUE
 12/11/2026,321,6,,,,Christmastime is here,,,,,,,,,,TRUE
 12/11/2026,321,7,,,,Sing Sing Sing,,,,,,,,,,TRUE
@@ -2820,3 +2820,10 @@ Date,Epi #,Song #,offset,URL,Count,Name,Most Recent date,Year,Tempo,Composer,Sty
 12/18/2026,322,6,,,,O Christmas Tree,,,,,,,,,,TRUE
 12/18/2026,322,7,,,,Cissy Strut,,,,,,,,,,TRUE
 12/18/2026,322,8,,,,God Rest Ye Merry Gentlemen,,,,,,,,,,TRUE
+12/25/2026,323,1,,,,Skating,,,,,,,,,,TRUE
+12/25/2026,323,2,,,,Montara,,,,,,,,,,TRUE
+12/25/2026,323,3,,,,What Child is this?,,,,,,,,,,#N/A
+12/25/2026,323,4,,,,Santa Claus is Coming to Town,,,,,,,,,,TRUE
+12/25/2026,323,5,,,,Cold Duck Time,,,,,,,,,,TRUE
+12/25/2026,323,6,,,,Go Tell it on the Mountain,,,,,,,,,,TRUE
+12/25/2026,323,7,,,,Holding Space,,,,,,,,,,#N/A
