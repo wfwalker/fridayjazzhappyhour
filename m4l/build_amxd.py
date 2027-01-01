@@ -73,7 +73,7 @@ class PatchBuilder:
             }
         )
 
-    def comment(self, text, patch_rect, pres_rect=None, fontsize=11.0, bold=False, textcolor=None, varname=None):
+    def comment(self, text, patch_rect, pres_rect=None, fontsize=11.0, bold=False, textcolor=None, varname=None, extra=None):
         box = {
             "maxclass": "comment",
             "text": text,
@@ -89,6 +89,8 @@ class PatchBuilder:
             box["presentation_rect"] = pres_rect
         if varname:
             box["varname"] = varname
+        if extra:
+            box.update(extra)
         return self.add_box(box)
 
     def panel(self, patch_rect, pres_rect, bgcolor, bordercolor=None, rounded=8):
@@ -322,6 +324,21 @@ def build_floating_window_patcher():
         row = i % 8
         px = 338 + col * 218
         py = 110 + row * 37
+        # Flush-right status icon overlay (▶ playing / ⏳ queued); added BEFORE button because Max draws boxes front-to-back
+        pb.comment(
+            "",
+            [572 + col * 140, 185 + row * 32, 22, 20],
+            pres_rect=[px + 178, py + 5, 24, 20],
+            fontsize=12.0,
+            bold=True,
+            textcolor=[0.98, 0.99, 1.0, 1.0],
+            varname=f"sec_ico_{i}",
+            extra={
+                "ignoreclick": 1,
+                "textjustification": 2,
+                "bgcolor": [0.0, 0.0, 0.0, 0.0],
+            },
+        )
         sbtn_id = pb.textbutton(
             f"sec_btn_{i}",
             "—",
@@ -406,27 +423,37 @@ def build_main_patcher():
     pb.connect(thisdev, 0, ready_msg, 0)
     pb.connect(ready_msg, 0, cmd_send, 0)
 
-    # 4. Persistent setlist storage inside the .als file (blob parameter_type=3, invisible)
-    pb.newobj(
+    # 4. Persistent setlist storage inside the .als file (official M4L.api.SaveString pattern:
+    #    pattr with saved_object_attributes.parameter_enable=1, parameter_type=3 Blob,
+    #    parameter_invisible=1 Stored Only, registered in patcher["parameters"])
+    state_store_id = pb.newobj(
         "pattr saved_slots",
         [200, 172, 110, 21],
         numinlets=1,
         numoutlets=3,
         outlettype=["", "", ""],
-        varname="state_store",
+        varname="saved_slots",
         extra={
-            "parameter_enable": 1,
-            "restore_preserve_data": 1,
+            "restore": [""],
+            "saved_object_attributes": {
+                "parameter_enable": 1,
+            },
             "saved_attribute_attributes": {
                 "valueof": {
                     "parameter_longname": "saved_slots",
                     "parameter_shortname": "saved_slots",
                     "parameter_type": 3,
                     "parameter_invisible": 1,
+                    "parameter_initial_enable": 0,
+                    "parameter_linknames": 1,
+                    "parameter_order": 0,
                 }
             },
         },
     )
+    restore_prep = pb.newobj("prepend restore_slots", [200, 200, 120, 21], numinlets=1, numoutlets=1, outlettype=[""])
+    pb.connect(state_store_id, 0, restore_prep, 0)
+    pb.connect(restore_prep, 0, cmd_send, 0)
 
     # 4b. live.banks object for Push 2 Device Mode (encoders + pressable top-row buttons)
     push_banks = pb.newobj(
@@ -647,6 +674,7 @@ def build_main_patcher():
 
     # Static parameter registry & Push 2 parameterbanks (loaded natively before JS runs)
     parameters_block = {
+        state_store_id: ["saved_slots", "saved_slots", 0],
         song_menu: ["song_menu", "Song", 0],
         sec_menu: ["sec_menu", "Section", 0],
         fire_btn: ["fire_sec_btn", "Fire Sec", 0],

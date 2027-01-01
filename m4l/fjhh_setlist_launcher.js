@@ -27,6 +27,7 @@ var songsByUpper = {};
 
 // The 8 chosen songs for tonight's set (stores song names, "" if unassigned)
 var slotSongNames = ["", "", "", "", "", "", "", ""];
+var lastPersistedStr = "";
 
 var activeSlot = 0;       // 0..7
 var activeSong = null;    // reference into allSongs
@@ -470,21 +471,97 @@ function pulse_btn(varname) {
     }
 }
 
+function getStateStore() {
+    return getObj("saved_slots", false) || getObj("state_store", false);
+}
+
+function encodeSlotsString(slots) {
+    var parts = [];
+    for (var i = 0; i < NUM_SLOTS; i++) {
+        parts.push(encodeURIComponent(slots[i] ? String(slots[i]) : ""));
+    }
+    return "v1|" + parts.join("|");
+}
+
+function decodeSlotsString(raw) {
+    if (raw === null || raw === undefined) return null;
+    var str = "";
+    if (typeof raw === "string") {
+        str = raw;
+    } else if (raw.length !== undefined) {
+        str = Array.prototype.slice.call(raw).join(" ");
+    } else {
+        str = String(raw);
+    }
+    str = str.replace(/^text\s+/, "").replace(/^\s+|\s+$/g, "");
+    if (!str || str === "0" || str === "0." || str === "0.0") return null;
+
+    if (str.indexOf("v1|") === 0) {
+        var parts = str.substring(3).split("|");
+        var out = [];
+        for (var i = 0; i < NUM_SLOTS; i++) {
+            var token = (i < parts.length) ? parts[i] : "";
+            try {
+                out.push(token ? decodeURIComponent(token) : "");
+            } catch (e) {
+                out.push(token);
+            }
+        }
+        return out;
+    }
+
+    // Backwards compatibility for JSON array format
+    try {
+        var parsed = JSON.parse(str);
+        if (parsed && parsed.length) {
+            var arr = [];
+            for (var j = 0; j < NUM_SLOTS; j++) {
+                arr.push(parsed[j] ? String(parsed[j]) : "");
+            }
+            return arr;
+        }
+    } catch (e2) {}
+    return null;
+}
+
+function applyRestoredSlots(decoded, refreshUI) {
+    if (!decoded) return false;
+    var changed = false;
+    for (var i = 0; i < NUM_SLOTS; i++) {
+        if (slotSongNames[i] !== decoded[i]) {
+            slotSongNames[i] = decoded[i];
+            changed = true;
+        }
+    }
+    lastPersistedStr = encodeSlotsString(slotSongNames);
+    if (refreshUI && allSongs.length > 0) {
+        populateSlotMenus();
+        updateDeviceSongMenu();
+        refreshActiveSongFromSlot(false);
+        updateStatusLabel("Restored saved setlist (" + allSongs.length + " songs in set)");
+    }
+    return changed;
+}
+
+function restore_slots() {
+    // Called automatically when Ableton restores pattr saved_slots from the .als file
+    var args = arrayfromargs(arguments);
+    var joined = args.join(" ");
+    if (!joined || joined === lastPersistedStr) return;
+    var decoded = decodeSlotsString(joined);
+    if (decoded) {
+        applyRestoredSlots(decoded, true);
+    }
+}
+
 function loadSavedSlots() {
-    var store = getObj("state_store", false);
+    var store = getStateStore();
     if (!store) return;
     try {
         var raw = store.getvalueof();
-        if (raw && raw.length > 0) {
-            var str = (typeof raw === "string") ? raw : String(raw);
-            // Strip Max "text " prefix if present
-            str = str.replace(/^text\s+/, "");
-            var parsed = JSON.parse(str);
-            if (parsed && parsed.length) {
-                for (var i = 0; i < NUM_SLOTS; i++) {
-                    slotSongNames[i] = parsed[i] ? String(parsed[i]) : "";
-                }
-            }
+        var decoded = decodeSlotsString(raw);
+        if (decoded) {
+            applyRestoredSlots(decoded, false);
         }
     } catch (e) {
         // Ignore empty or uninitialized state
@@ -492,10 +569,11 @@ function loadSavedSlots() {
 }
 
 function persistSlots() {
-    var store = getObj("state_store", false);
+    var store = getStateStore();
     if (!store) return;
     try {
-        var serialized = JSON.stringify(slotSongNames);
+        var serialized = encodeSlotsString(slotSongNames);
+        lastPersistedStr = serialized;
         store.message(serialized);
     } catch (e) {
         post("FJHH SetlistLauncher: could not persist slots: " + e + "\n");
@@ -934,25 +1012,30 @@ function updateWindowUI() {
     var sceneCount = activeSong ? activeSong.scenes.length : 0;
     for (var i = 0; i < NUM_SECTIONS; i++) {
         var sbtn = getObj("sec_btn_" + i, true);
+        var sico = getObj("sec_ico_" + i, true);
         if (!sbtn) continue;
         if (i < sceneCount) {
             var sc = activeSong.scenes[i];
             var isActive = (i === activeSecIdx);
             var isQueued = (i === queuedSecIdx && !isActive);
             var tag = (i === 0) ? "HDR: " : (i + ". ");
-            var prefix = isActive ? "▶ " : (isQueued ? "⏳ " : "");
-            var label = prefix + tag + shortLabel(sc.name, (isActive || isQueued) ? 24 : 26);
+            var iconStr = isActive ? "▶" : (isQueued ? "⏳" : "");
+            var label = tag + shortLabel(sc.name, 21);
             var baseRgb = getSectionBaseRgb(sc, i === 0);
             var bgCol = shadeButtonRgba(baseRgb, isActive);
             var txtCol = contrastTextColor(bgCol);
 
-            sbtn.message("text", label);
-            sbtn.message("texton", label);
+            sbtn.message("text", sico ? label : (label + (iconStr ? ("  " + iconStr) : "")));
+            sbtn.message("texton", sico ? label : (label + (iconStr ? ("  " + iconStr) : "")));
             sbtn.message("bgcolor", bgCol);
             sbtn.message("bgoncolor", bgCol);
             sbtn.message("textcolor", txtCol);
             sbtn.message("textoncolor", txtCol);
             sbtn.message("textovercolor", txtCol);
+            if (sico) {
+                sico.message("set", iconStr);
+                sico.message("textcolor", txtCol);
+            }
         } else {
             sbtn.message("text", "—");
             sbtn.message("texton", "—");
@@ -961,6 +1044,9 @@ function updateWindowUI() {
             sbtn.message("textcolor", COL_TXT_DIM);
             sbtn.message("textoncolor", COL_TXT_DIM);
             sbtn.message("textovercolor", COL_TXT_DIM);
+            if (sico) {
+                sico.message("set", "");
+            }
         }
     }
 }
