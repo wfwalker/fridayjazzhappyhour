@@ -32,14 +32,17 @@ var lastPersistedStr = "";
 var activeSlot = 0;       // 0..7
 var activeSong = null;    // reference into allSongs
 var activeSecIdx = -1;    // 0..15 within activeSong.scenes (-1 when stopped)
+var selectedSecIdx = -1;  // 0..15 matching live_set view selected_scene (-1 if outside active song)
 var queuedSecIdx = -1;    // 0..15 if a scene is currently quantized/triggered waiting to launch
 var activeSecPlaying = false; // true once Live confirms a track is playing activeSecIdx
 var initialized = false;
 var suppressMenuEvents = false;
 
-// LiveAPI observers for tracking Follow Actions, transport stop & manual launches in Live
+// LiveAPI observers for tracking Follow Actions, transport stop, selected scene & manual launches
 var transportObserver = null;
+var selectedSceneObserver = null;
 var isTransportPlaying = false;
+var lastSelectedSceneId = "";
 var trackObservers = [];
 var trackLastSlot = [];
 var sceneObservers = [];
@@ -54,6 +57,8 @@ var COL_BG_EMPTY = [0.13, 0.14, 0.17, 1.0];
 var COL_TXT_LIGHT = [0.98, 0.99, 1.0, 1.0];
 var COL_TXT_DARK = [0.06, 0.07, 0.09, 1.0];
 var COL_TXT_DIM = [0.45, 0.48, 0.54, 1.0];
+var COL_RING_ON = [1.0, 1.0, 1.0, 1.0];
+var COL_RING_OFF = [0.0, 0.0, 0.0, 0.0];
 
 // Fallback RGBs (matching Bill's Ableton scheme) if a scene has no Ableton color set
 var FALLBACK_RGB_YELLOW = [0.92, 0.80, 0.16]; // Intro / Vamp / Pickup
@@ -704,11 +709,55 @@ function clearTrackObservers() {
         try { transportObserver.property = ""; } catch (e) {}
         transportObserver = null;
     }
+    if (selectedSceneObserver) {
+        try { selectedSceneObserver.property = ""; } catch (e) {}
+        selectedSceneObserver = null;
+    }
     for (var i = 0; i < trackObservers.length; i++) {
         try { trackObservers[i].property = ""; } catch (e) {}
     }
     trackObservers = [];
     trackLastSlot = [];
+}
+
+function resolveSelectedSceneId(sceneIdStr) {
+    lastSelectedSceneId = sceneIdStr ? String(sceneIdStr) : "";
+    var newIdx = -1;
+    if (activeSong && activeSong.scenes && lastSelectedSceneId) {
+        var scenes = activeSong.scenes;
+        var limit = Math.min(scenes.length, NUM_SECTIONS);
+        for (var k = 0; k < limit; k++) {
+            if (String(scenes[k].id) === lastSelectedSceneId) {
+                newIdx = k;
+                break;
+            }
+        }
+    }
+    return newIdx;
+}
+
+function syncSelectedSceneFromLive() {
+    try {
+        var viewApi = new LiveAPI("live_set view");
+        var sel = viewApi.get("selected_scene");
+        if (sel && sel.length >= 2 && sel[0] === "id") {
+            selectedSecIdx = resolveSelectedSceneId(sel[1]);
+            return;
+        }
+    } catch (e) {}
+    selectedSecIdx = resolveSelectedSceneId(lastSelectedSceneId);
+}
+
+function onSelectedSceneChanged(sceneId) {
+    var nextIdx = resolveSelectedSceneId(sceneId);
+    if (settingUpObservers || !initialized) {
+        selectedSecIdx = nextIdx;
+        return;
+    }
+    if (nextIdx !== selectedSecIdx) {
+        selectedSecIdx = nextIdx;
+        updateWindowUI();
+    }
 }
 
 function clearSceneObservers() {
@@ -864,6 +913,16 @@ function setupTrackObservers() {
     } catch (e) {
         transportObserver = null;
     }
+    try {
+        selectedSceneObserver = new LiveAPI(function (args) {
+            if (args && args.length >= 3 && args[0] === "selected_scene" && args[1] === "id") {
+                onSelectedSceneChanged(args[2]);
+            }
+        }, "live_set view");
+        selectedSceneObserver.property = "selected_scene";
+    } catch (e) {
+        selectedSceneObserver = null;
+    }
     for (var t = 0; t < trackCount; t++) {
         trackLastSlot[t] = -1;
         (function (trackIdx) {
@@ -1013,11 +1072,13 @@ function updateWindowUI() {
     for (var i = 0; i < NUM_SECTIONS; i++) {
         var sbtn = getObj("sec_btn_" + i, true);
         var sico = getObj("sec_ico_" + i, true);
+        var sring = getObj("sec_ring_" + i, true);
         if (!sbtn) continue;
         if (i < sceneCount) {
             var sc = activeSong.scenes[i];
             var isActive = (i === activeSecIdx);
             var isQueued = (i === queuedSecIdx && !isActive);
+            var isSelected = (i === selectedSecIdx);
             var tag = (i === 0) ? "HDR: " : (i + ". ");
             var iconStr = isActive ? "▶" : (isQueued ? "⏳" : "");
             var label = tag + shortLabel(sc.name, 21);
@@ -1036,6 +1097,10 @@ function updateWindowUI() {
                 sico.message("set", iconStr);
                 sico.message("textcolor", txtCol);
             }
+            if (sring) {
+                sring.hidden = isSelected ? 0 : 1;
+                sring.message("bgfillcolor", isSelected ? COL_RING_ON : COL_RING_OFF);
+            }
         } else {
             sbtn.message("text", "—");
             sbtn.message("texton", "—");
@@ -1046,6 +1111,10 @@ function updateWindowUI() {
             sbtn.message("textovercolor", COL_TXT_DIM);
             if (sico) {
                 sico.message("set", "");
+            }
+            if (sring) {
+                sring.hidden = 1;
+                sring.message("bgfillcolor", COL_RING_OFF);
             }
         }
     }
@@ -1080,6 +1149,7 @@ function refreshActiveSongFromSlot(shouldFireHeader) {
     activeSecPlaying = false;
 
     setupActiveSongSceneObservers();
+    syncSelectedSceneFromLive();
     updateDeviceSectionMenu();
     updatePushBankLabels();
     updateWindowUI();

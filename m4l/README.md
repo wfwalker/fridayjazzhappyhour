@@ -27,9 +27,10 @@ A Live-12-native Max for Live MIDI Effect for navigating a large Ableton Live Se
 
 - Stays above Ableton Live with 8 quick-select song slots on the left and up to 16 section launch buttons on the right.
 - Section buttons automatically mirror each scene's **Ableton Live color** (yellow = intro/vamp, green = head/form, blue = solo, red = endings/bomp, dark slate = silent header).
-- Live playback sync via `LiveAPI` observers:
-  - **`▶`** highlights the currently playing section and advances automatically on **Scene/Clip Follow Actions** or direct clicks in Live.
-  - **`⏳`** indicates a quantized/queued upcoming section.
+- Live playback & Session View sync via `LiveAPI` observers:
+  - **`▶`** (flush right) highlights the currently playing section and advances automatically on **Scene/Clip Follow Actions** or direct clicks in Live.
+  - **`⏳`** (flush right) indicates a quantized/queued upcoming section.
+  - **White highlight ring** frames whichever scene is currently selected in Ableton's Session View (independent of which scene is playing).
   - Automatically clears the playing highlight when stopped via Push 2's **Play/Stop** or **Stop Clip** buttons.
 
 ## Rebuilding the `.amxd`

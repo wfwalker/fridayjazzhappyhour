@@ -93,11 +93,11 @@ class PatchBuilder:
             box.update(extra)
         return self.add_box(box)
 
-    def panel(self, patch_rect, pres_rect, bgcolor, bordercolor=None, rounded=8):
+    def panel(self, patch_rect, pres_rect, bgcolor, bordercolor=None, rounded=8, background=1, varname=None, extra=None):
         box = {
             "maxclass": "panel",
             "mode": 0,
-            "background": 1,
+            "background": background,
             "patching_rect": patch_rect,
             "presentation": 1,
             "presentation_rect": pres_rect,
@@ -117,6 +117,10 @@ class PatchBuilder:
         }
         if bordercolor:
             box["bordercolor"] = bordercolor
+        if varname:
+            box["varname"] = varname
+        if extra:
+            box.update(extra)
         return self.add_box(box)
 
     def live_menu(self, varname, shortname, enum_items, patch_rect, pres_rect=None):
@@ -347,6 +351,17 @@ def build_floating_window_patcher():
             bgcolor=[0.13, 0.14, 0.17, 1.0],
             textcolor=[0.45, 0.48, 0.54, 1.0],
             fontsize=11.5,
+        )
+        # Session View selected-scene highlight ring: placed right AFTER button (behind button,
+        # in front of background cards) so a crisp 3px white border frames the selected scene
+        pb.panel(
+            [448 + col * 140, 183 + row * 32, 124, 28],
+            [px - 3, py - 3, 214, 36],
+            [1.0, 1.0, 1.0, 1.0],
+            rounded=8,
+            background=0,
+            varname=f"sec_ring_{i}",
+            extra={"ignoreclick": 1, "hidden": 1},
         )
         fire_msg = pb.message(f"fire_sec {i}", [450 + col * 140, 455 + row * 22, 68, 21])
         pb.connect(sbtn_id, 0, fire_msg, 0)
